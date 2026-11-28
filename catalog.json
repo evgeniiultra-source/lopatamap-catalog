@@ -13084,5 +13084,95 @@
         27.333984
       ]
     ]
+  },
+  {
+    "id": "728",
+    "name": "Operationskarte R - австрийская карта Европейской части России",
+    "size": "387 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/Украина/Operationskarte R - австрийская карта Европейской части России.zip",
+    "category": "Украина",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/728.jpg",
+    "bounds": [
+      [
+        43.068888,
+        21.09375
+      ],
+      [
+        58.077876,
+        40.78125
+      ]
+    ]
+  },
+  {
+    "id": "729",
+    "name": "Австрийская военная карта Галиции и Буковины 1861-1864",
+    "size": "1092 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/Украина/Австрийская военная карта Галиции и Буковины 1861-1864.zip",
+    "category": "Украина",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/729.jpg",
+    "bounds": [
+      [
+        47.517201,
+        21.796875
+      ],
+      [
+        50.847573,
+        26.542969
+      ]
+    ]
+  },
+  {
+    "id": "730",
+    "name": "Карта Галиции, ныне западной Украины, Фридриха фон Мига 1779-1783",
+    "size": "1196 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/Украина/Карта Галиции, ныне западной Украины, Фридриха фон Мига 1779-1783.zip",
+    "category": "Украина",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/730.jpg",
+    "bounds": [
+      [
+        47.517201,
+        21.972656
+      ],
+      [
+        51.179343,
+        26.71875
+      ]
+    ]
+  },
+  {
+    "id": "731",
+    "name": "Польская тактическая карта нынешнего запада Украины 1924-1939",
+    "size": "742 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/Украина/Польская тактическая карта нынешнего запада Украины 1924-1939.zip",
+    "category": "Украина",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/731.jpg",
+    "bounds": [
+      [
+        47.517201,
+        21.796875
+      ],
+      [
+        52.05249,
+        28.476562
+      ]
+    ]
+  },
+  {
+    "id": "732",
+    "name": "Специальная карта 1 75000 западной Украины 1869-1912",
+    "size": "582 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/Украина/Специальная карта 1 75000 западной Украины 1869-1912.zip",
+    "category": "Украина",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/732.jpg",
+    "bounds": [
+      [
+        47.517201,
+        21.445312
+      ],
+      [
+        51.618017,
+        27.070312
+      ]
+    ]
   }
 ]
