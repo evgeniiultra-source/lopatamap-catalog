@@ -13174,5 +13174,23 @@
         27.070312
       ]
     ]
+  },
+  {
+    "id": "733",
+    "name": "ВИГ 1:42 000 — север Минской области, 1912",
+    "size": "188 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/wig42-MinObl-sever1912.zip",
+    "category": "ВИГ 42К Беларусь",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/733.jpg",
+    "bounds": [
+      [
+        53.7487,
+        26.0156
+      ],
+      [
+        55.1789,
+        28.8281
+      ]
+    ]
   }
 ]
