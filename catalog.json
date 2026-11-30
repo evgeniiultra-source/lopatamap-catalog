@@ -14164,23 +14164,5 @@
         30.9375
       ]
     ]
-  },
-  {
-    "id": "788",
-    "name": "ВИГ 1:84 000 — Могилёвская область (22 листа)",
-    "size": "207 MB",
-    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%92%D0%98%D0%93%2084%D0%9A/84r-mogilev.zip",
-    "category": "ВИГ 84К Беларусь",
-    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/788.jpg",
-    "bounds": [
-      [
-        52.696361,
-        27.773438
-      ],
-      [
-        54.367759,
-        30.9375
-      ]
-    ]
   }
 ]
