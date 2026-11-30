@@ -14074,5 +14074,113 @@
         45.0
       ]
     ]
+  },
+  {
+    "id": "783",
+    "name": "ВИГ 1:84 000 — Брестская область (37 листов)",
+    "size": "434 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%92%D0%98%D0%93%2084%D0%9A/84k-brest.zip",
+    "category": "ВИГ 84К Беларусь",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/783.jpg",
+    "bounds": [
+      [
+        51.618017,
+        22.851562
+      ],
+      [
+        53.540307,
+        27.773438
+      ]
+    ]
+  },
+  {
+    "id": "784",
+    "name": "ВИГ 1:84 000 — Гродненская область (25 листов)",
+    "size": "301 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%92%D0%98%D0%93%2084%D0%9A/84k-Grodno.zip",
+    "category": "ВИГ 84К Беларусь",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/784.jpg",
+    "bounds": [
+      [
+        52.696361,
+        23.554688
+      ],
+      [
+        55.178868,
+        26.367188
+      ]
+    ]
+  },
+  {
+    "id": "785",
+    "name": "ВИГ 1:84 000 — окрестности Минска",
+    "size": "24 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%92%D0%98%D0%93%2084%D0%9A/84k-Minsk.zip",
+    "category": "ВИГ 84К Беларусь",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/785.jpg",
+    "bounds": [
+      [
+        53.748711,
+        27.070312
+      ],
+      [
+        54.162434,
+        28.125
+      ]
+    ]
+  },
+  {
+    "id": "786",
+    "name": "ВИГ 1:84 000 — Минская область (43 листа)",
+    "size": "505 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%92%D0%98%D0%93%2084%D0%9A/84k-MinskObl.zip",
+    "category": "ВИГ 84К Беларусь",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/786.jpg",
+    "bounds": [
+      [
+        52.48278,
+        25.664062
+      ],
+      [
+        55.178868,
+        29.179688
+      ]
+    ]
+  },
+  {
+    "id": "787",
+    "name": "ВИГ 1:84 000 — Витебская область (44 листа)",
+    "size": "496 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%92%D0%98%D0%93%2084%D0%9A/84k-Vitebsk.zip",
+    "category": "ВИГ 84К Беларусь",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/787.jpg",
+    "bounds": [
+      [
+        54.162434,
+        26.015625
+      ],
+      [
+        56.170023,
+        30.9375
+      ]
+    ]
+  },
+  {
+    "id": "788",
+    "name": "ВИГ 1:84 000 — Могилёвская область (22 листа)",
+    "size": "207 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%92%D0%98%D0%93%2084%D0%9A/84r-mogilev.zip",
+    "category": "ВИГ 84К Беларусь",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/788.jpg",
+    "bounds": [
+      [
+        52.696361,
+        27.773438
+      ],
+      [
+        54.367759,
+        30.9375
+      ]
+    ]
   }
 ]
