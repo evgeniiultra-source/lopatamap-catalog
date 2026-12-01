@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "updated": "2026-12-01T15:45:00Z",
+  "ads": {
+    "enabled": false,
+    "warmup_sessions": 2,
+    "min_interval_sec": 30,
+    "max_per_day": 8,
+    "max_per_session": 3,
+    "triggers": {
+      "aerial": {
+        "enabled": true,
+        "every_n_min": 3,
+        "every_n_max": 5,
+        "special_every_n": 2,
+        "special_ids": []
+      },
+      "map_select": {
+        "enabled": true,
+        "ids": [],
+        "years": [],
+        "cooldown_sec": 900,
+        "hard_cap_per_hour": 0
+      },
+      "app_open": {
+        "enabled": true,
+        "min_gap_sec": 3600,
+        "cooldown_sec": 3600
+      },
+      "reward": {
+        "enabled": true,
+        "pause_hours": 5,
+        "prompt_cooldown_hours": 6
+      }
+    },
+    "units": {
+      "interstitial": "",
+      "appopen": "",
+      "banner": "",
+      "rewarded": ""
+    }
+  },
+  "donations": {
+    "enabled": false,
+    "url": "",
+    "prompt_after_downloads": 10,
+    "prompt_cooldown_days": 30
+  }
+}
