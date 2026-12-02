@@ -1,6 +1,6 @@
 {
     "version":  1,
-    "updated":  "2026-12-02T12:10:29Z",
+    "updated":  "2026-12-02T12:11:22Z",
     "ads":  {
                 "enabled":  true,
                 "warmup_sessions":  0,
@@ -30,8 +30,8 @@
                                                 },
                                  "app_open":  {
                                                   "enabled":  true,
-                                                  "min_gap_sec":  3600,
-                                                  "cooldown_sec":  3600
+                                                  "min_gap_sec":  60,
+                                                  "cooldown_sec":  60
                                               },
                                  "reward":  {
                                                 "enabled":  true,
