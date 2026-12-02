@@ -12940,5 +12940,743 @@
         45.703125
       ]
     ]
+  },
+  {
+    "id": "846",
+    "name": "РККА 1:100 000 1941 — лист r01c01",
+    "size": "3 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941%20r01c01.zip",
+    "category": "РККА 1:100 000 1941",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/846.jpg",
+    "bounds": [
+      [
+        59.888937,
+        24.609375
+      ],
+      [
+        61.606396,
+        28.125
+      ]
+    ]
+  },
+  {
+    "id": "847",
+    "name": "РККА 1:100 000 1941 — лист r01c02",
+    "size": "87 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941%20r01c02.zip",
+    "category": "РККА 1:100 000 1941",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/847.jpg",
+    "bounds": [
+      [
+        59.888937,
+        28.125
+      ],
+      [
+        61.606396,
+        31.640625
+      ]
+    ]
+  },
+  {
+    "id": "848",
+    "name": "РККА 1:100 000 1941 — лист r01c03",
+    "size": "7 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941%20r01c03.zip",
+    "category": "РККА 1:100 000 1941",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/848.jpg",
+    "bounds": [
+      [
+        59.888937,
+        31.640625
+      ],
+      [
+        61.606396,
+        35.15625
+      ]
+    ]
+  },
+  {
+    "id": "849",
+    "name": "РККА 1:100 000 1941 — лист r02c01",
+    "size": "15 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941%20r02c01.zip",
+    "category": "РККА 1:100 000 1941",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/849.jpg",
+    "bounds": [
+      [
+        58.077876,
+        24.609375
+      ],
+      [
+        59.888937,
+        28.125
+      ]
+    ]
+  },
+  {
+    "id": "850",
+    "name": "РККА 1:100 000 1941 — лист r02c02",
+    "size": "123 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941%20r02c02.zip",
+    "category": "РККА 1:100 000 1941",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/850.jpg",
+    "bounds": [
+      [
+        58.077876,
+        28.125
+      ],
+      [
+        59.888937,
+        31.640625
+      ]
+    ]
+  },
+  {
+    "id": "851",
+    "name": "РККА 1:100 000 1941 — лист r02c03",
+    "size": "25 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941%20r02c03.zip",
+    "category": "РККА 1:100 000 1941",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/851.jpg",
+    "bounds": [
+      [
+        58.077876,
+        31.640625
+      ],
+      [
+        59.888937,
+        35.15625
+      ]
+    ]
+  },
+  {
+    "id": "852",
+    "name": "РККА 1:100 000 1941 — лист r03c01",
+    "size": "52 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941%20r03c01.zip",
+    "category": "РККА 1:100 000 1941",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/852.jpg",
+    "bounds": [
+      [
+        56.170023,
+        24.609375
+      ],
+      [
+        58.077876,
+        28.125
+      ]
+    ]
+  },
+  {
+    "id": "853",
+    "name": "РККА 1:100 000 1941 — лист r03c02",
+    "size": "186 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941%20r03c02.zip",
+    "category": "РККА 1:100 000 1941",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/853.jpg",
+    "bounds": [
+      [
+        56.170023,
+        28.125
+      ],
+      [
+        58.077876,
+        31.640625
+      ]
+    ]
+  },
+  {
+    "id": "854",
+    "name": "РККА 1:100 000 1941 — лист r03c03",
+    "size": "86 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941%20r03c03.zip",
+    "category": "РККА 1:100 000 1941",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/854.jpg",
+    "bounds": [
+      [
+        56.170023,
+        31.640625
+      ],
+      [
+        58.077876,
+        35.15625
+      ]
+    ]
+  },
+  {
+    "id": "855",
+    "name": "РККА 1:100 000 1941 — лист r03c04",
+    "size": "66 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941%20r03c04.zip",
+    "category": "РККА 1:100 000 1941",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/855.jpg",
+    "bounds": [
+      [
+        56.170023,
+        35.15625
+      ],
+      [
+        58.077876,
+        38.671875
+      ]
+    ]
+  },
+  {
+    "id": "856",
+    "name": "РККА 1:100 000 1941 — лист r03c05",
+    "size": "78 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941%20r03c05.zip",
+    "category": "РККА 1:100 000 1941",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/856.jpg",
+    "bounds": [
+      [
+        56.170023,
+        38.671875
+      ],
+      [
+        58.077876,
+        42.1875
+      ]
+    ]
+  },
+  {
+    "id": "857",
+    "name": "РККА 1:100 000 1941 — лист r04c01",
+    "size": "168 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941%20r04c01.zip",
+    "category": "РККА 1:100 000 1941",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/857.jpg",
+    "bounds": [
+      [
+        54.162434,
+        24.609375
+      ],
+      [
+        56.170023,
+        28.125
+      ]
+    ]
+  },
+  {
+    "id": "858",
+    "name": "РККА 1:100 000 1941 — лист r04c02",
+    "size": "211 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941%20r04c02.zip",
+    "category": "РККА 1:100 000 1941",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/858.jpg",
+    "bounds": [
+      [
+        54.162434,
+        28.125
+      ],
+      [
+        56.170023,
+        31.640625
+      ]
+    ]
+  },
+  {
+    "id": "859",
+    "name": "РККА 1:100 000 1941 — лист r04c03",
+    "size": "185 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941%20r04c03.zip",
+    "category": "РККА 1:100 000 1941",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/859.jpg",
+    "bounds": [
+      [
+        54.162434,
+        31.640625
+      ],
+      [
+        56.170023,
+        35.15625
+      ]
+    ]
+  },
+  {
+    "id": "860",
+    "name": "РККА 1:100 000 1941 — лист r04c04",
+    "size": "154 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941%20r04c04.zip",
+    "category": "РККА 1:100 000 1941",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/860.jpg",
+    "bounds": [
+      [
+        54.162434,
+        35.15625
+      ],
+      [
+        56.170023,
+        38.671875
+      ]
+    ]
+  },
+  {
+    "id": "861",
+    "name": "РККА 1:100 000 1941 — лист r04c05",
+    "size": "122 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941%20r04c05.zip",
+    "category": "РККА 1:100 000 1941",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/861.jpg",
+    "bounds": [
+      [
+        54.162434,
+        38.671875
+      ],
+      [
+        56.170023,
+        42.1875
+      ]
+    ]
+  },
+  {
+    "id": "862",
+    "name": "РККА 1:100 000 1941 — лист r05c01",
+    "size": "176 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941%20r05c01.zip",
+    "category": "РККА 1:100 000 1941",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/862.jpg",
+    "bounds": [
+      [
+        52.05249,
+        24.609375
+      ],
+      [
+        54.162434,
+        28.125
+      ]
+    ]
+  },
+  {
+    "id": "863",
+    "name": "РККА 1:100 000 1941 — лист r05c02",
+    "size": "208 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941%20r05c02.zip",
+    "category": "РККА 1:100 000 1941",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/863.jpg",
+    "bounds": [
+      [
+        52.05249,
+        28.125
+      ],
+      [
+        54.162434,
+        31.640625
+      ]
+    ]
+  },
+  {
+    "id": "864",
+    "name": "РККА 1:100 000 1941 — лист r05c03",
+    "size": "181 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941%20r05c03.zip",
+    "category": "РККА 1:100 000 1941",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/864.jpg",
+    "bounds": [
+      [
+        52.05249,
+        31.640625
+      ],
+      [
+        54.162434,
+        35.15625
+      ]
+    ]
+  },
+  {
+    "id": "865",
+    "name": "РККА 1:100 000 1941 — лист r05c04",
+    "size": "147 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941%20r05c04.zip",
+    "category": "РККА 1:100 000 1941",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/865.jpg",
+    "bounds": [
+      [
+        52.05249,
+        35.15625
+      ],
+      [
+        54.162434,
+        38.671875
+      ]
+    ]
+  },
+  {
+    "id": "866",
+    "name": "РККА 1:100 000 1941 — лист r05c05",
+    "size": "76 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941%20r05c05.zip",
+    "category": "РККА 1:100 000 1941",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/866.jpg",
+    "bounds": [
+      [
+        52.05249,
+        38.671875
+      ],
+      [
+        54.162434,
+        42.1875
+      ]
+    ]
+  },
+  {
+    "id": "867",
+    "name": "РККА 1:100 000 1941 — лист r06c01",
+    "size": "5 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941%20r06c01.zip",
+    "category": "РККА 1:100 000 1941",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/867.jpg",
+    "bounds": [
+      [
+        49.837982,
+        24.609375
+      ],
+      [
+        52.05249,
+        28.125
+      ]
+    ]
+  },
+  {
+    "id": "868",
+    "name": "РККА 1:100 000 1941 — лист r06c02",
+    "size": "101 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941%20r06c02.zip",
+    "category": "РККА 1:100 000 1941",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/868.jpg",
+    "bounds": [
+      [
+        49.837982,
+        28.125
+      ],
+      [
+        52.05249,
+        31.640625
+      ]
+    ]
+  },
+  {
+    "id": "869",
+    "name": "РККА 1:100 000 1941 — лист r06c03",
+    "size": "164 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941%20r06c03.zip",
+    "category": "РККА 1:100 000 1941",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/869.jpg",
+    "bounds": [
+      [
+        49.837982,
+        31.640625
+      ],
+      [
+        52.05249,
+        35.15625
+      ]
+    ]
+  },
+  {
+    "id": "870",
+    "name": "РККА 1:100 000 1941 — лист r06c04",
+    "size": "166 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941%20r06c04.zip",
+    "category": "РККА 1:100 000 1941",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/870.jpg",
+    "bounds": [
+      [
+        49.837982,
+        35.15625
+      ],
+      [
+        52.05249,
+        38.671875
+      ]
+    ]
+  },
+  {
+    "id": "871",
+    "name": "РККА 1:100 000 1941 — лист r06c05",
+    "size": "17 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941%20r06c05.zip",
+    "category": "РККА 1:100 000 1941",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/871.jpg",
+    "bounds": [
+      [
+        49.837982,
+        38.671875
+      ],
+      [
+        52.05249,
+        42.1875
+      ]
+    ]
+  },
+  {
+    "id": "872",
+    "name": "РККА 1:100 000 1941 — лист r07c01",
+    "size": "14 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941%20r07c01.zip",
+    "category": "РККА 1:100 000 1941",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/872.jpg",
+    "bounds": [
+      [
+        47.517201,
+        24.609375
+      ],
+      [
+        49.837982,
+        28.125
+      ]
+    ]
+  },
+  {
+    "id": "873",
+    "name": "РККА 1:100 000 1941 — лист r07c02",
+    "size": "95 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941%20r07c02.zip",
+    "category": "РККА 1:100 000 1941",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/873.jpg",
+    "bounds": [
+      [
+        47.517201,
+        28.125
+      ],
+      [
+        49.837982,
+        31.640625
+      ]
+    ]
+  },
+  {
+    "id": "874",
+    "name": "РККА 1:100 000 1941 — лист r07c03",
+    "size": "160 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941%20r07c03.zip",
+    "category": "РККА 1:100 000 1941",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/874.jpg",
+    "bounds": [
+      [
+        47.517201,
+        31.640625
+      ],
+      [
+        49.837982,
+        35.15625
+      ]
+    ]
+  },
+  {
+    "id": "875",
+    "name": "РККА 1:100 000 1941 — лист r07c04",
+    "size": "149 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941%20r07c04.zip",
+    "category": "РККА 1:100 000 1941",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/875.jpg",
+    "bounds": [
+      [
+        47.517201,
+        35.15625
+      ],
+      [
+        49.837982,
+        38.671875
+      ]
+    ]
+  },
+  {
+    "id": "876",
+    "name": "РККА 1:100 000 1941 — лист r07c05",
+    "size": "53 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941%20r07c05.zip",
+    "category": "РККА 1:100 000 1941",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/876.jpg",
+    "bounds": [
+      [
+        47.517201,
+        38.671875
+      ],
+      [
+        49.837982,
+        42.1875
+      ]
+    ]
+  },
+  {
+    "id": "877",
+    "name": "РККА 1:100 000 1941 — лист r08c01",
+    "size": "52 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941%20r08c01.zip",
+    "category": "РККА 1:100 000 1941",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/877.jpg",
+    "bounds": [
+      [
+        45.089036,
+        24.609375
+      ],
+      [
+        47.517201,
+        28.125
+      ]
+    ]
+  },
+  {
+    "id": "878",
+    "name": "РККА 1:100 000 1941 — лист r08c02",
+    "size": "140 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941%20r08c02.zip",
+    "category": "РККА 1:100 000 1941",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/878.jpg",
+    "bounds": [
+      [
+        45.089036,
+        28.125
+      ],
+      [
+        47.517201,
+        31.640625
+      ]
+    ]
+  },
+  {
+    "id": "879",
+    "name": "РККА 1:100 000 1941 — лист r08c03",
+    "size": "121 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941%20r08c03.zip",
+    "category": "РККА 1:100 000 1941",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/879.jpg",
+    "bounds": [
+      [
+        45.089036,
+        31.640625
+      ],
+      [
+        47.517201,
+        35.15625
+      ]
+    ]
+  },
+  {
+    "id": "880",
+    "name": "РККА 1:100 000 1941 — лист r08c04",
+    "size": "56 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941%20r08c04.zip",
+    "category": "РККА 1:100 000 1941",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/880.jpg",
+    "bounds": [
+      [
+        45.089036,
+        35.15625
+      ],
+      [
+        47.517201,
+        38.671875
+      ]
+    ]
+  },
+  {
+    "id": "881",
+    "name": "РККА 1:100 000 1941 — лист r08c05",
+    "size": "20 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941%20r08c05.zip",
+    "category": "РККА 1:100 000 1941",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/881.jpg",
+    "bounds": [
+      [
+        45.089036,
+        38.671875
+      ],
+      [
+        47.517201,
+        42.1875
+      ]
+    ]
+  },
+  {
+    "id": "882",
+    "name": "РККА 1:100 000 1941 — лист r09c01",
+    "size": "0 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941%20r09c01.zip",
+    "category": "РККА 1:100 000 1941",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/882.jpg",
+    "bounds": [
+      [
+        42.55308,
+        24.609375
+      ],
+      [
+        45.089036,
+        28.125
+      ]
+    ]
+  },
+  {
+    "id": "883",
+    "name": "РККА 1:100 000 1941 — лист r09c02",
+    "size": "3 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941%20r09c02.zip",
+    "category": "РККА 1:100 000 1941",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/883.jpg",
+    "bounds": [
+      [
+        42.55308,
+        28.125
+      ],
+      [
+        45.089036,
+        31.640625
+      ]
+    ]
+  },
+  {
+    "id": "884",
+    "name": "РККА 1:100 000 1941 — лист r09c03",
+    "size": "20 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941%20r09c03.zip",
+    "category": "РККА 1:100 000 1941",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/884.jpg",
+    "bounds": [
+      [
+        42.55308,
+        31.640625
+      ],
+      [
+        45.089036,
+        35.15625
+      ]
+    ]
+  },
+  {
+    "id": "885",
+    "name": "РККА 1:100 000 1941 — лист r09c04",
+    "size": "19 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941%20r09c04.zip",
+    "category": "РККА 1:100 000 1941",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/885.jpg",
+    "bounds": [
+      [
+        42.55308,
+        35.15625
+      ],
+      [
+        45.089036,
+        38.671875
+      ]
+    ]
+  },
+  {
+    "id": "886",
+    "name": "РККА 1:100 000 1941 — лист r09c05",
+    "size": "18 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941/%D0%A0%D0%9A%D0%9A%D0%90%201-100%D0%9A%201941%20r09c05.zip",
+    "category": "РККА 1:100 000 1941",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/886.jpg",
+    "bounds": [
+      [
+        42.55308,
+        38.671875
+      ],
+      [
+        45.089036,
+        42.1875
+      ]
+    ]
   }
 ]
