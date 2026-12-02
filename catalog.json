@@ -12022,5 +12022,923 @@
         30.893555
       ]
     ]
+  },
+  {
+    "id": "795",
+    "name": "Шуберт 1860 — лист r01c02",
+    "size": "13 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D1%87%D0%B0%D1%81%D1%82%D0%B8/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20r01c02.zip",
+    "category": "Шуберт 1860 европейской части",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/795.jpg",
+    "bounds": [
+      [
+        59.175928,
+        21.09375
+      ],
+      [
+        60.930432,
+        24.609375
+      ]
+    ]
+  },
+  {
+    "id": "796",
+    "name": "Шуберт 1860 — лист r01c03",
+    "size": "52 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D1%87%D0%B0%D1%81%D1%82%D0%B8/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20r01c03.zip",
+    "category": "Шуберт 1860 европейской части",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/796.jpg",
+    "bounds": [
+      [
+        59.175928,
+        24.609375
+      ],
+      [
+        60.930432,
+        28.125
+      ]
+    ]
+  },
+  {
+    "id": "797",
+    "name": "Шуберт 1860 — лист r01c04",
+    "size": "111 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D1%87%D0%B0%D1%81%D1%82%D0%B8/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20r01c04.zip",
+    "category": "Шуберт 1860 европейской части",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/797.jpg",
+    "bounds": [
+      [
+        59.175928,
+        28.125
+      ],
+      [
+        60.930432,
+        31.640625
+      ]
+    ]
+  },
+  {
+    "id": "798",
+    "name": "Шуберт 1860 — лист r01c05",
+    "size": "104 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D1%87%D0%B0%D1%81%D1%82%D0%B8/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20r01c05.zip",
+    "category": "Шуберт 1860 европейской части",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/798.jpg",
+    "bounds": [
+      [
+        59.175928,
+        31.640625
+      ],
+      [
+        60.930432,
+        35.15625
+      ]
+    ]
+  },
+  {
+    "id": "799",
+    "name": "Шуберт 1860 — лист r01c06",
+    "size": "7 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D1%87%D0%B0%D1%81%D1%82%D0%B8/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20r01c06.zip",
+    "category": "Шуберт 1860 европейской части",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/799.jpg",
+    "bounds": [
+      [
+        59.175928,
+        35.15625
+      ],
+      [
+        60.930432,
+        38.671875
+      ]
+    ]
+  },
+  {
+    "id": "800",
+    "name": "Шуберт 1860 — лист r02c02",
+    "size": "110 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D1%87%D0%B0%D1%81%D1%82%D0%B8/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20r02c02.zip",
+    "category": "Шуберт 1860 европейской части",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/800.jpg",
+    "bounds": [
+      [
+        57.326521,
+        21.09375
+      ],
+      [
+        59.175928,
+        24.609375
+      ]
+    ]
+  },
+  {
+    "id": "801",
+    "name": "Шуберт 1860 — лист r02c03",
+    "size": "175 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D1%87%D0%B0%D1%81%D1%82%D0%B8/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20r02c03.zip",
+    "category": "Шуберт 1860 европейской части",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/801.jpg",
+    "bounds": [
+      [
+        57.326521,
+        24.609375
+      ],
+      [
+        59.175928,
+        28.125
+      ]
+    ]
+  },
+  {
+    "id": "802",
+    "name": "Шуберт 1860 — лист r02c04",
+    "size": "161 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D1%87%D0%B0%D1%81%D1%82%D0%B8/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20r02c04.zip",
+    "category": "Шуберт 1860 европейской части",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/802.jpg",
+    "bounds": [
+      [
+        57.326521,
+        28.125
+      ],
+      [
+        59.175928,
+        31.640625
+      ]
+    ]
+  },
+  {
+    "id": "803",
+    "name": "Шуберт 1860 — лист r02c05",
+    "size": "165 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D1%87%D0%B0%D1%81%D1%82%D0%B8/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20r02c05.zip",
+    "category": "Шуберт 1860 европейской части",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/803.jpg",
+    "bounds": [
+      [
+        57.326521,
+        31.640625
+      ],
+      [
+        59.175928,
+        35.15625
+      ]
+    ]
+  },
+  {
+    "id": "804",
+    "name": "Шуберт 1860 — лист r02c06",
+    "size": "34 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D1%87%D0%B0%D1%81%D1%82%D0%B8/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20r02c06.zip",
+    "category": "Шуберт 1860 европейской части",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/804.jpg",
+    "bounds": [
+      [
+        57.326521,
+        35.15625
+      ],
+      [
+        59.175928,
+        38.671875
+      ]
+    ]
+  },
+  {
+    "id": "805",
+    "name": "Шуберт 1860 — лист r03c01",
+    "size": "4 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D1%87%D0%B0%D1%81%D1%82%D0%B8/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20r03c01.zip",
+    "category": "Шуберт 1860 европейской части",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/805.jpg",
+    "bounds": [
+      [
+        55.37911,
+        17.578125
+      ],
+      [
+        57.326521,
+        21.09375
+      ]
+    ]
+  },
+  {
+    "id": "806",
+    "name": "Шуберт 1860 — лист r03c02",
+    "size": "179 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D1%87%D0%B0%D1%81%D1%82%D0%B8/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20r03c02.zip",
+    "category": "Шуберт 1860 европейской части",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/806.jpg",
+    "bounds": [
+      [
+        55.37911,
+        21.09375
+      ],
+      [
+        57.326521,
+        24.609375
+      ]
+    ]
+  },
+  {
+    "id": "807",
+    "name": "Шуберт 1860 — лист r03c03",
+    "size": "180 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D1%87%D0%B0%D1%81%D1%82%D0%B8/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20r03c03.zip",
+    "category": "Шуберт 1860 европейской части",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/807.jpg",
+    "bounds": [
+      [
+        55.37911,
+        24.609375
+      ],
+      [
+        57.326521,
+        28.125
+      ]
+    ]
+  },
+  {
+    "id": "808",
+    "name": "Шуберт 1860 — лист r03c04",
+    "size": "176 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D1%87%D0%B0%D1%81%D1%82%D0%B8/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20r03c04.zip",
+    "category": "Шуберт 1860 европейской части",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/808.jpg",
+    "bounds": [
+      [
+        55.37911,
+        28.125
+      ],
+      [
+        57.326521,
+        31.640625
+      ]
+    ]
+  },
+  {
+    "id": "809",
+    "name": "Шуберт 1860 — лист r03c05",
+    "size": "86 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D1%87%D0%B0%D1%81%D1%82%D0%B8/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20r03c05.zip",
+    "category": "Шуберт 1860 европейской части",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/809.jpg",
+    "bounds": [
+      [
+        55.37911,
+        31.640625
+      ],
+      [
+        57.326521,
+        35.15625
+      ]
+    ]
+  },
+  {
+    "id": "810",
+    "name": "Шуберт 1860 — лист r03c06",
+    "size": "6 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D1%87%D0%B0%D1%81%D1%82%D0%B8/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20r03c06.zip",
+    "category": "Шуберт 1860 европейской части",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/810.jpg",
+    "bounds": [
+      [
+        55.37911,
+        35.15625
+      ],
+      [
+        57.326521,
+        38.671875
+      ]
+    ]
+  },
+  {
+    "id": "811",
+    "name": "Шуберт 1860 — лист r04c01",
+    "size": "20 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D1%87%D0%B0%D1%81%D1%82%D0%B8/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20r04c01.zip",
+    "category": "Шуберт 1860 европейской части",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/811.jpg",
+    "bounds": [
+      [
+        53.330873,
+        17.578125
+      ],
+      [
+        55.37911,
+        21.09375
+      ]
+    ]
+  },
+  {
+    "id": "812",
+    "name": "Шуберт 1860 — лист r04c02",
+    "size": "134 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D1%87%D0%B0%D1%81%D1%82%D0%B8/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20r04c02.zip",
+    "category": "Шуберт 1860 европейской части",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/812.jpg",
+    "bounds": [
+      [
+        53.330873,
+        21.09375
+      ],
+      [
+        55.37911,
+        24.609375
+      ]
+    ]
+  },
+  {
+    "id": "813",
+    "name": "Шуберт 1860 — лист r04c03",
+    "size": "177 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D1%87%D0%B0%D1%81%D1%82%D0%B8/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20r04c03.zip",
+    "category": "Шуберт 1860 европейской части",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/813.jpg",
+    "bounds": [
+      [
+        53.330873,
+        24.609375
+      ],
+      [
+        55.37911,
+        28.125
+      ]
+    ]
+  },
+  {
+    "id": "814",
+    "name": "Шуберт 1860 — лист r04c04",
+    "size": "174 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D1%87%D0%B0%D1%81%D1%82%D0%B8/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20r04c04.zip",
+    "category": "Шуберт 1860 европейской части",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/814.jpg",
+    "bounds": [
+      [
+        53.330873,
+        28.125
+      ],
+      [
+        55.37911,
+        31.640625
+      ]
+    ]
+  },
+  {
+    "id": "815",
+    "name": "Шуберт 1860 — лист r04c05",
+    "size": "167 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D1%87%D0%B0%D1%81%D1%82%D0%B8/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20r04c05.zip",
+    "category": "Шуберт 1860 европейской части",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/815.jpg",
+    "bounds": [
+      [
+        53.330873,
+        31.640625
+      ],
+      [
+        55.37911,
+        35.15625
+      ]
+    ]
+  },
+  {
+    "id": "816",
+    "name": "Шуберт 1860 — лист r04c06",
+    "size": "142 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D1%87%D0%B0%D1%81%D1%82%D0%B8/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20r04c06.zip",
+    "category": "Шуберт 1860 европейской части",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/816.jpg",
+    "bounds": [
+      [
+        53.330873,
+        35.15625
+      ],
+      [
+        55.37911,
+        38.671875
+      ]
+    ]
+  },
+  {
+    "id": "817",
+    "name": "Шуберт 1860 — лист r04c07",
+    "size": "16 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D1%87%D0%B0%D1%81%D1%82%D0%B8/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20r04c07.zip",
+    "category": "Шуберт 1860 европейской части",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/817.jpg",
+    "bounds": [
+      [
+        53.330873,
+        38.671875
+      ],
+      [
+        55.37911,
+        42.1875
+      ]
+    ]
+  },
+  {
+    "id": "818",
+    "name": "Шуберт 1860 — лист r05c01",
+    "size": "159 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D1%87%D0%B0%D1%81%D1%82%D0%B8/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20r05c01.zip",
+    "category": "Шуберт 1860 европейской части",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/818.jpg",
+    "bounds": [
+      [
+        51.179343,
+        17.578125
+      ],
+      [
+        53.330873,
+        21.09375
+      ]
+    ]
+  },
+  {
+    "id": "819",
+    "name": "Шуберт 1860 — лист r05c02",
+    "size": "180 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D1%87%D0%B0%D1%81%D1%82%D0%B8/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20r05c02.zip",
+    "category": "Шуберт 1860 европейской части",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/819.jpg",
+    "bounds": [
+      [
+        51.179343,
+        21.09375
+      ],
+      [
+        53.330873,
+        24.609375
+      ]
+    ]
+  },
+  {
+    "id": "820",
+    "name": "Шуберт 1860 — лист r05c03",
+    "size": "179 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D1%87%D0%B0%D1%81%D1%82%D0%B8/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20r05c03.zip",
+    "category": "Шуберт 1860 европейской части",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/820.jpg",
+    "bounds": [
+      [
+        51.179343,
+        24.609375
+      ],
+      [
+        53.330873,
+        28.125
+      ]
+    ]
+  },
+  {
+    "id": "821",
+    "name": "Шуберт 1860 — лист r05c04",
+    "size": "173 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D1%87%D0%B0%D1%81%D1%82%D0%B8/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20r05c04.zip",
+    "category": "Шуберт 1860 европейской части",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/821.jpg",
+    "bounds": [
+      [
+        51.179343,
+        28.125
+      ],
+      [
+        53.330873,
+        31.640625
+      ]
+    ]
+  },
+  {
+    "id": "822",
+    "name": "Шуберт 1860 — лист r05c05",
+    "size": "153 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D1%87%D0%B0%D1%81%D1%82%D0%B8/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20r05c05.zip",
+    "category": "Шуберт 1860 европейской части",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/822.jpg",
+    "bounds": [
+      [
+        51.179343,
+        31.640625
+      ],
+      [
+        53.330873,
+        35.15625
+      ]
+    ]
+  },
+  {
+    "id": "823",
+    "name": "Шуберт 1860 — лист r05c06",
+    "size": "154 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D1%87%D0%B0%D1%81%D1%82%D0%B8/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20r05c06.zip",
+    "category": "Шуберт 1860 европейской части",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/823.jpg",
+    "bounds": [
+      [
+        51.179343,
+        35.15625
+      ],
+      [
+        53.330873,
+        38.671875
+      ]
+    ]
+  },
+  {
+    "id": "824",
+    "name": "Шуберт 1860 — лист r05c07",
+    "size": "40 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D1%87%D0%B0%D1%81%D1%82%D0%B8/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20r05c07.zip",
+    "category": "Шуберт 1860 европейской части",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/824.jpg",
+    "bounds": [
+      [
+        51.179343,
+        38.671875
+      ],
+      [
+        53.330873,
+        42.1875
+      ]
+    ]
+  },
+  {
+    "id": "825",
+    "name": "Шуберт 1860 — лист r05c08",
+    "size": "14 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D1%87%D0%B0%D1%81%D1%82%D0%B8/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20r05c08.zip",
+    "category": "Шуберт 1860 европейской части",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/825.jpg",
+    "bounds": [
+      [
+        51.179343,
+        42.1875
+      ],
+      [
+        53.330873,
+        45.703125
+      ]
+    ]
+  },
+  {
+    "id": "826",
+    "name": "Шуберт 1860 — лист r06c01",
+    "size": "67 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D1%87%D0%B0%D1%81%D1%82%D0%B8/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20r06c01.zip",
+    "category": "Шуберт 1860 европейской части",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/826.jpg",
+    "bounds": [
+      [
+        48.922499,
+        17.578125
+      ],
+      [
+        51.179343,
+        21.09375
+      ]
+    ]
+  },
+  {
+    "id": "827",
+    "name": "Шуберт 1860 — лист r06c02",
+    "size": "84 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D1%87%D0%B0%D1%81%D1%82%D0%B8/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20r06c02.zip",
+    "category": "Шуберт 1860 европейской части",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/827.jpg",
+    "bounds": [
+      [
+        48.922499,
+        21.09375
+      ],
+      [
+        51.179343,
+        24.609375
+      ]
+    ]
+  },
+  {
+    "id": "828",
+    "name": "Шуберт 1860 — лист r06c03",
+    "size": "144 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D1%87%D0%B0%D1%81%D1%82%D0%B8/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20r06c03.zip",
+    "category": "Шуберт 1860 европейской части",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/828.jpg",
+    "bounds": [
+      [
+        48.922499,
+        24.609375
+      ],
+      [
+        51.179343,
+        28.125
+      ]
+    ]
+  },
+  {
+    "id": "829",
+    "name": "Шуберт 1860 — лист r06c04",
+    "size": "164 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D1%87%D0%B0%D1%81%D1%82%D0%B8/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20r06c04.zip",
+    "category": "Шуберт 1860 европейской части",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/829.jpg",
+    "bounds": [
+      [
+        48.922499,
+        28.125
+      ],
+      [
+        51.179343,
+        31.640625
+      ]
+    ]
+  },
+  {
+    "id": "830",
+    "name": "Шуберт 1860 — лист r06c05",
+    "size": "146 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D1%87%D0%B0%D1%81%D1%82%D0%B8/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20r06c05.zip",
+    "category": "Шуберт 1860 европейской части",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/830.jpg",
+    "bounds": [
+      [
+        48.922499,
+        31.640625
+      ],
+      [
+        51.179343,
+        35.15625
+      ]
+    ]
+  },
+  {
+    "id": "831",
+    "name": "Шуберт 1860 — лист r06c06",
+    "size": "141 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D1%87%D0%B0%D1%81%D1%82%D0%B8/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20r06c06.zip",
+    "category": "Шуберт 1860 европейской части",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/831.jpg",
+    "bounds": [
+      [
+        48.922499,
+        35.15625
+      ],
+      [
+        51.179343,
+        38.671875
+      ]
+    ]
+  },
+  {
+    "id": "832",
+    "name": "Шуберт 1860 — лист r06c07",
+    "size": "63 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D1%87%D0%B0%D1%81%D1%82%D0%B8/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20r06c07.zip",
+    "category": "Шуберт 1860 европейской части",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/832.jpg",
+    "bounds": [
+      [
+        48.922499,
+        38.671875
+      ],
+      [
+        51.179343,
+        42.1875
+      ]
+    ]
+  },
+  {
+    "id": "833",
+    "name": "Шуберт 1860 — лист r06c08",
+    "size": "61 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D1%87%D0%B0%D1%81%D1%82%D0%B8/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20r06c08.zip",
+    "category": "Шуберт 1860 европейской части",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/833.jpg",
+    "bounds": [
+      [
+        48.922499,
+        42.1875
+      ],
+      [
+        51.179343,
+        45.703125
+      ]
+    ]
+  },
+  {
+    "id": "834",
+    "name": "Шуберт 1860 — лист r07c03",
+    "size": "43 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D1%87%D0%B0%D1%81%D1%82%D0%B8/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20r07c03.zip",
+    "category": "Шуберт 1860 европейской части",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/834.jpg",
+    "bounds": [
+      [
+        46.55886,
+        24.609375
+      ],
+      [
+        48.922499,
+        28.125
+      ]
+    ]
+  },
+  {
+    "id": "835",
+    "name": "Шуберт 1860 — лист r07c04",
+    "size": "134 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D1%87%D0%B0%D1%81%D1%82%D0%B8/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20r07c04.zip",
+    "category": "Шуберт 1860 европейской части",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/835.jpg",
+    "bounds": [
+      [
+        46.55886,
+        28.125
+      ],
+      [
+        48.922499,
+        31.640625
+      ]
+    ]
+  },
+  {
+    "id": "836",
+    "name": "Шуберт 1860 — лист r07c05",
+    "size": "122 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D1%87%D0%B0%D1%81%D1%82%D0%B8/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20r07c05.zip",
+    "category": "Шуберт 1860 европейской части",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/836.jpg",
+    "bounds": [
+      [
+        46.55886,
+        31.640625
+      ],
+      [
+        48.922499,
+        35.15625
+      ]
+    ]
+  },
+  {
+    "id": "837",
+    "name": "Шуберт 1860 — лист r07c06",
+    "size": "115 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D1%87%D0%B0%D1%81%D1%82%D0%B8/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20r07c06.zip",
+    "category": "Шуберт 1860 европейской части",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/837.jpg",
+    "bounds": [
+      [
+        46.55886,
+        35.15625
+      ],
+      [
+        48.922499,
+        38.671875
+      ]
+    ]
+  },
+  {
+    "id": "838",
+    "name": "Шуберт 1860 — лист r07c07",
+    "size": "88 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D1%87%D0%B0%D1%81%D1%82%D0%B8/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20r07c07.zip",
+    "category": "Шуберт 1860 европейской части",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/838.jpg",
+    "bounds": [
+      [
+        46.55886,
+        38.671875
+      ],
+      [
+        48.922499,
+        42.1875
+      ]
+    ]
+  },
+  {
+    "id": "839",
+    "name": "Шуберт 1860 — лист r07c08",
+    "size": "18 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D1%87%D0%B0%D1%81%D1%82%D0%B8/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20r07c08.zip",
+    "category": "Шуберт 1860 европейской части",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/839.jpg",
+    "bounds": [
+      [
+        46.55886,
+        42.1875
+      ],
+      [
+        48.922499,
+        45.703125
+      ]
+    ]
+  },
+  {
+    "id": "840",
+    "name": "Шуберт 1860 — лист r08c03",
+    "size": "1 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D1%87%D0%B0%D1%81%D1%82%D0%B8/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20r08c03.zip",
+    "category": "Шуберт 1860 европейской части",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/840.jpg",
+    "bounds": [
+      [
+        44.087585,
+        24.609375
+      ],
+      [
+        46.55886,
+        28.125
+      ]
+    ]
+  },
+  {
+    "id": "841",
+    "name": "Шуберт 1860 — лист r08c04",
+    "size": "49 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D1%87%D0%B0%D1%81%D1%82%D0%B8/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20r08c04.zip",
+    "category": "Шуберт 1860 европейской части",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/841.jpg",
+    "bounds": [
+      [
+        44.087585,
+        28.125
+      ],
+      [
+        46.55886,
+        31.640625
+      ]
+    ]
+  },
+  {
+    "id": "842",
+    "name": "Шуберт 1860 — лист r08c05",
+    "size": "68 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D1%87%D0%B0%D1%81%D1%82%D0%B8/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20r08c05.zip",
+    "category": "Шуберт 1860 европейской части",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/842.jpg",
+    "bounds": [
+      [
+        44.087585,
+        31.640625
+      ],
+      [
+        46.55886,
+        35.15625
+      ]
+    ]
+  },
+  {
+    "id": "843",
+    "name": "Шуберт 1860 — лист r08c06",
+    "size": "17 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D1%87%D0%B0%D1%81%D1%82%D0%B8/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20r08c06.zip",
+    "category": "Шуберт 1860 европейской части",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/843.jpg",
+    "bounds": [
+      [
+        44.087585,
+        35.15625
+      ],
+      [
+        46.55886,
+        38.671875
+      ]
+    ]
+  },
+  {
+    "id": "844",
+    "name": "Шуберт 1860 — лист r08c07",
+    "size": "1 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D1%87%D0%B0%D1%81%D1%82%D0%B8/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20r08c07.zip",
+    "category": "Шуберт 1860 европейской части",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/844.jpg",
+    "bounds": [
+      [
+        44.087585,
+        38.671875
+      ],
+      [
+        46.55886,
+        42.1875
+      ]
+    ]
+  },
+  {
+    "id": "845",
+    "name": "Шуберт 1860 — лист r08c08",
+    "size": "1 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20%D0%B5%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D1%87%D0%B0%D1%81%D1%82%D0%B8/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20r08c08.zip",
+    "category": "Шуберт 1860 европейской части",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/845.jpg",
+    "bounds": [
+      [
+        44.087585,
+        42.1875
+      ],
+      [
+        46.55886,
+        45.703125
+      ]
+    ]
   }
 ]
