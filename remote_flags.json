@@ -1,6 +1,6 @@
 {
     "version":  1,
-    "updated":  "2026-12-02T10:56:30Z",
+    "updated":  "2026-12-02T12:10:29Z",
     "ads":  {
                 "enabled":  true,
                 "warmup_sessions":  0,
@@ -20,7 +20,7 @@
                                  "map_select":  {
                                                     "enabled":  true,
                                                     "ids":  [
-
+                                                                "84k-Minsk"
                                                             ],
                                                     "years":  [
 
