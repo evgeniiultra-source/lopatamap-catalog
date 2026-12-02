@@ -1,0 +1,23 @@
+{
+    "items":  [
+                  {
+                      "id":  "rare-84k-minsk",
+                      "name":  "84k-Minsk (сшитая)",
+                      "bounds":  [
+                                     [
+                                         53.85,
+                                         27.45
+                                     ],
+                                     [
+                                         53.95,
+                                         27.65
+                                     ]
+                                 ],
+                      "category":  "Редкие",
+                      "url":  "https://huggingface.co/datasets/evgeniiGAns/MAPS-RARE/resolve/main/84k-Minsk/84k-Minsk.zip",
+                      "size":  "24 MB"
+                  }
+              ],
+    "version":  1,
+    "updated":  "2026-12-02T12:01:21Z"
+}
