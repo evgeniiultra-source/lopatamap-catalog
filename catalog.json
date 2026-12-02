@@ -11896,5 +11896,131 @@
         30.9375
       ]
     ]
+  },
+  {
+    "id": "788",
+    "name": "Россия — 1850 - Карта Менде Нижегородской губернии на Андроид",
+    "size": "482 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/%D0%9C%D0%B5%D0%BD%D0%B4%D0%B5/1850%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%9C%D0%B5%D0%BD%D0%B4%D0%B5%20%D0%9D%D0%B8%D0%B6%D0%B5%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D1%81%D0%BA%D0%BE%D0%B9%20%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "Россия — Менде",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/788.jpg",
+    "bounds": [
+      [
+        54.329338,
+        41.879883
+      ],
+      [
+        57.20771,
+        46.604004
+      ]
+    ]
+  },
+  {
+    "id": "789",
+    "name": "Россия — 1853 - Карта Менде Тверской губернии на Андроид",
+    "size": "161 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/%D0%9C%D0%B5%D0%BD%D0%B4%D0%B5/1853%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%9C%D0%B5%D0%BD%D0%B4%D0%B5%20%D0%A2%D0%B2%D0%B5%D1%80%D1%81%D0%BA%D0%BE%D0%B9%20%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "Россия — Менде",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/789.jpg",
+    "bounds": [
+      [
+        55.848104,
+        31.717213
+      ],
+      [
+        58.976807,
+        38.377414
+      ]
+    ]
+  },
+  {
+    "id": "790",
+    "name": "Россия — 1857 - Карта Менде Ярославской губернии на Андроид",
+    "size": "143 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/%D0%9C%D0%B5%D0%BD%D0%B4%D0%B5/1857%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%9C%D0%B5%D0%BD%D0%B4%D0%B5%20%D0%AF%D1%80%D0%BE%D1%81%D0%BB%D0%B0%D0%B2%D1%81%D0%BA%D0%BE%D0%B9%20%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "Россия — Менде",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/790.jpg",
+    "bounds": [
+      [
+        56.717258,
+        37.33564
+      ],
+      [
+        59.039127,
+        41.215267
+      ]
+    ]
+  },
+  {
+    "id": "791",
+    "name": "Россия — 1861 - Карта Менде Симбирской губернии на Андроид",
+    "size": "160 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/%D0%9C%D0%B5%D0%BD%D0%B4%D0%B5/1861%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%9C%D0%B5%D0%BD%D0%B4%D0%B5%20%D0%A1%D0%B8%D0%BC%D0%B1%D0%B8%D1%80%D1%81%D0%BA%D0%BE%D0%B9%20%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "Россия — Менде",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/791.jpg",
+    "bounds": [
+      [
+        52.765594,
+        45.373619
+      ],
+      [
+        55.951996,
+        50.213493
+      ]
+    ]
+  },
+  {
+    "id": "792",
+    "name": "Россия — 1862 - Карта Менде Тамбовской губернии на Андроид",
+    "size": "245 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/%D0%9C%D0%B5%D0%BD%D0%B4%D0%B5/1862%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%9C%D0%B5%D0%BD%D0%B4%D0%B5%20%D0%A2%D0%B0%D0%BC%D0%B1%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B9%20%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "Россия — Менде",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/792.jpg",
+    "bounds": [
+      [
+        51.258965,
+        38.48146
+      ],
+      [
+        55.165725,
+        43.63138
+      ]
+    ]
+  },
+  {
+    "id": "793",
+    "name": "Россия — 1937 - Довоенная топографическая карта Восточной Пруссии Messtischblatt 1 25000 на Андроид",
+    "size": "339 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/%D0%94%D0%BE%D0%B2%D0%BE%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5/1937%20-%20%D0%94%D0%BE%D0%B2%D0%BE%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F%20%D1%82%D0%BE%D0%BF%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0%20%D0%92%D0%BE%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%BE%D0%B9%20%D0%9F%D1%80%D1%83%D1%81%D1%81%D0%B8%D0%B8%20Messtischblatt%201%2025000%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "Россия — довоенные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/793.jpg",
+    "bounds": [
+      [
+        54.299145,
+        19.499142
+      ],
+      [
+        55.300758,
+        21.25001
+      ]
+    ]
+  },
+  {
+    "id": "794",
+    "name": "Россия — 1939 - Подробная финская карта севера и центра Ленинградской области на Андроид",
+    "size": "397 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/%D0%94%D0%BE%D0%B2%D0%BE%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5/1939%20-%20%D0%9F%D0%BE%D0%B4%D1%80%D0%BE%D0%B1%D0%BD%D0%B0%D1%8F%20%D1%84%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0%20%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0%20%D0%B8%20%D1%86%D0%B5%D0%BD%D1%82%D1%80%D0%B0%20%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%B4%D1%81%D0%BA%D0%BE%D0%B9%20%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B8%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "Россия — довоенные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/794.jpg",
+    "bounds": [
+      [
+        59.96051,
+        29.597168
+      ],
+      [
+        61.047651,
+        30.893555
+      ]
+    ]
   }
 ]
