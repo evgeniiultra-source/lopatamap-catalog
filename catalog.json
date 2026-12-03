@@ -13684,7 +13684,7 @@
     "name": "Россия — Барабинский окр 1926 1:420k — лист 01c01",
     "size": "43 MB",
     "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/%D0%91%D0%B0%D1%80%D0%B0%D0%B1%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BE%D0%BA%D1%80%201926%201-420%D0%9A/%D0%91%D0%B0%D1%80%D0%B0%D0%B1%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BE%D0%BA%D1%80%201926%201-420%D0%9A%20r01c01.zip",
-    "category": "Россия — Барабинский окр 1926 1:420k",
+    "category": "Россия — Барабинский окр 1926 1:1 000",
     "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/887.jpg",
     "bounds": [
       [
@@ -13702,7 +13702,7 @@
     "name": "Россия — Белебеевский кантон 1926 1:252k — лист 01c01",
     "size": "58 MB",
     "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/%D0%91%D0%B5%D0%BB%D0%B5%D0%B1%D0%B5%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BA%D0%B0%D0%BD%D1%82%D0%BE%D0%BD%201926%201-252%D0%9A/%D0%91%D0%B5%D0%BB%D0%B5%D0%B1%D0%B5%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BA%D0%B0%D0%BD%D1%82%D0%BE%D0%BD%201926%201-252%D0%9A%20r01c01.zip",
-    "category": "Россия — Белебеевский кантон 1926 1:252k",
+    "category": "Россия — Белебеевский кантон 1926 1:1 000",
     "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/888.jpg",
     "bounds": [
       [
@@ -13738,7 +13738,7 @@
     "name": "Россия — ВСНХ 1928 1:100k — лист 01c01",
     "size": "276 MB",
     "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/%D0%92%D0%A1%D0%9D%D0%A5%201928%201-100%D0%9A/%D0%92%D0%A1%D0%9D%D0%A5%201928%201-100%D0%9A%20r01c01.zip",
-    "category": "Россия — ВСНХ 1928 1:100k",
+    "category": "Россия — ВСНХ 1928 1:1 000",
     "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/890.jpg",
     "bounds": [
       [
@@ -13756,7 +13756,7 @@
     "name": "Россия — ВСНХ 1928 1:100k — лист 01c02",
     "size": "63 MB",
     "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/%D0%92%D0%A1%D0%9D%D0%A5%201928%201-100%D0%9A/%D0%92%D0%A1%D0%9D%D0%A5%201928%201-100%D0%9A%20r01c02.zip",
-    "category": "Россия — ВСНХ 1928 1:100k",
+    "category": "Россия — ВСНХ 1928 1:1 000",
     "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/891.jpg",
     "bounds": [
       [
@@ -13774,7 +13774,7 @@
     "name": "Россия — ВСНХ 1928 1:100k — лист 01c03",
     "size": "8 MB",
     "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/%D0%92%D0%A1%D0%9D%D0%A5%201928%201-100%D0%9A/%D0%92%D0%A1%D0%9D%D0%A5%201928%201-100%D0%9A%20r01c03.zip",
-    "category": "Россия — ВСНХ 1928 1:100k",
+    "category": "Россия — ВСНХ 1928 1:1 000",
     "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/892.jpg",
     "bounds": [
       [
@@ -13792,7 +13792,7 @@
     "name": "Россия — ВСНХ 1928 1:100k — лист 01c04",
     "size": "2 MB",
     "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/%D0%92%D0%A1%D0%9D%D0%A5%201928%201-100%D0%9A/%D0%92%D0%A1%D0%9D%D0%A5%201928%201-100%D0%9A%20r01c04.zip",
-    "category": "Россия — ВСНХ 1928 1:100k",
+    "category": "Россия — ВСНХ 1928 1:1 000",
     "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/893.jpg",
     "bounds": [
       [
@@ -13810,7 +13810,7 @@
     "name": "Россия — ВСНХ 1928 1:100k — лист 02c01",
     "size": "11 MB",
     "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/%D0%92%D0%A1%D0%9D%D0%A5%201928%201-100%D0%9A/%D0%92%D0%A1%D0%9D%D0%A5%201928%201-100%D0%9A%20r02c01.zip",
-    "category": "Россия — ВСНХ 1928 1:100k",
+    "category": "Россия — ВСНХ 1928 1:1 000",
     "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/894.jpg",
     "bounds": [
       [
@@ -13828,7 +13828,7 @@
     "name": "Россия — ВСНХ 1928 1:100k — лист 02c02",
     "size": "14 MB",
     "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/%D0%92%D0%A1%D0%9D%D0%A5%201928%201-100%D0%9A/%D0%92%D0%A1%D0%9D%D0%A5%201928%201-100%D0%9A%20r02c02.zip",
-    "category": "Россия — ВСНХ 1928 1:100k",
+    "category": "Россия — ВСНХ 1928 1:1 000",
     "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/895.jpg",
     "bounds": [
       [
@@ -13846,7 +13846,7 @@
     "name": "Россия — ВСНХ 1928 1:100k — лист 02c03",
     "size": "223 MB",
     "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/%D0%92%D0%A1%D0%9D%D0%A5%201928%201-100%D0%9A/%D0%92%D0%A1%D0%9D%D0%A5%201928%201-100%D0%9A%20r02c03.zip",
-    "category": "Россия — ВСНХ 1928 1:100k",
+    "category": "Россия — ВСНХ 1928 1:1 000",
     "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/896.jpg",
     "bounds": [
       [
@@ -13864,7 +13864,7 @@
     "name": "Россия — ВСНХ 1928 1:100k — лист 02c04",
     "size": "5 MB",
     "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/%D0%92%D0%A1%D0%9D%D0%A5%201928%201-100%D0%9A/%D0%92%D0%A1%D0%9D%D0%A5%201928%201-100%D0%9A%20r02c04.zip",
-    "category": "Россия — ВСНХ 1928 1:100k",
+    "category": "Россия — ВСНХ 1928 1:1 000",
     "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/897.jpg",
     "bounds": [
       [
@@ -13882,7 +13882,7 @@
     "name": "Россия — ВСНХ 1928 1:100k — лист 02c20",
     "size": "15 MB",
     "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/%D0%92%D0%A1%D0%9D%D0%A5%201928%201-100%D0%9A/%D0%92%D0%A1%D0%9D%D0%A5%201928%201-100%D0%9A%20r02c20.zip",
-    "category": "Россия — ВСНХ 1928 1:100k",
+    "category": "Россия — ВСНХ 1928 1:1 000",
     "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/898.jpg",
     "bounds": [
       [
@@ -13900,7 +13900,7 @@
     "name": "Россия — ВСНХ 1928 1:100k — лист 03c03",
     "size": "30 MB",
     "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/%D0%92%D0%A1%D0%9D%D0%A5%201928%201-100%D0%9A/%D0%92%D0%A1%D0%9D%D0%A5%201928%201-100%D0%9A%20r03c03.zip",
-    "category": "Россия — ВСНХ 1928 1:100k",
+    "category": "Россия — ВСНХ 1928 1:1 000",
     "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/899.jpg",
     "bounds": [
       [
@@ -13918,7 +13918,7 @@
     "name": "Россия — ВСНХ 1928 1:100k — лист 03c20",
     "size": "18 MB",
     "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/%D0%92%D0%A1%D0%9D%D0%A5%201928%201-100%D0%9A/%D0%92%D0%A1%D0%9D%D0%A5%201928%201-100%D0%9A%20r03c20.zip",
-    "category": "Россия — ВСНХ 1928 1:100k",
+    "category": "Россия — ВСНХ 1928 1:1 000",
     "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/900.jpg",
     "bounds": [
       [
@@ -13936,7 +13936,7 @@
     "name": "Россия — ВСНХ 1928 1:100k — лист 04c03",
     "size": "5 MB",
     "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/%D0%92%D0%A1%D0%9D%D0%A5%201928%201-100%D0%9A/%D0%92%D0%A1%D0%9D%D0%A5%201928%201-100%D0%9A%20r04c03.zip",
-    "category": "Россия — ВСНХ 1928 1:100k",
+    "category": "Россия — ВСНХ 1928 1:1 000",
     "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/901.jpg",
     "bounds": [
       [
@@ -13954,7 +13954,7 @@
     "name": "Россия — ВСНХ 1928 1:100k — лист 04c06",
     "size": "3 MB",
     "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/%D0%92%D0%A1%D0%9D%D0%A5%201928%201-100%D0%9A/%D0%92%D0%A1%D0%9D%D0%A5%201928%201-100%D0%9A%20r04c06.zip",
-    "category": "Россия — ВСНХ 1928 1:100k",
+    "category": "Россия — ВСНХ 1928 1:1 000",
     "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/902.jpg",
     "bounds": [
       [
@@ -13972,7 +13972,7 @@
     "name": "Россия — ВСНХ 1928 1:100k — лист 04c07",
     "size": "37 MB",
     "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/%D0%92%D0%A1%D0%9D%D0%A5%201928%201-100%D0%9A/%D0%92%D0%A1%D0%9D%D0%A5%201928%201-100%D0%9A%20r04c07.zip",
-    "category": "Россия — ВСНХ 1928 1:100k",
+    "category": "Россия — ВСНХ 1928 1:1 000",
     "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/903.jpg",
     "bounds": [
       [
@@ -13990,7 +13990,7 @@
     "name": "Россия — ВСНХ 1928 1:100k — лист 05c06",
     "size": "77 MB",
     "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/%D0%92%D0%A1%D0%9D%D0%A5%201928%201-100%D0%9A/%D0%92%D0%A1%D0%9D%D0%A5%201928%201-100%D0%9A%20r05c06.zip",
-    "category": "Россия — ВСНХ 1928 1:100k",
+    "category": "Россия — ВСНХ 1928 1:1 000",
     "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/904.jpg",
     "bounds": [
       [
@@ -14008,7 +14008,7 @@
     "name": "Россия — ВСНХ 1928 1:100k — лист 05c07",
     "size": "39 MB",
     "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/%D0%92%D0%A1%D0%9D%D0%A5%201928%201-100%D0%9A/%D0%92%D0%A1%D0%9D%D0%A5%201928%201-100%D0%9A%20r05c07.zip",
-    "category": "Россия — ВСНХ 1928 1:100k",
+    "category": "Россия — ВСНХ 1928 1:1 000",
     "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/905.jpg",
     "bounds": [
       [
@@ -14026,7 +14026,7 @@
     "name": "Россия — ВСНХ 1928 1:100k — лист 06c05",
     "size": "23 MB",
     "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/%D0%92%D0%A1%D0%9D%D0%A5%201928%201-100%D0%9A/%D0%92%D0%A1%D0%9D%D0%A5%201928%201-100%D0%9A%20r06c05.zip",
-    "category": "Россия — ВСНХ 1928 1:100k",
+    "category": "Россия — ВСНХ 1928 1:1 000",
     "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/906.jpg",
     "bounds": [
       [
@@ -14044,7 +14044,7 @@
     "name": "Россия — ВСНХ 1928 1:100k — лист 06c06",
     "size": "26 MB",
     "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/%D0%92%D0%A1%D0%9D%D0%A5%201928%201-100%D0%9A/%D0%92%D0%A1%D0%9D%D0%A5%201928%201-100%D0%9A%20r06c06.zip",
-    "category": "Россия — ВСНХ 1928 1:100k",
+    "category": "Россия — ВСНХ 1928 1:1 000",
     "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/907.jpg",
     "bounds": [
       [
@@ -14062,7 +14062,7 @@
     "name": "Россия — ВСНХ 1928 1:100k — лист 08c03",
     "size": "26 MB",
     "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/%D0%92%D0%A1%D0%9D%D0%A5%201928%201-100%D0%9A/%D0%92%D0%A1%D0%9D%D0%A5%201928%201-100%D0%9A%20r08c03.zip",
-    "category": "Россия — ВСНХ 1928 1:100k",
+    "category": "Россия — ВСНХ 1928 1:1 000",
     "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/908.jpg",
     "bounds": [
       [
@@ -14080,7 +14080,7 @@
     "name": "Россия — ВСНХ 1928 1:100k — лист 08c04",
     "size": "24 MB",
     "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/%D0%92%D0%A1%D0%9D%D0%A5%201928%201-100%D0%9A/%D0%92%D0%A1%D0%9D%D0%A5%201928%201-100%D0%9A%20r08c04.zip",
-    "category": "Россия — ВСНХ 1928 1:100k",
+    "category": "Россия — ВСНХ 1928 1:1 000",
     "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/909.jpg",
     "bounds": [
       [
@@ -14098,7 +14098,7 @@
     "name": "Россия — ВСНХ 1928 1:100k — лист 09c04",
     "size": "26 MB",
     "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/%D0%92%D0%A1%D0%9D%D0%A5%201928%201-100%D0%9A/%D0%92%D0%A1%D0%9D%D0%A5%201928%201-100%D0%9A%20r09c04.zip",
-    "category": "Россия — ВСНХ 1928 1:100k",
+    "category": "Россия — ВСНХ 1928 1:1 000",
     "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/910.jpg",
     "bounds": [
       [
@@ -14116,7 +14116,7 @@
     "name": "Россия — ВСНХ 1928 1:100k — лист 09c05",
     "size": "17 MB",
     "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/%D0%92%D0%A1%D0%9D%D0%A5%201928%201-100%D0%9A/%D0%92%D0%A1%D0%9D%D0%A5%201928%201-100%D0%9A%20r09c05.zip",
-    "category": "Россия — ВСНХ 1928 1:100k",
+    "category": "Россия — ВСНХ 1928 1:1 000",
     "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/911.jpg",
     "bounds": [
       [
@@ -14134,7 +14134,7 @@
     "name": "Россия — kавказ 1877 1:210k — лист 01c01",
     "size": "340 MB",
     "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/%D0%9A%D0%B0%D0%B2%D0%BA%D0%B0%D0%B7%201877%201-210%D0%9A/%D0%9A%D0%B0%D0%B2%D0%BA%D0%B0%D0%B7%201877%201-210%D0%9A%20r01c01.zip",
-    "category": "Россия — kавказ 1877 1:210k",
+    "category": "Россия — Кавказ 1877 1:1 000",
     "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/912.jpg",
     "bounds": [
       [
@@ -14152,7 +14152,7 @@
     "name": "Россия — kавказ 1877 1:210k — лист 01c02",
     "size": "16 MB",
     "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/%D0%9A%D0%B0%D0%B2%D0%BA%D0%B0%D0%B7%201877%201-210%D0%9A/%D0%9A%D0%B0%D0%B2%D0%BA%D0%B0%D0%B7%201877%201-210%D0%9A%20r01c02.zip",
-    "category": "Россия — kавказ 1877 1:210k",
+    "category": "Россия — Кавказ 1877 1:1 000",
     "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/913.jpg",
     "bounds": [
       [
@@ -14170,7 +14170,7 @@
     "name": "Россия — kавказ 1926 1:210k — лист 01c01",
     "size": "17 MB",
     "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/%D0%9A%D0%B0%D0%B2%D0%BA%D0%B0%D0%B7%201926%201-210%D0%9A/%D0%9A%D0%B0%D0%B2%D0%BA%D0%B0%D0%B7%201926%201-210%D0%9A%20r01c01.zip",
-    "category": "Россия — kавказ 1926 1:210k",
+    "category": "Россия — Кавказ 1926 1:1 000",
     "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/914.jpg",
     "bounds": [
       [
@@ -14188,7 +14188,7 @@
     "name": "Россия — kанский окр 1926 1:336k — лист 01c01",
     "size": "58 MB",
     "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/%D0%9A%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BE%D0%BA%D1%80%201926%201-336%D0%9A/%D0%9A%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BE%D0%BA%D1%80%201926%201-336%D0%9A%20r01c01.zip",
-    "category": "Россия — kанский окр 1926 1:336k",
+    "category": "Россия — Канский окр 1926 1:1 000",
     "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/915.jpg",
     "bounds": [
       [
@@ -14206,7 +14206,7 @@
     "name": "Россия — kрасноярский окр 1920 1:336k — лист 01c01",
     "size": "26 MB",
     "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D1%8F%D1%80%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BE%D0%BA%D1%80%201920%201-336%D0%9A/%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D1%8F%D1%80%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BE%D0%BA%D1%80%201920%201-336%D0%9A%20r01c01.zip",
-    "category": "Россия — kрасноярский окр 1920 1:336k",
+    "category": "Россия — Красноярский окр 1920 1:1 000",
     "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/916.jpg",
     "bounds": [
       [
@@ -14224,7 +14224,7 @@
     "name": "Россия — Омская губ 1924 1:420k — лист 01c01",
     "size": "83 MB",
     "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/%D0%9E%D0%BC%D1%81%D0%BA%D0%B0%D1%8F%20%D0%B3%D1%83%D0%B1%201924%201-420%D0%9A/%D0%9E%D0%BC%D1%81%D0%BA%D0%B0%D1%8F%20%D0%B3%D1%83%D0%B1%201924%201-420%D0%9A%20r01c01.zip",
-    "category": "Россия — Омская губ 1924 1:420k",
+    "category": "Россия — Омская губ 1924 1:1 000",
     "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/917.jpg",
     "bounds": [
       [
@@ -14242,7 +14242,7 @@
     "name": "Россия — Татарстан 1935 1:200k — лист 01c01",
     "size": "64 MB",
     "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/%D0%A2%D0%B0%D1%82%D0%B0%D1%80%D1%81%D1%82%D0%B0%D0%BD%201935%201-200%D0%9A/%D0%A2%D0%B0%D1%82%D0%B0%D1%80%D1%81%D1%82%D0%B0%D0%BD%201935%201-200%D0%9A%20r01c01.zip",
-    "category": "Россия — Татарстан 1935 1:200k",
+    "category": "Россия — Татарстан 1935 1:1 000",
     "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/918.jpg",
     "bounds": [
       [
@@ -14260,7 +14260,7 @@
     "name": "Россия — Тобольская губ 1920 1:420k — лист 01c01",
     "size": "85 MB",
     "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/%D0%A2%D0%BE%D0%B1%D0%BE%D0%BB%D1%8C%D1%81%D0%BA%D0%B0%D1%8F%20%D0%B3%D1%83%D0%B1%201920%201-420%D0%9A/%D0%A2%D0%BE%D0%B1%D0%BE%D0%BB%D1%8C%D1%81%D0%BA%D0%B0%D1%8F%20%D0%B3%D1%83%D0%B1%201920%201-420%D0%9A%20r01c01.zip",
-    "category": "Россия — Тобольская губ 1920 1:420k",
+    "category": "Россия — Тобольская губ 1920 1:1 000",
     "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/919.jpg",
     "bounds": [
       [
@@ -14278,7 +14278,7 @@
     "name": "Россия — Томская губ 1920 VII-VIII 1:420k — лист 01c01",
     "size": "66 MB",
     "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/%D0%A2%D0%BE%D0%BC%D1%81%D0%BA%D0%B0%D1%8F%20%D0%B3%D1%83%D0%B1%201920%20VII-VIII%201-420%D0%9A/%D0%A2%D0%BE%D0%BC%D1%81%D0%BA%D0%B0%D1%8F%20%D0%B3%D1%83%D0%B1%201920%20VII-VIII%201-420%D0%9A%20r01c01.zip",
-    "category": "Россия — Томская губ 1920 VII-VIII 1:420k",
+    "category": "Россия — Томская губ 1920 VII-VIII 1:1 000",
     "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/920.jpg",
     "bounds": [
       [
@@ -14296,7 +14296,7 @@
     "name": "Россия — Томская губ 1924 VII-VIII 1:420k — лист 01c01",
     "size": "56 MB",
     "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/%D0%A2%D0%BE%D0%BC%D1%81%D0%BA%D0%B0%D1%8F%20%D0%B3%D1%83%D0%B1%201924%20VII-VIII%201-420%D0%9A/%D0%A2%D0%BE%D0%BC%D1%81%D0%BA%D0%B0%D1%8F%20%D0%B3%D1%83%D0%B1%201924%20VII-VIII%201-420%D0%9A%20r01c01.zip",
-    "category": "Россия — Томская губ 1924 VII-VIII 1:420k",
+    "category": "Россия — Томская губ 1924 VII-VIII 1:1 000",
     "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/921.jpg",
     "bounds": [
       [
@@ -14314,7 +14314,7 @@
     "name": "Россия — Томская-Енисейская 1920 1:420k — лист 01c01",
     "size": "53 MB",
     "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/%D0%A2%D0%BE%D0%BC%D1%81%D0%BA%D0%B0%D1%8F-%D0%95%D0%BD%D0%B8%D1%81%D0%B5%D0%B9%D1%81%D0%BA%D0%B0%D1%8F%201920%201-420%D0%9A/%D0%A2%D0%BE%D0%BC%D1%81%D0%BA%D0%B0%D1%8F-%D0%95%D0%BD%D0%B8%D1%81%D0%B5%D0%B9%D1%81%D0%BA%D0%B0%D1%8F%201920%201-420%D0%9A%20r01c01.zip",
-    "category": "Россия — Томская-Енисейская 1920 1:420k",
+    "category": "Россия — Томская-Енисейская 1920 1:1 000",
     "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/922.jpg",
     "bounds": [
       [
@@ -14332,7 +14332,7 @@
     "name": "Россия — Шуберт 1860 Подмосковье 1:84k — лист 01c01",
     "size": "353 MB",
     "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20%D0%9F%D0%BE%D0%B4%D0%BC%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D1%8C%D0%B5%201-84%D0%9A/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20%D0%9F%D0%BE%D0%B4%D0%BC%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D1%8C%D0%B5%201-84%D0%9A%20r01c01.zip",
-    "category": "Россия — Шуберт 1860 Подмосковье 1:84k",
+    "category": "Россия — Шуберт 1860 Подмосковье 1:1 000",
     "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/923.jpg",
     "bounds": [
       [
@@ -14350,7 +14350,7 @@
     "name": "Россия — Шуберт 1860 Подмосковье 1:84k — лист 01c02",
     "size": "118 MB",
     "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20%D0%9F%D0%BE%D0%B4%D0%BC%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D1%8C%D0%B5%201-84%D0%9A/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20%D0%9F%D0%BE%D0%B4%D0%BC%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D1%8C%D0%B5%201-84%D0%9A%20r01c02.zip",
-    "category": "Россия — Шуберт 1860 Подмосковье 1:84k",
+    "category": "Россия — Шуберт 1860 Подмосковье 1:1 000",
     "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/924.jpg",
     "bounds": [
       [
@@ -14368,7 +14368,7 @@
     "name": "Россия — Шуберт 1860 Подмосковье 1:84k — лист 02c01",
     "size": "10 MB",
     "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20%D0%9F%D0%BE%D0%B4%D0%BC%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D1%8C%D0%B5%201-84%D0%9A/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20%D0%9F%D0%BE%D0%B4%D0%BC%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D1%8C%D0%B5%201-84%D0%9A%20r02c01.zip",
-    "category": "Россия — Шуберт 1860 Подмосковье 1:84k",
+    "category": "Россия — Шуберт 1860 Подмосковье 1:1 000",
     "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/925.jpg",
     "bounds": [
       [
@@ -14386,7 +14386,7 @@
     "name": "Россия — Шуберт 1860 Подмосковье 1:84k — лист 02c02",
     "size": "10 MB",
     "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20%D0%9F%D0%BE%D0%B4%D0%BC%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D1%8C%D0%B5%201-84%D0%9A/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201860%20%D0%9F%D0%BE%D0%B4%D0%BC%D0%BE%D1%81%D0%BA%D0%BE%D0%B2%D1%8C%D0%B5%201-84%D0%9A%20r02c02.zip",
-    "category": "Россия — Шуберт 1860 Подмосковье 1:84k",
+    "category": "Россия — Шуберт 1860 Подмосковье 1:1 000",
     "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/926.jpg",
     "bounds": [
       [
@@ -14404,7 +14404,7 @@
     "name": "Россия — Шуберт 1919 Поволжье 1:126k — лист 01c01",
     "size": "327 MB",
     "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201919%20%D0%9F%D0%BE%D0%B2%D0%BE%D0%BB%D0%B6%D1%8C%D0%B5%201-126%D0%9A/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201919%20%D0%9F%D0%BE%D0%B2%D0%BE%D0%BB%D0%B6%D1%8C%D0%B5%201-126%D0%9A%20r01c01.zip",
-    "category": "Россия — Шуберт 1919 Поволжье 1:126k",
+    "category": "Россия — Шуберт 1919 Поволжье 1:1 000",
     "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/927.jpg",
     "bounds": [
       [
@@ -14422,7 +14422,7 @@
     "name": "Россия — Шуберт 1919 Поволжье 1:126k — лист 02c01",
     "size": "39 MB",
     "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201919%20%D0%9F%D0%BE%D0%B2%D0%BE%D0%BB%D0%B6%D1%8C%D0%B5%201-126%D0%9A/%D0%A8%D1%83%D0%B1%D0%B5%D1%80%D1%82%201919%20%D0%9F%D0%BE%D0%B2%D0%BE%D0%BB%D0%B6%D1%8C%D0%B5%201-126%D0%9A%20r02c01.zip",
-    "category": "Россия — Шуберт 1919 Поволжье 1:126k",
+    "category": "Россия — Шуберт 1919 Поволжье 1:1 000",
     "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/928.jpg",
     "bounds": [
       [
@@ -14440,7 +14440,7 @@
     "name": "Россия — Щегловский уезд 1919 1:210k — лист 01c01",
     "size": "20 MB",
     "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/%D0%A9%D0%B5%D0%B3%D0%BB%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%20%D1%83%D0%B5%D0%B7%D0%B4%201919%201-210%D0%9A/%D0%A9%D0%B5%D0%B3%D0%BB%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%20%D1%83%D0%B5%D0%B7%D0%B4%201919%201-210%D0%9A%20r01c01.zip",
-    "category": "Россия — Щегловский уезд 1919 1:210k",
+    "category": "Россия — Щегловский уезд 1919 1:1 000",
     "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/929.jpg",
     "bounds": [
       [
