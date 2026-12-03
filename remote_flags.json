@@ -1,6 +1,6 @@
 {
     "version":  1,
-    "updated":  "2026-12-02T16:43:55Z",
+    "updated":  "2026-12-03T11:55:35Z",
     "ads":  {
                 "enabled":  false,
                 "warmup_sessions":  3,
@@ -47,9 +47,9 @@
                           }
             },
     "donations":  {
-                      "enabled":  false,
-                      "url":  "",
-                      "prompt_after_downloads":  10,
+                      "enabled":  true,
+                      "url":  "https://evgeniiultra-source.github.io/lopatamap-catalog/donate.html",
+                      "prompt_after_downloads":  999999,
                       "prompt_cooldown_days":  30
                   }
 }
