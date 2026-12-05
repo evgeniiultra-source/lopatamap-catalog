@@ -1,6 +1,7 @@
 {
+    "notes":  "Обновление: исправления и улучшения.",
     "apk":  "https://huggingface.co/datasets/evgeniiGAns/lopatamap-updates/resolve/main/LOPATAMAP-RU.apk",
     "min":  "1.9.0",
     "latest":  "1.11.0",
-    "notes":  "Обновление: исправления и улучшения."
+    "apk_arm64":  ""
 }
