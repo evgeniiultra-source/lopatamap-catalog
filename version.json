@@ -1,6 +1,6 @@
 {
-    "apk":  "https://github.com/evgeniiultra-source/lopatamap-catalog/releases/download/ru-1.11.0/LOPATAMAP-RU-1.11.0.apk",
+    "apk":  "https://huggingface.co/datasets/evgeniiGAns/lopatamap-updates/resolve/main/LOPATAMAP-RU.apk",
     "min":  "1.9.0",
     "latest":  "1.11.0",
-    "notes":  "Новая версия: обновления и исправления."
+    "notes":  "Обновление: исправления и улучшения."
 }
