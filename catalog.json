@@ -14578,5 +14578,23 @@
         180.0
       ]
     ]
+  },
+  {
+    "id": "937",
+    "name": "Беларусь — Брестская область 24К, 1912",
+    "size": "710 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%91%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D1%8C/24%D0%9A%201912/24k-Brest-Obl1912.zip",
+    "category": "Беларусь — 24К 1912",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/937.jpg",
+    "bounds": [
+      [
+        51.399206,
+        22.851562
+      ],
+      [
+        53.540307,
+        27.421875
+      ]
+    ]
   }
 ]
