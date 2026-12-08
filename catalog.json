@@ -14596,5 +14596,3749 @@
         27.421875
       ]
     ]
+  },
+  {
+    "id": "938",
+    "name": "РФ — План генерального межевания Нижегородского уезда для навигатора на Андроид",
+    "size": "63 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1800%20-%20%D0%9F%D0%BB%D0%B0%D0%BD%20%D0%B3%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BC%D0%B5%D0%B6%D0%B5%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%9D%D0%B8%D0%B6%D0%B5%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%83%D0%B5%D0%B7%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/938.jpg",
+    "bounds": [
+      [
+        55.461094,
+        43.320631
+      ],
+      [
+        56.424596,
+        44.831101
+      ]
+    ]
+  },
+  {
+    "id": "939",
+    "name": "РФ — План генерального межевания Княгининского уезда для навигатора на Андроид",
+    "size": "94 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1800%20-%20%D0%9F%D0%BB%D0%B0%D0%BD%20%D0%B3%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BC%D0%B5%D0%B6%D0%B5%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%9A%D0%BD%D1%8F%D0%B3%D0%B8%D0%BD%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%83%D0%B5%D0%B7%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/939.jpg",
+    "bounds": [
+      [
+        55.011085,
+        44.090456
+      ],
+      [
+        56.482767,
+        45.978544
+      ]
+    ]
+  },
+  {
+    "id": "940",
+    "name": "РФ — План генерального межевания Семёновского уезда для навигатора на Андроид",
+    "size": "143 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1800%20-%20%D0%9F%D0%BB%D0%B0%D0%BD%20%D0%B3%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BC%D0%B5%D0%B6%D0%B5%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%A1%D0%B5%D0%BC%D1%91%D0%BD%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%83%D0%B5%D0%B7%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/940.jpg",
+    "bounds": [
+      [
+        56.072485,
+        43.24312
+      ],
+      [
+        57.263303,
+        46.676279
+      ]
+    ]
+  },
+  {
+    "id": "941",
+    "name": "РФ — План генерального межевания Тверского уезда для навигатора на Андроид",
+    "size": "96 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1800%20-%20%D0%9F%D0%BB%D0%B0%D0%BD%20%D0%B3%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BC%D0%B5%D0%B6%D0%B5%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%A2%D0%B2%D0%B5%D1%80%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%83%D0%B5%D0%B7%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/941.jpg",
+    "bounds": [
+      [
+        56.243405,
+        34.799688
+      ],
+      [
+        57.354678,
+        36.859597
+      ]
+    ]
+  },
+  {
+    "id": "942",
+    "name": "РФ — План генерального межевания Саратовского уезда для навигатора на Андроид",
+    "size": "95 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1805%20-%20%D0%9F%D0%BB%D0%B0%D0%BD%20%D0%B3%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BC%D0%B5%D0%B6%D0%B5%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%A1%D0%B0%D1%80%D0%B0%D1%82%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%83%D0%B5%D0%B7%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/942.jpg",
+    "bounds": [
+      [
+        51.152256,
+        45.23448
+      ],
+      [
+        52.607577,
+        46.74506
+      ]
+    ]
+  },
+  {
+    "id": "943",
+    "name": "РФ — План генерального межевания Саратовского уезда (луговая сторона) для навигатора на Андроид",
+    "size": "120 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1805%20-%20%D0%9F%D0%BB%D0%B0%D0%BD%20%D0%B3%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BC%D0%B5%D0%B6%D0%B5%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%A1%D0%B0%D1%80%D0%B0%D1%82%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%83%D0%B5%D0%B7%D0%B4%D0%B0%20%28%D0%BB%D1%83%D0%B3%D0%BE%D0%B2%D0%B0%D1%8F%20%D1%81%D1%82%D0%BE%D1%80%D0%BE%D0%BD%D0%B0%29%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/943.jpg",
+    "bounds": [
+      [
+        51.08281,
+        45.726724
+      ],
+      [
+        51.801597,
+        46.962655
+      ]
+    ]
+  },
+  {
+    "id": "944",
+    "name": "РФ — План генерального межевания Славяносербского уезда для навигатора на Андроид",
+    "size": "44 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1805%20-%20%D0%9F%D0%BB%D0%B0%D0%BD%20%D0%B3%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BC%D0%B5%D0%B6%D0%B5%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%A1%D0%BB%D0%B0%D0%B2%D1%8F%D0%BD%D0%BE%D1%81%D0%B5%D1%80%D0%B1%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%83%D0%B5%D0%B7%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/944.jpg",
+    "bounds": [
+      [
+        48.06693,
+        38.099551
+      ],
+      [
+        48.990468,
+        39.95356
+      ]
+    ]
+  },
+  {
+    "id": "945",
+    "name": "РФ — План генерального межевания Ардатовского уезда Симбирской губернии для навигатора на Андроид",
+    "size": "70 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1808%20-%20%D0%9F%D0%BB%D0%B0%D0%BD%20%D0%B3%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BC%D0%B5%D0%B6%D0%B5%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%90%D1%80%D0%B4%D0%B0%D1%82%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%83%D0%B5%D0%B7%D0%B4%D0%B0%20%D0%A1%D0%B8%D0%BC%D0%B1%D0%B8%D1%80%D1%81%D0%BA%D0%BE%D0%B9%20%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/945.jpg",
+    "bounds": [
+      [
+        54.13931,
+        45.352418
+      ],
+      [
+        55.154619,
+        46.502543
+      ]
+    ]
+  },
+  {
+    "id": "946",
+    "name": "РФ — План генерального межевания Симбирского уезда для навигатора на Андроид",
+    "size": "66 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1808%20-%20%D0%9F%D0%BB%D0%B0%D0%BD%20%D0%B3%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BC%D0%B5%D0%B6%D0%B5%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%A1%D0%B8%D0%BC%D0%B1%D0%B8%D1%80%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%83%D0%B5%D0%B7%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/946.jpg",
+    "bounds": [
+      [
+        53.777409,
+        47.006729
+      ],
+      [
+        54.899494,
+        48.997578
+      ]
+    ]
+  },
+  {
+    "id": "947",
+    "name": "РФ — Карта Меленковской округи Владимирской губернии для навигатора на Андроид",
+    "size": "28 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1810%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%9C%D0%B5%D0%BB%D0%B5%D0%BD%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B9%20%D0%BE%D0%BA%D1%80%D1%83%D0%B3%D0%B8%20%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80%D1%81%D0%BA%D0%BE%D0%B9%20%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/947.jpg",
+    "bounds": [
+      [
+        54.599718,
+        40.461548
+      ],
+      [
+        56.048188,
+        42.384144
+      ]
+    ]
+  },
+  {
+    "id": "948",
+    "name": "РФ — Военная топографическая карта Крыма для навигатора на Андроид, составленная генерал-майором С. А. Мухиным",
+    "size": "64 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1817%20-%20%D0%92%D0%BE%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F%20%D1%82%D0%BE%D0%BF%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0%20%D0%9A%D1%80%D1%8B%D0%BC%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4%2C%20%D1%81%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F%20%D0%B3%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D0%BB-%D0%BC%D0%B0%D0%B9%D0%BE%D1%80%D0%BE%D0%BC%20%D0%A1.%20%D0%90.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/948.jpg",
+    "bounds": [
+      [
+        84.29563474044521,
+        -166.72576904296875
+      ],
+      [
+        84.3100853637327,
+        -166.45660400390625
+      ]
+    ]
+  },
+  {
+    "id": "949",
+    "name": "РФ — Карта Красного Села и окрестностей начала 19 века для навигатора на Андроид",
+    "size": "46 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1821%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%A1%D0%B5%D0%BB%D0%B0%20%D0%B8%20%D0%BE%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B5%D0%B9%20%D0%BD%D0%B0%D1%87%D0%B0%D0%BB%D0%B0%2019%20%D0%B2%D0%B5%D0%BA%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/949.jpg",
+    "bounds": [
+      [
+        59.619249,
+        29.926509
+      ],
+      [
+        59.810009,
+        30.287024
+      ]
+    ]
+  },
+  {
+    "id": "950",
+    "name": "РФ — Карта юго-западных окрестностей Красного Села 1825 года для навигатора на Андроид",
+    "size": "44 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1825%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D1%8E%D0%B3%D0%BE-%D0%B7%D0%B0%D0%BF%D0%B0%D0%B4%D0%BD%D1%8B%D1%85%20%D0%BE%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B5%D0%B9%20%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%A1%D0%B5%D0%BB%D0%B0%201825%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/950.jpg",
+    "bounds": [
+      [
+        59.600266,
+        29.855809
+      ],
+      [
+        59.75654,
+        30.13044
+      ]
+    ]
+  },
+  {
+    "id": "951",
+    "name": "РФ — Карта кварталов Архангельска 1828 года для навигатора на Андроид",
+    "size": "69 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1828%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%BA%D0%B2%D0%B0%D1%80%D1%82%D0%B0%D0%BB%D0%BE%D0%B2%20%D0%90%D1%80%D1%85%D0%B0%D0%BD%D0%B3%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%B0%201828%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/951.jpg",
+    "bounds": [
+      [
+        64.524673,
+        40.502274
+      ],
+      [
+        64.567146,
+        40.567711
+      ]
+    ]
+  },
+  {
+    "id": "952",
+    "name": "РФ — Карта Гатчины 1836 г. для навигатора на Андроид",
+    "size": "11 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1836%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%93%D0%B0%D1%82%D1%87%D0%B8%D0%BD%D1%8B%201836%20%D0%B3.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/952.jpg",
+    "bounds": [
+      [
+        59.54684887324843,
+        30.05584716796875
+      ],
+      [
+        59.58997510773554,
+        30.157470703125
+      ]
+    ]
+  },
+  {
+    "id": "953",
+    "name": "РФ — Семитопографическая карта окрестности Ст.-Петербурга 1840 г. для навигатора на Андроид",
+    "size": "31 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1840%20-%20%D0%A1%D0%B5%D0%BC%D0%B8%D1%82%D0%BE%D0%BF%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0%20%D0%BE%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B8%20%D0%A1%D1%82.-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%D0%B0%201840%20%D0%B3.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/953.jpg",
+    "bounds": [
+      [
+        59.526357,
+        29.387984
+      ],
+      [
+        60.011175,
+        30.726951
+      ]
+    ]
+  },
+  {
+    "id": "954",
+    "name": "РФ — Карта Менде Рязанской губернии для навигатора на Андроид",
+    "size": "128 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1850%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%9C%D0%B5%D0%BD%D0%B4%D0%B5%20%D0%A0%D1%8F%D0%B7%D0%B0%D0%BD%D1%81%D0%BA%D0%BE%D0%B9%20%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/954.jpg",
+    "bounds": [
+      [
+        52.973049,
+        38.498432
+      ],
+      [
+        55.738834,
+        41.691547
+      ]
+    ]
+  },
+  {
+    "id": "955",
+    "name": "РФ — Генеральный план Александровского уезда для навигатора на Андроид",
+    "size": "70 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1852%20-%20%D0%93%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9%20%D0%BF%D0%BB%D0%B0%D0%BD%20%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%83%D0%B5%D0%B7%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/955.jpg",
+    "bounds": [
+      [
+        56.006008,
+        37.288845
+      ],
+      [
+        56.824238,
+        39.486217
+      ]
+    ]
+  },
+  {
+    "id": "956",
+    "name": "РФ — Генеральная карта Санкт-Петербургского и Царскосельского уездов 1854 года для навигатора на Андроид",
+    "size": "48 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1854%20-%20%D0%93%D0%B5%D0%BD%D0%B5%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0%20%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%B8%20%D0%A6%D0%B0%D1%80%D1%81%D0%BA%D0%BE%D1%81%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%83%D0%B5%D0%B7%D0%B4%D0%BE%D0%B2%201854%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/956.jpg",
+    "bounds": [
+      [
+        59.01897,
+        29.134394
+      ],
+      [
+        60.575778,
+        31.125655
+      ]
+    ]
+  },
+  {
+    "id": "957",
+    "name": "РФ — Военно-топографическая карта Выборгской губернии 1855 г. для навигатора на Андроид",
+    "size": "76 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1855%20-%20%D0%92%D0%BE%D0%B5%D0%BD%D0%BD%D0%BE-%D1%82%D0%BE%D0%BF%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0%20%D0%92%D1%8B%D0%B1%D0%BE%D1%80%D0%B3%D1%81%D0%BA%D0%BE%D0%B9%20%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8%201855%20%D0%B3.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/957.jpg",
+    "bounds": [
+      [
+        84.45313078273203,
+        -167.07183837890625
+      ],
+      [
+        84.47115447788981,
+        -166.8328857421875
+      ]
+    ]
+  },
+  {
+    "id": "958",
+    "name": "РФ — Карта южной части Енисейской губернии четырёх округов 1855 г. для навигатора на Андроид",
+    "size": "51 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1855%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D1%8E%D0%B6%D0%BD%D0%BE%D0%B9%20%D1%87%D0%B0%D1%81%D1%82%D0%B8%20%D0%95%D0%BD%D0%B8%D1%81%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8%20%D1%87%D0%B5%D1%82%D1%8B%D1%80%D1%91%D1%85%20%D0%BE%D0%BA%D1%80%D1%83%D0%B3%D0%BE%D0%B2%201855%20%D0%B3.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/958.jpg",
+    "bounds": [
+      [
+        51.208512,
+        86.56466
+      ],
+      [
+        58.761644,
+        99.748455
+      ]
+    ]
+  },
+  {
+    "id": "959",
+    "name": "РФ — Карта местности у Красного Села, Пулково и Стрельны 1858 г. для навигатора на Андроид",
+    "size": "28 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1858%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%BC%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B8%20%D1%83%20%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%A1%D0%B5%D0%BB%D0%B0%2C%20%D0%9F%D1%83%D0%BB%D0%BA%D0%BE%D0%B2%D0%BE%20%D0%B8%20%D0%A1%D1%82%D1%80%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%201858%20%D0%B3.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/959.jpg",
+    "bounds": [
+      [
+        59.657503,
+        29.997082
+      ],
+      [
+        59.899839,
+        30.426266
+      ]
+    ]
+  },
+  {
+    "id": "960",
+    "name": "РФ — Карта глубин устья Амура 1864 года для навигатора на Андроид",
+    "size": "19 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1864%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%B3%D0%BB%D1%83%D0%B1%D0%B8%D0%BD%20%D1%83%D1%81%D1%82%D1%8C%D1%8F%20%D0%90%D0%BC%D1%83%D1%80%D0%B0%201864%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/960.jpg",
+    "bounds": [
+      [
+        52.718586,
+        140.194936
+      ],
+      [
+        53.308689,
+        141.430899
+      ]
+    ]
+  },
+  {
+    "id": "961",
+    "name": "РФ — Трехверстная военно-топографическая карта Крыма для навигатора на Андроид",
+    "size": "172 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1865%20-%20%D0%A2%D1%80%D0%B5%D1%85%D0%B2%D0%B5%D1%80%D1%81%D1%82%D0%BD%D0%B0%D1%8F%20%D0%B2%D0%BE%D0%B5%D0%BD%D0%BD%D0%BE-%D1%82%D0%BE%D0%BF%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0%20%D0%9A%D1%80%D1%8B%D0%BC%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/961.jpg",
+    "bounds": [
+      [
+        83.4258775345684,
+        -153.44329833984375
+      ],
+      [
+        83.45756092985756,
+        -152.91595458984375
+      ]
+    ]
+  },
+  {
+    "id": "962",
+    "name": "РФ — Карта западных окрестностей Смоленска 1868 года для навигатора на Андроид",
+    "size": "74 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1868%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%B7%D0%B0%D0%BF%D0%B0%D0%B4%D0%BD%D1%8B%D1%85%20%D0%BE%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B5%D0%B9%20%D0%A1%D0%BC%D0%BE%D0%BB%D0%B5%D0%BD%D1%81%D0%BA%D0%B0%201868%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/962.jpg",
+    "bounds": [
+      [
+        81.85225974040145,
+        -127.20245361328125
+      ],
+      [
+        81.87286472257477,
+        -126.94976806640625
+      ]
+    ]
+  },
+  {
+    "id": "963",
+    "name": "РФ — Лоция Невы с глубинами 1869 года для навигатора на Андроид",
+    "size": "128 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1869%20-%20%D0%9B%D0%BE%D1%86%D0%B8%D1%8F%20%D0%9D%D0%B5%D0%B2%D1%8B%20%D1%81%20%D0%B3%D0%BB%D1%83%D0%B1%D0%B8%D0%BD%D0%B0%D0%BC%D0%B8%201869%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/963.jpg",
+    "bounds": [
+      [
+        59.734359,
+        30.356195
+      ],
+      [
+        60.004116,
+        31.145785
+      ]
+    ]
+  },
+  {
+    "id": "964",
+    "name": "РФ — Окрестности Рославля на верстовке Смоленской губернии для навигатора на Андроид",
+    "size": "100 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1871%20-%20%D0%9E%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B8%20%D0%A0%D0%BE%D1%81%D0%BB%D0%B0%D0%B2%D0%BB%D1%8F%20%D0%BD%D0%B0%20%D0%B2%D0%B5%D1%80%D1%81%D1%82%D0%BE%D0%B2%D0%BA%D0%B5%20%D0%A1%D0%BC%D0%BE%D0%BB%D0%B5%D0%BD%D1%81%D0%BA%D0%BE%D0%B9%20%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/964.jpg",
+    "bounds": [
+      [
+        53.659886,
+        32.301431
+      ],
+      [
+        54.096049,
+        33.382888
+      ]
+    ]
+  },
+  {
+    "id": "965",
+    "name": "РФ — Трехверстная военно-топографическая карта юго-запада Донбасса для навигатора на Андроид",
+    "size": "139 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1875%20-%20%D0%A2%D1%80%D0%B5%D1%85%D0%B2%D0%B5%D1%80%D1%81%D1%82%D0%BD%D0%B0%D1%8F%20%D0%B2%D0%BE%D0%B5%D0%BD%D0%BD%D0%BE-%D1%82%D0%BE%D0%BF%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0%20%D1%8E%D0%B3%D0%BE-%D0%B7%D0%B0%D0%BF%D0%B0%D0%B4%D0%B0%20%D0%94%D0%BE%D0%BD%D0%B1%D0%B0%D1%81%D1%81%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/965.jpg",
+    "bounds": [
+      [
+        46.592873,
+        36.21189
+      ],
+      [
+        49.380765,
+        39.164531
+      ]
+    ]
+  },
+  {
+    "id": "966",
+    "name": "РФ — Трехверстная военно-топографическая карта северо-востока Донбасса для навигатора на Андроид",
+    "size": "127 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1875%20-%20%D0%A2%D1%80%D0%B5%D1%85%D0%B2%D0%B5%D1%80%D1%81%D1%82%D0%BD%D0%B0%D1%8F%20%D0%B2%D0%BE%D0%B5%D0%BD%D0%BD%D0%BE-%D1%82%D0%BE%D0%BF%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0%20%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%BE-%D0%B2%D0%BE%D1%81%D1%82%D0%BE%D0%BA%D0%B0%20%D0%94%D0%BE%D0%BD%D0%B1%D0%B0%D1%81%D1%81%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/966.jpg",
+    "bounds": [
+      [
+        47.566024,
+        37.600059
+      ],
+      [
+        50.19202,
+        40.41539
+      ]
+    ]
+  },
+  {
+    "id": "967",
+    "name": "РФ — Карта Златоустовского горного округа И.В. Мушкетова для навигатора на Андроид",
+    "size": "30 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1876%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%97%D0%BB%D0%B0%D1%82%D0%BE%D1%83%D1%81%D1%82%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%B3%D0%BE%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BE%D0%BA%D1%80%D1%83%D0%B3%D0%B0%20%D0%98.%D0%92.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/967.jpg",
+    "bounds": [
+      [
+        54.507133,
+        58.321659
+      ],
+      [
+        55.649593,
+        60.793701
+      ]
+    ]
+  },
+  {
+    "id": "968",
+    "name": "РФ — Карта Муромского уезда Владимирской губернии 1877 г. для навигатора на Андроид",
+    "size": "14 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1877%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%9C%D1%83%D1%80%D0%BE%D0%BC%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%83%D0%B5%D0%B7%D0%B4%D0%B0%20%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80%D1%81%D0%BA%D0%BE%D0%B9%20%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8%201877%20%D0%B3.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/968.jpg",
+    "bounds": [
+      [
+        55.227097,
+        41.432715
+      ],
+      [
+        56.119693,
+        43.286474
+      ]
+    ]
+  },
+  {
+    "id": "969",
+    "name": "РФ — Пятиверстная карта Кавказского края для навигатора на Андроид",
+    "size": "153 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1877%20-%20%D0%9F%D1%8F%D1%82%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D1%82%D0%BD%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0%20%D0%9A%D0%B0%D0%B2%D0%BA%D0%B0%D0%B7%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BA%D1%80%D0%B0%D1%8F%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/969.jpg",
+    "bounds": [
+      [
+        84.6732575923548,
+        -173.23516845703125
+      ],
+      [
+        84.69818726535382,
+        -172.91107177734375
+      ]
+    ]
+  },
+  {
+    "id": "970",
+    "name": "РФ — Карта Тверской губернии 1879 года для навигатора на Андроид",
+    "size": "107 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1879%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%A2%D0%B2%D0%B5%D1%80%D1%81%D0%BA%D0%BE%D0%B9%20%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8%201879%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/970.jpg",
+    "bounds": [
+      [
+        84.73788335481342,
+        -173.39447021484375
+      ],
+      [
+        84.75498445108737,
+        -173.16925048828125
+      ]
+    ]
+  },
+  {
+    "id": "971",
+    "name": "РФ — Военно-Топографическая карта Казанской губернии для навигатора на Андроид",
+    "size": "291 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1880%20-%20%D0%92%D0%BE%D0%B5%D0%BD%D0%BD%D0%BE-%D0%A2%D0%BE%D0%BF%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0%20%D0%9A%D0%B0%D0%B7%D0%B0%D0%BD%D1%81%D0%BA%D0%BE%D0%B9%20%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/971.jpg",
+    "bounds": [
+      [
+        54.232405,
+        45.966183
+      ],
+      [
+        56.840202,
+        51.974298
+      ]
+    ]
+  },
+  {
+    "id": "972",
+    "name": "РФ — Карта Чембарского уезда 1881 года для навигатора на Андроид",
+    "size": "13 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1881%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%A7%D0%B5%D0%BC%D0%B1%D0%B0%D1%80%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%83%D0%B5%D0%B7%D0%B4%D0%B0%201881%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/972.jpg",
+    "bounds": [
+      [
+        52.570971,
+        42.561608
+      ],
+      [
+        53.440673,
+        44.346913
+      ]
+    ]
+  },
+  {
+    "id": "973",
+    "name": "РФ — Карта Наровчатского уезда 1881 года для навигатора на Андроид",
+    "size": "7 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1881%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%9D%D0%B0%D1%80%D0%BE%D0%B2%D1%87%D0%B0%D1%82%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%83%D0%B5%D0%B7%D0%B4%D0%B0%201881%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/973.jpg",
+    "bounds": [
+      [
+        53.584007,
+        42.97494
+      ],
+      [
+        54.272898,
+        44.416752
+      ]
+    ]
+  },
+  {
+    "id": "974",
+    "name": "РФ — Карта Мокшанского уезда 1881 года для навигатора на Андроид",
+    "size": "13 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1881%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%9C%D0%BE%D0%BA%D1%88%D0%B0%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%83%D0%B5%D0%B7%D0%B4%D0%B0%201881%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/974.jpg",
+    "bounds": [
+      [
+        53.152634,
+        43.701498
+      ],
+      [
+        54.091531,
+        45.692758
+      ]
+    ]
+  },
+  {
+    "id": "975",
+    "name": "РФ — Карта Краснослободского уезда 1881 года для навигатора на Андроид",
+    "size": "10 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1881%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D0%BB%D0%BE%D0%B1%D0%BE%D0%B4%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%83%D0%B5%D0%B7%D0%B4%D0%B0%201881%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/975.jpg",
+    "bounds": [
+      [
+        53.970257,
+        43.077741
+      ],
+      [
+        55.009472,
+        44.451098
+      ]
+    ]
+  },
+  {
+    "id": "976",
+    "name": "РФ — Карта Инсарского уезда 1881 года для навигатора на Андроид",
+    "size": "11 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1881%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%98%D0%BD%D1%81%D0%B0%D1%80%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%83%D0%B5%D0%B7%D0%B4%D0%B0%201881%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/976.jpg",
+    "bounds": [
+      [
+        53.604443,
+        43.901805
+      ],
+      [
+        54.692524,
+        45.343829
+      ]
+    ]
+  },
+  {
+    "id": "977",
+    "name": "РФ — Карта Городищенского уезда 1881 года для навигатора на Андроид",
+    "size": "15 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1881%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%93%D0%BE%D1%80%D0%BE%D0%B4%D0%B8%D1%89%D0%B5%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%83%D0%B5%D0%B7%D0%B4%D0%B0%201881%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/977.jpg",
+    "bounds": [
+      [
+        52.945914,
+        44.794535
+      ],
+      [
+        54.051137,
+        46.92329
+      ]
+    ]
+  },
+  {
+    "id": "978",
+    "name": "РФ — Карта Саранского уезда 1881 года для навигатора на Андроид",
+    "size": "11 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1881%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%A1%D0%B0%D1%80%D0%B0%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%83%D0%B5%D0%B7%D0%B4%D0%B0%201881%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/978.jpg",
+    "bounds": [
+      [
+        53.706443,
+        44.492104
+      ],
+      [
+        54.831466,
+        46.002574
+      ]
+    ]
+  },
+  {
+    "id": "979",
+    "name": "РФ — Карта Пензенского уезда 1881 года для навигатора на Андроид",
+    "size": "10 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1881%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%9F%D0%B5%D0%BD%D0%B7%D0%B5%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%83%D0%B5%D0%B7%D0%B4%D0%B0%201881%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/979.jpg",
+    "bounds": [
+      [
+        52.65456,
+        43.901805
+      ],
+      [
+        53.645067,
+        45.343829
+      ]
+    ]
+  },
+  {
+    "id": "980",
+    "name": "РФ — Карта Керенского уезда 1881 года для навигатора на Андроид",
+    "size": "12 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1881%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%9A%D0%B5%D1%80%D0%B5%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%83%D0%B5%D0%B7%D0%B4%D0%B0%201881%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/980.jpg",
+    "bounds": [
+      [
+        52.987364,
+        42.254033
+      ],
+      [
+        54.172306,
+        43.695846
+      ]
+    ]
+  },
+  {
+    "id": "981",
+    "name": "РФ — Карта Стрельбицкого юга Астраханской губернии для навигатора на Андроид",
+    "size": "74 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1883%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%A1%D1%82%D1%80%D0%B5%D0%BB%D1%8C%D0%B1%D0%B8%D1%86%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%8E%D0%B3%D0%B0%20%D0%90%D1%81%D1%82%D1%80%D0%B0%D1%85%D0%B0%D0%BD%D1%81%D0%BA%D0%BE%D0%B9%20%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/981.jpg",
+    "bounds": [
+      [
+        43.406413,
+        43.292983
+      ],
+      [
+        48.020273,
+        51.32649
+      ]
+    ]
+  },
+  {
+    "id": "982",
+    "name": "РФ — Карта Тамбовского уезда 1883 года для навигатора на Андроид",
+    "size": "26 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1883%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%A2%D0%B0%D0%BC%D0%B1%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%83%D0%B5%D0%B7%D0%B4%D0%B0%201883%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/982.jpg",
+    "bounds": [
+      [
+        51.710453,
+        40.220425
+      ],
+      [
+        53.425457,
+        42.691936
+      ]
+    ]
+  },
+  {
+    "id": "983",
+    "name": "РФ — Карта Синеморского имения 1884 года для навигатора на Андроид",
+    "size": "26 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1884%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%A1%D0%B8%D0%BD%D0%B5%D0%BC%D0%BE%D1%80%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8%D1%8F%201884%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/983.jpg",
+    "bounds": [
+      [
+        46.378263,
+        48.324149
+      ],
+      [
+        46.780701,
+        49.680313
+      ]
+    ]
+  },
+  {
+    "id": "984",
+    "name": "РФ — Карта Меленковского уезда Владимирской губернии 1885 г. для навигатора на Андроид",
+    "size": "6 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1885%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%9C%D0%B5%D0%BB%D0%B5%D0%BD%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%83%D0%B5%D0%B7%D0%B4%D0%B0%20%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80%D1%81%D0%BA%D0%BE%D0%B9%20%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8%201885%20%D0%B3.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/984.jpg",
+    "bounds": [
+      [
+        54.852887,
+        40.316511
+      ],
+      [
+        55.908427,
+        42.582396
+      ]
+    ]
+  },
+  {
+    "id": "985",
+    "name": "РФ — Проект Волго-Донского канала на карте 1886 года для навигатора на Андроид",
+    "size": "7 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1886%20-%20%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82%20%D0%92%D0%BE%D0%BB%D0%B3%D0%BE-%D0%94%D0%BE%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0%20%D0%BD%D0%B0%20%D0%BA%D0%B0%D1%80%D1%82%D0%B5%201886%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/985.jpg",
+    "bounds": [
+      [
+        48.119331,
+        43.138166
+      ],
+      [
+        49.345672,
+        45.404411
+      ]
+    ]
+  },
+  {
+    "id": "986",
+    "name": "РФ — Карта фарватера низовьев Камы 1886 года для навигатора на Андроид",
+    "size": "87 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1886%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D1%84%D0%B0%D1%80%D0%B2%D0%B0%D1%82%D0%B5%D1%80%D0%B0%20%D0%BD%D0%B8%D0%B7%D0%BE%D0%B2%D1%8C%D0%B5%D0%B2%20%D0%9A%D0%B0%D0%BC%D1%8B%201886%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/986.jpg",
+    "bounds": [
+      [
+        55.074303,
+        49.202778
+      ],
+      [
+        55.617226,
+        51.580185
+      ]
+    ]
+  },
+  {
+    "id": "987",
+    "name": "РФ — Карта Нолинского уезда 1887 года для навигатора на Андроид",
+    "size": "94 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1887%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%9D%D0%BE%D0%BB%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%83%D0%B5%D0%B7%D0%B4%D0%B0%201887%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/987.jpg",
+    "bounds": [
+      [
+        83.71343937958142,
+        -151.380615234375
+      ],
+      [
+        83.73775349611975,
+        -151.10321044921875
+      ]
+    ]
+  },
+  {
+    "id": "988",
+    "name": "РФ — Карта Ставропольской епархии 1889 года для навигатора на Андроид",
+    "size": "61 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1889%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%A1%D1%82%D0%B0%D0%B2%D1%80%D0%BE%D0%BF%D0%BE%D0%BB%D1%8C%D1%81%D0%BA%D0%BE%D0%B9%20%D0%B5%D0%BF%D0%B0%D1%80%D1%85%D0%B8%D0%B8%201889%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/988.jpg",
+    "bounds": [
+      [
+        84.68115612234986,
+        -173.24615478515625
+      ],
+      [
+        84.6974258410761,
+        -172.9302978515625
+      ]
+    ]
+  },
+  {
+    "id": "989",
+    "name": "РФ — Северная часть верстовки Санкт-Петербургской губернии 1890 года для навигатора на Андроид",
+    "size": "16 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1890%20-%20%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D0%B0%D1%8F%20%D1%87%D0%B0%D1%81%D1%82%D1%8C%20%D0%B2%D0%B5%D1%80%D1%81%D1%82%D0%BE%D0%B2%D0%BA%D0%B8%20%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%D1%81%D0%BA%D0%BE%D0%B9%20%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8%201890%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/989.jpg",
+    "bounds": [
+      [
+        60.141541,
+        29.842632
+      ],
+      [
+        60.499123,
+        30.495049
+      ]
+    ]
+  },
+  {
+    "id": "990",
+    "name": "РФ — Верстовка Крыма для навигатора на Андроид. Военно-Топографическое Депо. 1890-1897 годы.",
+    "size": "433 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1890%20-%20%D0%92%D0%B5%D1%80%D1%81%D1%82%D0%BE%D0%B2%D0%BA%D0%B0%20%D0%9A%D1%80%D1%8B%D0%BC%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.%20%D0%92%D0%BE%D0%B5%D0%BD%D0%BD%D0%BE-%D0%A2%D0%BE%D0%BF%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5%20%D0%94%D0%B5%D0%BF%D0%BE.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/990.jpg",
+    "bounds": [
+      [
+        81.27005239916362,
+        -126.6668701171875
+      ],
+      [
+        81.31869115558511,
+        -125.90606689453125
+      ]
+    ]
+  },
+  {
+    "id": "991",
+    "name": "РФ — Карта озера Ильмень с истоком реки Волхова и устьями рек: Мсты, Ловати и Шелоны для навигатора на Андроид",
+    "size": "39 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1892%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%BE%D0%B7%D0%B5%D1%80%D0%B0%20%D0%98%D0%BB%D1%8C%D0%BC%D0%B5%D0%BD%D1%8C%20%D1%81%20%D0%B8%D1%81%D1%82%D0%BE%D0%BA%D0%BE%D0%BC%20%D1%80%D0%B5%D0%BA%D0%B8%20%D0%92%D0%BE%D0%BB%D1%85%D0%BE%D0%B2%D0%B0%20%D0%B8%20%D1%83%D1%81%D1%82%D1%8C%D1%8F%D0%BC%D0%B8%20%D1%80%D0%B5%D0%BA%20%D0%9C%D1%81%D1%82%D1%8B%2C%20%D0%9B%D0%BE%D0%B2%D0%B0%D1%82%D0%B8%20%D0%B8%20%D0%A8%D0%B5%D0%BB%D0%BE%D0%BD%D1%8B%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/991.jpg",
+    "bounds": [
+      [
+        57.952706,
+        30.492618
+      ],
+      [
+        58.648502,
+        31.93459
+      ]
+    ]
+  },
+  {
+    "id": "992",
+    "name": "РФ — Карта устья реки Шелони 1892 года для навигатора на Андроид",
+    "size": "14 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1892%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D1%83%D1%81%D1%82%D1%8C%D1%8F%20%D1%80%D0%B5%D0%BA%D0%B8%20%D0%A8%D0%B5%D0%BB%D0%BE%D0%BD%D0%B8%201892%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/992.jpg",
+    "bounds": [
+      [
+        58.158659,
+        30.700014
+      ],
+      [
+        58.366748,
+        31.077696
+      ]
+    ]
+  },
+  {
+    "id": "993",
+    "name": "РФ — Карта Котельнического уезда 1893 года для навигатора на Андроид",
+    "size": "198 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1893%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%9A%D0%BE%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%83%D0%B5%D0%B7%D0%B4%D0%B0%201893%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/993.jpg",
+    "bounds": [
+      [
+        57.574737,
+        46.369695
+      ],
+      [
+        59.267621,
+        49.150906
+      ]
+    ]
+  },
+  {
+    "id": "994",
+    "name": "РФ — Карта верховьев Волги 1895 года для навигатора на Андроид",
+    "size": "20 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1895%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%B2%D0%B5%D1%80%D1%85%D0%BE%D0%B2%D1%8C%D0%B5%D0%B2%20%D0%92%D0%BE%D0%BB%D0%B3%D0%B8%201895%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/994.jpg",
+    "bounds": [
+      [
+        56.363152,
+        32.351772
+      ],
+      [
+        57.005623,
+        33.278843
+      ]
+    ]
+  },
+  {
+    "id": "995",
+    "name": "РФ — Карта золотых приисков части Восточно-Екатеринбургского горного округа для навигатора на Андроид",
+    "size": "37 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1897%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%B7%D0%BE%D0%BB%D0%BE%D1%82%D1%8B%D1%85%20%D0%BF%D1%80%D0%B8%D0%B8%D1%81%D0%BA%D0%BE%D0%B2%20%D1%87%D0%B0%D1%81%D1%82%D0%B8%20%D0%92%D0%BE%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%BE-%D0%95%D0%BA%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%BD%D0%B1%D1%83%D1%80%D0%B3%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%B3%D0%BE%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BE%D0%BA%D1%80%D1%83%D0%B3%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/995.jpg",
+    "bounds": [
+      [
+        55.824131,
+        59.719189
+      ],
+      [
+        58.00198,
+        63.014763
+      ]
+    ]
+  },
+  {
+    "id": "996",
+    "name": "РФ — Карта золотых приисков Верхтурья 1897 года для навигатора на Андроид",
+    "size": "35 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1897%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%B7%D0%BE%D0%BB%D0%BE%D1%82%D1%8B%D1%85%20%D0%BF%D1%80%D0%B8%D0%B8%D1%81%D0%BA%D0%BE%D0%B2%20%D0%92%D0%B5%D1%80%D1%85%D1%82%D1%83%D1%80%D1%8C%D1%8F%201897%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/996.jpg",
+    "bounds": [
+      [
+        57.331188,
+        58.232559
+      ],
+      [
+        59.352489,
+        61.116383
+      ]
+    ]
+  },
+  {
+    "id": "997",
+    "name": "РФ — Геологическая карта верховьев Оки 1894 - 1898 г.г. для навигатора на Андроид",
+    "size": "17 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1898%20-%20%D0%93%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0%20%D0%B2%D0%B5%D1%80%D1%85%D0%BE%D0%B2%D1%8C%D0%B5%D0%B2%20%D0%9E%D0%BA%D0%B8%201894%20-%201898%20%D0%B3.%D0%B3.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/997.jpg",
+    "bounds": [
+      [
+        52.230717,
+        35.037501
+      ],
+      [
+        53.230973,
+        36.548075
+      ]
+    ]
+  },
+  {
+    "id": "998",
+    "name": "РФ — Карта золотых приисков Оренбургской губернии 1901 года для навигатора на Андроид",
+    "size": "52 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1901%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%B7%D0%BE%D0%BB%D0%BE%D1%82%D1%8B%D1%85%20%D0%BF%D1%80%D0%B8%D0%B8%D1%81%D0%BA%D0%BE%D0%B2%20%D0%9E%D1%80%D0%B5%D0%BD%D0%B1%D1%83%D1%80%D0%B3%D1%81%D0%BA%D0%BE%D0%B9%20%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8%201901%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/998.jpg",
+    "bounds": [
+      [
+        51.121963,
+        57.948843
+      ],
+      [
+        55.633072,
+        63.167548
+      ]
+    ]
+  },
+  {
+    "id": "999",
+    "name": "РФ — Десятиверстка Уфимской губернии 1901 г. для навигатора на Андроид",
+    "size": "34 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1901%20-%20%D0%94%D0%B5%D1%81%D1%8F%D1%82%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D1%82%D0%BA%D0%B0%20%D0%A3%D1%84%D0%B8%D0%BC%D1%81%D0%BA%D0%BE%D0%B9%20%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8%201901%20%D0%B3.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/999.jpg",
+    "bounds": [
+      [
+        84.88907897095089,
+        -176.396484375
+      ],
+      [
+        84.89983345477569,
+        -176.2371826171875
+      ]
+    ]
+  },
+  {
+    "id": "1000",
+    "name": "РФ — План Симферополя 1904 г. для навигатора на Андроид",
+    "size": "10 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1904%20-%20%D0%9F%D0%BB%D0%B0%D0%BD%20%D0%A1%D0%B8%D0%BC%D1%84%D0%B5%D1%80%D0%BE%D0%BF%D0%BE%D0%BB%D1%8F%201904%20%D0%B3.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1000.jpg",
+    "bounds": [
+      [
+        -61.80817681001775,
+        248.148193359375
+      ],
+      [
+        -61.7640282767915,
+        248.2470703125
+      ]
+    ]
+  },
+  {
+    "id": "1001",
+    "name": "РФ — Карта Ялты 1905 года для навигатора на Андроид",
+    "size": "72 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1905%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%AF%D0%BB%D1%82%D1%8B%201905%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1001.jpg",
+    "bounds": [
+      [
+        -89.70171521056304,
+        676.51611328125
+      ],
+      [
+        -89.70045425990125,
+        676.7550659179688
+      ]
+    ]
+  },
+  {
+    "id": "1002",
+    "name": "РФ — Карта Калужского уезда 1905 года для навигатора на Андроид",
+    "size": "35 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1905%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%9A%D0%B0%D0%BB%D1%83%D0%B6%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%83%D0%B5%D0%B7%D0%B4%D0%B0%201905%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1002.jpg",
+    "bounds": [
+      [
+        54.247071,
+        35.703389
+      ],
+      [
+        54.924983,
+        37.179632
+      ]
+    ]
+  },
+  {
+    "id": "1003",
+    "name": "РФ — Карта Южно-Сахалинска 1908 года для навигатора на Андроид",
+    "size": "42 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1908%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%AE%D0%B6%D0%BD%D0%BE-%D0%A1%D0%B0%D1%85%D0%B0%D0%BB%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%201908%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1003.jpg",
+    "bounds": [
+      [
+        46.909489,
+        142.681831
+      ],
+      [
+        47.016747,
+        142.814878
+      ]
+    ]
+  },
+  {
+    "id": "1004",
+    "name": "РФ — Карта окрестностей Новороссийска 1909 года для навигатора на Андроид",
+    "size": "43 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1909%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%BE%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B5%D0%B9%20%D0%9D%D0%BE%D0%B2%D0%BE%D1%80%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%B0%201909%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1004.jpg",
+    "bounds": [
+      [
+        44.579483,
+        37.311189
+      ],
+      [
+        45.013396,
+        37.869081
+      ]
+    ]
+  },
+  {
+    "id": "1005",
+    "name": "РФ — Карта Чистопольского уезда Казанской губернии 1910 г. для навигатора на Андроид",
+    "size": "28 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1910%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%A7%D0%B8%D1%81%D1%82%D0%BE%D0%BF%D0%BE%D0%BB%D1%8C%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%83%D0%B5%D0%B7%D0%B4%D0%B0%20%D0%9A%D0%B0%D0%B7%D0%B0%D0%BD%D1%81%D0%BA%D0%BE%D0%B9%20%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8%201910%20%D0%B3.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1005.jpg",
+    "bounds": [
+      [
+        54.161026,
+        49.882584
+      ],
+      [
+        55.780205,
+        51.873844
+      ]
+    ]
+  },
+  {
+    "id": "1006",
+    "name": "РФ — Пятиверстка Приазовской низменности 1910 года для навигатора на Андроид",
+    "size": "69 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1910%20-%20%D0%9F%D1%8F%D1%82%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D1%82%D0%BA%D0%B0%20%D0%9F%D1%80%D0%B8%D0%B0%D0%B7%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B9%20%D0%BD%D0%B8%D0%B7%D0%BC%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D0%B8%201910%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1006.jpg",
+    "bounds": [
+      [
+        45.095947,
+        37.296154
+      ],
+      [
+        47.101839,
+        41.004218
+      ]
+    ]
+  },
+  {
+    "id": "1007",
+    "name": "РФ — Карта севера Саратовской губернии 1910 года для навигатора на Андроид",
+    "size": "60 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1910%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0%20%D0%A1%D0%B0%D1%80%D0%B0%D1%82%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B9%20%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8%201910%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1007.jpg",
+    "bounds": [
+      [
+        50.578002,
+        42.079258
+      ],
+      [
+        53.946151,
+        48.946148
+      ]
+    ]
+  },
+  {
+    "id": "1008",
+    "name": "РФ — Двухверстовка части Верхоленского уезда 1916 года для навигатора на Андроид",
+    "size": "16 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1916%20-%20%D0%94%D0%B2%D1%83%D1%85%D0%B2%D0%B5%D1%80%D1%81%D1%82%D0%BE%D0%B2%D0%BA%D0%B0%20%D1%87%D0%B0%D1%81%D1%82%D0%B8%20%D0%92%D0%B5%D1%80%D1%85%D0%BE%D0%BB%D0%B5%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%83%D0%B5%D0%B7%D0%B4%D0%B0%201916%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1008.jpg",
+    "bounds": [
+      [
+        52.954825,
+        104.795393
+      ],
+      [
+        54.039726,
+        105.859771
+      ]
+    ]
+  },
+  {
+    "id": "1009",
+    "name": "РФ — Карта Петроградской губернии 1916 года для навигатора на Андроид",
+    "size": "68 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1916%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%B4%D1%81%D0%BA%D0%BE%D0%B9%20%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8%201916%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1009.jpg",
+    "bounds": [
+      [
+        57.652843,
+        26.427267
+      ],
+      [
+        60.916939,
+        34.667011
+      ]
+    ]
+  },
+  {
+    "id": "1010",
+    "name": "РФ — Военно-топографическая карта окрестностей Свияжска 1918 года для навигатора на Андроид",
+    "size": "10 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1918%20-%20%D0%92%D0%BE%D0%B5%D0%BD%D0%BD%D0%BE-%D1%82%D0%BE%D0%BF%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0%20%D0%BE%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B5%D0%B9%20%D0%A1%D0%B2%D0%B8%D1%8F%D0%B6%D1%81%D0%BA%D0%B0%201918%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1010.jpg",
+    "bounds": [
+      [
+        55.646624,
+        48.302262
+      ],
+      [
+        55.869272,
+        48.834419
+      ]
+    ]
+  },
+  {
+    "id": "1011",
+    "name": "РФ — Верстовая карта окрестностей Теньков 1918 года для навигатора на Андроид",
+    "size": "24 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1918%20-%20%D0%92%D0%B5%D1%80%D1%81%D1%82%D0%BE%D0%B2%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0%20%D0%BE%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B5%D0%B9%20%D0%A2%D0%B5%D0%BD%D1%8C%D0%BA%D0%BE%D0%B2%201918%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1011.jpg",
+    "bounds": [
+      [
+        83.66543790755726,
+        -151.43280029296875
+      ],
+      [
+        83.67482524520798,
+        -151.3311767578125
+      ]
+    ]
+  },
+  {
+    "id": "1012",
+    "name": "РФ — Верстовая карта окрестностей Карачкино 1919 года для навигатора на Андроид",
+    "size": "5 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1919%20-%20%D0%92%D0%B5%D1%80%D1%81%D1%82%D0%BE%D0%B2%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0%20%D0%BE%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B5%D0%B9%20%D0%9A%D0%B0%D1%80%D0%B0%D1%87%D0%BA%D0%B8%D0%BD%D0%BE%201919%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1012.jpg",
+    "bounds": [
+      [
+        55.978394,
+        46.295536
+      ],
+      [
+        56.180027,
+        46.604549
+      ]
+    ]
+  },
+  {
+    "id": "1013",
+    "name": "РФ — Верстовая карта окрестностей села Гольяны 1919 года для навигатора на Андроид",
+    "size": "15 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1919%20-%20%D0%92%D0%B5%D1%80%D1%81%D1%82%D0%BE%D0%B2%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0%20%D0%BE%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B5%D0%B9%20%D1%81%D0%B5%D0%BB%D0%B0%20%D0%93%D0%BE%D0%BB%D1%8C%D1%8F%D0%BD%D1%8B%201919%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1013.jpg",
+    "bounds": [
+      [
+        56.649226,
+        53.553706
+      ],
+      [
+        56.847255,
+        53.845521
+      ]
+    ]
+  },
+  {
+    "id": "1014",
+    "name": "РФ — Карта Красноярского уезда Енисейской губернии 1919 года для навигатора на Андроид",
+    "size": "99 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1919%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D1%8F%D1%80%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%83%D0%B5%D0%B7%D0%B4%D0%B0%20%D0%95%D0%BD%D0%B8%D1%81%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8%201919%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1014.jpg",
+    "bounds": [
+      [
+        84.3946848556823,
+        -163.0535888671875
+      ],
+      [
+        84.42224919544722,
+        -162.83111572265625
+      ]
+    ]
+  },
+  {
+    "id": "1015",
+    "name": "РФ — Карта Щегловского уезда 1919 года для навигатора на Андроид",
+    "size": "76 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1919%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%A9%D0%B5%D0%B3%D0%BB%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%83%D0%B5%D0%B7%D0%B4%D0%B0%201919%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1015.jpg",
+    "bounds": [
+      [
+        54.287562,
+        84.481116
+      ],
+      [
+        56.17088,
+        88.601288
+      ]
+    ]
+  },
+  {
+    "id": "1016",
+    "name": "РФ — Верстовка окрестностей Нижнего Тагила 1920 года для навигатора на Андроид",
+    "size": "62 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1920%20-%20%D0%92%D0%B5%D1%80%D1%81%D1%82%D0%BE%D0%B2%D0%BA%D0%B0%20%D0%BE%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B5%D0%B9%20%D0%9D%D0%B8%D0%B6%D0%BD%D0%B5%D0%B3%D0%BE%20%D0%A2%D0%B0%D0%B3%D0%B8%D0%BB%D0%B0%201920%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1016.jpg",
+    "bounds": [
+      [
+        57.63961,
+        59.811792
+      ],
+      [
+        58.101545,
+        60.369636
+      ]
+    ]
+  },
+  {
+    "id": "1017",
+    "name": "РФ — Карта Рубинской волости 1920 года для навигатора на Андроид",
+    "size": "31 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1920%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%A0%D1%83%D0%B1%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B9%20%D0%B2%D0%BE%D0%BB%D0%BE%D1%81%D1%82%D0%B8%201920%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1017.jpg",
+    "bounds": [
+      [
+        56.216728,
+        87.67482
+      ],
+      [
+        56.767477,
+        88.842001
+      ]
+    ]
+  },
+  {
+    "id": "1018",
+    "name": "РФ — 10-верстная карта Томской губернии 1921 года для навигатора на Андроид",
+    "size": "77 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1921%20-%2010-%D0%B2%D0%B5%D1%80%D1%81%D1%82%D0%BD%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0%20%D0%A2%D0%BE%D0%BC%D1%81%D0%BA%D0%BE%D0%B9%20%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8%201921%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1018.jpg",
+    "bounds": [
+      [
+        84.88810016979882,
+        -176.02020263671875
+      ],
+      [
+        84.91080901370687,
+        -175.77301025390625
+      ]
+    ]
+  },
+  {
+    "id": "1019",
+    "name": "РФ — Топографическая карта ВСНХ части Скопинского района для навигатора на Андроид",
+    "size": "62 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1923%20-%20%D0%A2%D0%BE%D0%BF%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0%20%D0%92%D0%A1%D0%9D%D0%A5%20%D1%87%D0%B0%D1%81%D1%82%D0%B8%20%D0%A1%D0%BA%D0%BE%D0%BF%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1019.jpg",
+    "bounds": [
+      [
+        81.79248588636663,
+        -125.386962890625
+      ],
+      [
+        81.8148053109596,
+        -125.11505126953125
+      ]
+    ]
+  },
+  {
+    "id": "1020",
+    "name": "РФ — Гипсометрическая карта Саратовского уезда 1923 г. для навигатора на Андроид",
+    "size": "107 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1923%20-%20%D0%93%D0%B8%D0%BF%D1%81%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0%20%D0%A1%D0%B0%D1%80%D0%B0%D1%82%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%83%D0%B5%D0%B7%D0%B4%D0%B0%201923%20%D0%B3.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1020.jpg",
+    "bounds": [
+      [
+        83.56433627665301,
+        -151.87225341796875
+      ],
+      [
+        83.60392811755759,
+        -151.64154052734375
+      ]
+    ]
+  },
+  {
+    "id": "1021",
+    "name": "РФ — Карта части Ново-Николаевской губернии по реке Ине для навигатора на Андроид",
+    "size": "17 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1923%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D1%87%D0%B0%D1%81%D1%82%D0%B8%20%D0%9D%D0%BE%D0%B2%D0%BE-%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B9%20%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8%20%D0%BF%D0%BE%20%D1%80%D0%B5%D0%BA%D0%B5%20%D0%98%D0%BD%D0%B5%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1021.jpg",
+    "bounds": [
+      [
+        54.455065,
+        85.982403
+      ],
+      [
+        54.684473,
+        86.428755
+      ]
+    ]
+  },
+  {
+    "id": "1022",
+    "name": "РФ — Карта N-39-129-Б 1924 года для навигатора на Андроид",
+    "size": "14 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1924%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20N-39-129-%D0%91%201924%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1022.jpg",
+    "bounds": [
+      [
+        52.637642,
+        48.223889
+      ],
+      [
+        52.856407,
+        48.515797
+      ]
+    ]
+  },
+  {
+    "id": "1023",
+    "name": "РФ — Карта ВСНХ СССР окрестностей Анжеро-Судженска для навигатора на Андроид",
+    "size": "14 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1924%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%92%D0%A1%D0%9D%D0%A5%20%D0%A1%D0%A1%D0%A1%D0%A0%20%D0%BE%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B5%D0%B9%20%D0%90%D0%BD%D0%B6%D0%B5%D1%80%D0%BE-%D0%A1%D1%83%D0%B4%D0%B6%D0%B5%D0%BD%D1%81%D0%BA%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1023.jpg",
+    "bounds": [
+      [
+        55.964721,
+        85.970218
+      ],
+      [
+        56.195155,
+        86.296362
+      ]
+    ]
+  },
+  {
+    "id": "1024",
+    "name": "РФ — Топографическая карта части Скопинского уезда 1924 г. для навигатора на Андроид",
+    "size": "7 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1924%20-%20%D0%A2%D0%BE%D0%BF%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0%20%D1%87%D0%B0%D1%81%D1%82%D0%B8%20%D0%A1%D0%BA%D0%BE%D0%BF%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%83%D0%B5%D0%B7%D0%B4%D0%B0%201924%20%D0%B3.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1024.jpg",
+    "bounds": [
+      [
+        53.631074,
+        39.429084
+      ],
+      [
+        54.037198,
+        39.806846
+      ]
+    ]
+  },
+  {
+    "id": "1025",
+    "name": "РФ — Карта Тюменского округа Уральского области 1925 г. для навигатора на Андроид",
+    "size": "42 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1925%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%A2%D1%8E%D0%BC%D0%B5%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BE%D0%BA%D1%80%D1%83%D0%B3%D0%B0%20%D0%A3%D1%80%D0%B0%D0%BB%D1%8C%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B8%201925%20%D0%B3.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1025.jpg",
+    "bounds": [
+      [
+        55.466298,
+        62.231709
+      ],
+      [
+        58.248101,
+        69.37285
+      ]
+    ]
+  },
+  {
+    "id": "1026",
+    "name": "РФ — Карта РККА N-43 Омск для навигатора на Андроид",
+    "size": "25 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1925%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%A0%D0%9A%D0%9A%D0%90%20N-43%20%D0%9E%D0%BC%D1%81%D0%BA%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1026.jpg",
+    "bounds": [
+      [
+        51.243548,
+        71.697871
+      ],
+      [
+        56.280611,
+        78.289769
+      ]
+    ]
+  },
+  {
+    "id": "1027",
+    "name": "РФ — Карта РККА N-45 Сталинск - Кузнецк для навигатора на Андроид",
+    "size": "29 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1925%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%A0%D0%9A%D0%9A%D0%90%20N-45%20%D0%A1%D1%82%D0%B0%D0%BB%D0%B8%D0%BD%D1%81%D0%BA%20-%20%D0%9A%D1%83%D0%B7%D0%BD%D0%B5%D1%86%D0%BA%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1027.jpg",
+    "bounds": [
+      [
+        51.345474,
+        83.714416
+      ],
+      [
+        56.370619,
+        90.304805
+      ]
+    ]
+  },
+  {
+    "id": "1028",
+    "name": "РФ — Карта ВСНХ СССР 1925 части Иркутской области по течению Ангары от Свирска до Балаганска для навигатора на Андроид",
+    "size": "93 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1925%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%92%D0%A1%D0%9D%D0%A5%20%D0%A1%D0%A1%D0%A1%D0%A0%201925%20%D1%87%D0%B0%D1%81%D1%82%D0%B8%20%D0%98%D1%80%D0%BA%D1%83%D1%82%D1%81%D0%BA%D0%BE%D0%B9%20%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B8%20%D0%BF%D0%BE%20%D1%82%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D1%8E%20%D0%90%D0%BD%D0%B3%D0%B0%D1%80%D1%8B%20%D0%BE%D1%82%20%D0%A1%D0%B2%D0%B8%D1%80%D1%81%D0%BA%D0%B0%20%D0%B4%D0%BE%20%D0%91%D0%B0%D0%BB%D0%B0%D0%B3%D0%B0%D0%BD%D1%81%D0%BA%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1028.jpg",
+    "bounds": [
+      [
+        83.60606956054494,
+        -144.68994140625
+      ],
+      [
+        83.63597490025668,
+        -144.52789306640625
+      ]
+    ]
+  },
+  {
+    "id": "1029",
+    "name": "РФ — Карта ВСНХ Твери и окрестностей O-36-120-Б для навигатора на Андроид",
+    "size": "18 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1925%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%92%D0%A1%D0%9D%D0%A5%20%D0%A2%D0%B2%D0%B5%D1%80%D0%B8%20%D0%B8%20%D0%BE%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B5%D0%B9%20O-36-120-%D0%91%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1029.jpg",
+    "bounds": [
+      [
+        56.786339,
+        35.695793
+      ],
+      [
+        57.039886,
+        36.056309
+      ]
+    ]
+  },
+  {
+    "id": "1030",
+    "name": "РФ — Карта Татарской С.С. Республики 1925 г. для навигатора на Андроид",
+    "size": "21 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1925%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%A2%D0%B0%D1%82%D0%B0%D1%80%D1%81%D0%BA%D0%BE%D0%B9%20%D0%A1.%D0%A1.%20%D0%A0%D0%B5%D1%81%D0%BF%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B8%201925%20%D0%B3.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1030.jpg",
+    "bounds": [
+      [
+        84.8922587839712,
+        -176.4569091796875
+      ],
+      [
+        84.90081001523883,
+        -176.32781982421875
+      ]
+    ]
+  },
+  {
+    "id": "1031",
+    "name": "РФ — Детальная геологическая карта 1926 г. - Гуково - Лиховской для навигатора на Андроид",
+    "size": "28 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1926%20-%20%D0%94%D0%B5%D1%82%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D0%B3%D0%B5%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0%201926%20%D0%B3.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1031.jpg",
+    "bounds": [
+      [
+        81.46299968071219,
+        -125.04913330078125
+      ],
+      [
+        81.48010708504079,
+        -124.91455078125
+      ]
+    ]
+  },
+  {
+    "id": "1032",
+    "name": "РФ — Карта Барабинского округа 1926 года для навигатора на Андроид",
+    "size": "27 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1926%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%91%D0%B0%D1%80%D0%B0%D0%B1%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BE%D0%BA%D1%80%D1%83%D0%B3%D0%B0%201926%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1032.jpg",
+    "bounds": [
+      [
+        84.89176971042602,
+        -176.0284423828125
+      ],
+      [
+        84.9022745062679,
+        -175.8966064453125
+      ]
+    ]
+  },
+  {
+    "id": "1033",
+    "name": "РФ — Карта Тамьян-Катайского кантона 1926 года для навигатора на Андроид",
+    "size": "42 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1926%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%A2%D0%B0%D0%BC%D1%8C%D1%8F%D0%BD-%D0%9A%D0%B0%D1%82%D0%B0%D0%B9%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BA%D0%B0%D0%BD%D1%82%D0%BE%D0%BD%D0%B0%201926%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1033.jpg",
+    "bounds": [
+      [
+        52.917492,
+        56.817006
+      ],
+      [
+        55.218693,
+        60.112955
+      ]
+    ]
+  },
+  {
+    "id": "1034",
+    "name": "РФ — Верстовка Восточного Крыма 1926 года для навигатора на Андроид",
+    "size": "173 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1926%20-%20%D0%92%D0%B5%D1%80%D1%81%D1%82%D0%BE%D0%B2%D0%BA%D0%B0%20%D0%92%D0%BE%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%9A%D1%80%D1%8B%D0%BC%D0%B0%201926%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1034.jpg",
+    "bounds": [
+      [
+        44.754066,
+        35.079444
+      ],
+      [
+        45.495346,
+        36.701587
+      ]
+    ]
+  },
+  {
+    "id": "1035",
+    "name": "РФ — Пятиверстная карта Кавказского края издания 1902-1938 годов для навигатора на Андроид",
+    "size": "349 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1926%20-%20%D0%9F%D1%8F%D1%82%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D1%82%D0%BD%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0%20%D0%9A%D0%B0%D0%B2%D0%BA%D0%B0%D0%B7%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BA%D1%80%D0%B0%D1%8F%20%D0%B8%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F%201902-1938%20%D0%B3%D0%BE%D0%B4%D0%BE%D0%B2%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1035.jpg",
+    "bounds": [
+      [
+        35.402949,
+        35.743657
+      ],
+      [
+        47.072042,
+        52.910369
+      ]
+    ]
+  },
+  {
+    "id": "1036",
+    "name": "РФ — Карта Бирского кантона 1926 года для навигатора на Андроид",
+    "size": "88 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1926%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%91%D0%B8%D1%80%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BA%D0%B0%D0%BD%D1%82%D0%BE%D0%BD%D0%B0%201926%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1036.jpg",
+    "bounds": [
+      [
+        84.39602606077838,
+        -165.421142578125
+      ],
+      [
+        84.41770906934538,
+        -165.1300048828125
+      ]
+    ]
+  },
+  {
+    "id": "1037",
+    "name": "РФ — Карта Зилаирского кантона 1926 г. для навигатора на Андроид",
+    "size": "75 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1926%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%97%D0%B8%D0%BB%D0%B0%D0%B8%D1%80%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BA%D0%B0%D0%BD%D1%82%D0%BE%D0%BD%D0%B0%201926%20%D0%B3.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1037.jpg",
+    "bounds": [
+      [
+        84.35862112243144,
+        -165.27557373046875
+      ],
+      [
+        84.3844812349907,
+        -165.03662109375
+      ]
+    ]
+  },
+  {
+    "id": "1038",
+    "name": "РФ — Карта Брянской губернии 1927 г. для навигатора на Андроид",
+    "size": "55 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1927%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%91%D1%80%D1%8F%D0%BD%D1%81%D0%BA%D0%BE%D0%B9%20%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8%201927%20%D0%B3.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1038.jpg",
+    "bounds": [
+      [
+        84.7166816893549,
+        -173.419189453125
+      ],
+      [
+        84.73334729465475,
+        -173.243408203125
+      ]
+    ]
+  },
+  {
+    "id": "1039",
+    "name": "РФ — План Кенигсберга 1927 года для навигатора на Андроид",
+    "size": "79 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1927%20-%20%D0%9F%D0%BB%D0%B0%D0%BD%20%D0%9A%D0%B5%D0%BD%D0%B8%D0%B3%D1%81%D0%B1%D0%B5%D1%80%D0%B3%D0%B0%201927%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1039.jpg",
+    "bounds": [
+      [
+        54.65159068002714,
+        20.35491943359375
+      ],
+      [
+        54.76900862613557,
+        20.6158447265625
+      ]
+    ]
+  },
+  {
+    "id": "1040",
+    "name": "РФ — Карта Самарской губернии 1928 года для навигатора на Андроид",
+    "size": "26 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1928%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%A1%D0%B0%D0%BC%D0%B0%D1%80%D1%81%D0%BA%D0%BE%D0%B9%20%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8%201928%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1040.jpg",
+    "bounds": [
+      [
+        84.88614200659684,
+        -176.46514892578125
+      ],
+      [
+        84.89568099140969,
+        -176.32232666015625
+      ]
+    ]
+  },
+  {
+    "id": "1041",
+    "name": "РФ — Карта ВСНХ N-39-125 для навигатора на Андроид",
+    "size": "4 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1928%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%92%D0%A1%D0%9D%D0%A5%20N-39-125%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1041.jpg",
+    "bounds": [
+      [
+        52.269458,
+        49.939217
+      ],
+      [
+        52.730381,
+        50.557349
+      ]
+    ]
+  },
+  {
+    "id": "1042",
+    "name": "РФ — Карта ВСНХ N-39-138 для навигатора на Андроид",
+    "size": "10 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1928%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%92%D0%A1%D0%9D%D0%A5%20N-39-138%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1042.jpg",
+    "bounds": [
+      [
+        51.94763,
+        50.457089
+      ],
+      [
+        52.39092,
+        51.04068
+      ]
+    ]
+  },
+  {
+    "id": "1043",
+    "name": "РФ — Карта ВСНХ N-39-137-Б для навигатора на Андроид",
+    "size": "8 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1928%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%92%D0%A1%D0%9D%D0%A5%20N-39-137-%D0%91%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1043.jpg",
+    "bounds": [
+      [
+        52.13879,
+        50.213081
+      ],
+      [
+        52.370556,
+        50.539169
+      ]
+    ]
+  },
+  {
+    "id": "1044",
+    "name": "РФ — Карта Челябинского округа Уральской области для навигатора на Андроид",
+    "size": "85 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1928%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%A7%D0%B5%D0%BB%D1%8F%D0%B1%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BE%D0%BA%D1%80%D1%83%D0%B3%D0%B0%20%D0%A3%D1%80%D0%B0%D0%BB%D1%8C%D1%81%D0%BA%D0%BE%D0%B9%20%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B8%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1044.jpg",
+    "bounds": [
+      [
+        84.38716819200988,
+        -165.00091552734375
+      ],
+      [
+        84.40861776272195,
+        -164.70977783203125
+      ]
+    ]
+  },
+  {
+    "id": "1045",
+    "name": "РФ — Карта Автономной Области Ингушетии 1928 года для навигатора на Андроид",
+    "size": "35 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1928%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%90%D0%B2%D1%82%D0%BE%D0%BD%D0%BE%D0%BC%D0%BD%D0%BE%D0%B9%20%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B8%20%D0%98%D0%BD%D0%B3%D1%83%D1%88%D0%B5%D1%82%D0%B8%D0%B8%201928%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1045.jpg",
+    "bounds": [
+      [
+        42.495358,
+        44.29007
+      ],
+      [
+        43.727821,
+        45.388783
+      ]
+    ]
+  },
+  {
+    "id": "1046",
+    "name": "РФ — Карта Башкирии 1928 года для навигатора на Андроид",
+    "size": "50 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1928%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%91%D0%B0%D1%88%D0%BA%D0%B8%D1%80%D0%B8%D0%B8%201928%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1046.jpg",
+    "bounds": [
+      [
+        84.88393817876728,
+        -176.37725830078125
+      ],
+      [
+        84.9030065944652,
+        -176.1932373046875
+      ]
+    ]
+  },
+  {
+    "id": "1047",
+    "name": "РФ — Карта Северной Осетии 1928 года для навигатора на Андроид",
+    "size": "20 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1928%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D0%BE%D0%B9%20%D0%9E%D1%81%D0%B5%D1%82%D0%B8%D0%B8%201928%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1047.jpg",
+    "bounds": [
+      [
+        84.2795051691758,
+        -166.05560302734375
+      ],
+      [
+        84.28935233949608,
+        -165.9429931640625
+      ]
+    ]
+  },
+  {
+    "id": "1048",
+    "name": "РФ — Карта Лужского округа 1929 года для навигатора на Андроид",
+    "size": "77 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1929%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%9B%D1%83%D0%B6%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BE%D0%BA%D1%80%D1%83%D0%B3%D0%B0%201929%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1048.jpg",
+    "bounds": [
+      [
+        84.42998562277383,
+        -167.03887939453125
+      ],
+      [
+        84.44781855745842,
+        -166.80267333984375
+      ]
+    ]
+  },
+  {
+    "id": "1049",
+    "name": "РФ — Карта Кабардино-Балкарской АО 1929 года для навигатора на Андроид",
+    "size": "29 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1929%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%9A%D0%B0%D0%B1%D0%B0%D1%80%D0%B4%D0%B8%D0%BD%D0%BE-%D0%91%D0%B0%D0%BB%D0%BA%D0%B0%D1%80%D1%81%D0%BA%D0%BE%D0%B9%20%D0%90%D0%9E%201929%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1049.jpg",
+    "bounds": [
+      [
+        42.773672,
+        42.100059
+      ],
+      [
+        44.124275,
+        44.91539
+      ]
+    ]
+  },
+  {
+    "id": "1050",
+    "name": "РФ — Карта Калужского округа 1929 г. для навигатора на Андроид",
+    "size": "43 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1929%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%9A%D0%B0%D0%BB%D1%83%D0%B6%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BE%D0%BA%D1%80%D1%83%D0%B3%D0%B0%201929%20%D0%B3.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1050.jpg",
+    "bounds": [
+      [
+        53.640358,
+        35.293508
+      ],
+      [
+        55.397467,
+        37.353433
+      ]
+    ]
+  },
+  {
+    "id": "1051",
+    "name": "РФ — Карта Ачинского округа 1930 года для навигатора на Андроид",
+    "size": "46 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1930%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%90%D1%87%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BE%D0%BA%D1%80%D1%83%D0%B3%D0%B0%201930%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1051.jpg",
+    "bounds": [
+      [
+        84.73183440828704,
+        -171.65863037109375
+      ],
+      [
+        84.75222185943295,
+        -171.48834228515625
+      ]
+    ]
+  },
+  {
+    "id": "1052",
+    "name": "РФ — Карта военно-топографического управления территории к западу от Пскова для навигатора на Андроид",
+    "size": "28 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1930%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%B2%D0%BE%D0%B5%D0%BD%D0%BD%D0%BE-%D1%82%D0%BE%D0%BF%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F%20%D1%82%D0%B5%D1%80%D1%80%D0%B8%D1%82%D0%BE%D1%80%D0%B8%D0%B8%20%D0%BA%20%D0%B7%D0%B0%D0%BF%D0%B0%D0%B4%D1%83%20%D0%BE%D1%82%20%D0%9F%D1%81%D0%BA%D0%BE%D0%B2%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1052.jpg",
+    "bounds": [
+      [
+        57.213592,
+        27.148984
+      ],
+      [
+        58.024144,
+        28.556695
+      ]
+    ]
+  },
+  {
+    "id": "1053",
+    "name": "РФ — Карта Крымского и Греческого районов 1930 года для навигатора на Андроид",
+    "size": "2 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1930%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%B8%20%D0%93%D1%80%D0%B5%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%D0%BE%D0%B2%201930%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1053.jpg",
+    "bounds": [
+      [
+        44.511882,
+        37.536189
+      ],
+      [
+        45.292557,
+        38.63494
+      ]
+    ]
+  },
+  {
+    "id": "1054",
+    "name": "РФ — Карта Нижне-Волжского края 1930 г. для навигатора на Андроид",
+    "size": "64 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1930%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%9D%D0%B8%D0%B6%D0%BD%D0%B5-%D0%92%D0%BE%D0%BB%D0%B6%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BA%D1%80%D0%B0%D1%8F%201930%20%D0%B3.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1054.jpg",
+    "bounds": [
+      [
+        44.099578,
+        40.377918
+      ],
+      [
+        53.496685,
+        51.638561
+      ]
+    ]
+  },
+  {
+    "id": "1055",
+    "name": "РФ — Карта Сальского округа Северо-Кавказского края для навигатора на Андроид",
+    "size": "10 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1930%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%A1%D0%B0%D0%BB%D1%8C%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BE%D0%BA%D1%80%D1%83%D0%B3%D0%B0%20%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BE-%D0%9A%D0%B0%D0%B2%D0%BA%D0%B0%D0%B7%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BA%D1%80%D0%B0%D1%8F%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1055.jpg",
+    "bounds": [
+      [
+        45.683724,
+        39.824897
+      ],
+      [
+        48.313806,
+        44.906317
+      ]
+    ]
+  },
+  {
+    "id": "1056",
+    "name": "РФ — Карта Средне-Волжского края 1930 года для навигатора на Андроид",
+    "size": "21 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1930%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%A1%D1%80%D0%B5%D0%B4%D0%BD%D0%B5-%D0%92%D0%BE%D0%BB%D0%B6%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BA%D1%80%D0%B0%D1%8F%201930%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1056.jpg",
+    "bounds": [
+      [
+        49.754684,
+        41.31612
+      ],
+      [
+        55.587765,
+        62.189507
+      ]
+    ]
+  },
+  {
+    "id": "1057",
+    "name": "РФ — Километровка Завидовского района 1931 года для навигатора на Андроид",
+    "size": "21 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1931%20-%20%D0%9A%D0%B8%D0%BB%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%BA%D0%B0%20%D0%97%D0%B0%D0%B2%D0%B8%D0%B4%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%D0%B0%201931%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1057.jpg",
+    "bounds": [
+      [
+        56.361066,
+        35.855631
+      ],
+      [
+        56.872077,
+        36.919947
+      ]
+    ]
+  },
+  {
+    "id": "1058",
+    "name": "РФ — Карта Красногвардейского района Адыгейской АО 1931 г. для навигатора на Андроид",
+    "size": "43 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1931%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D0%B3%D0%B2%D0%B0%D1%80%D0%B4%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%D0%B0%20%D0%90%D0%B4%D1%8B%D0%B3%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D0%90%D0%9E%201931%20%D0%B3.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1058.jpg",
+    "bounds": [
+      [
+        44.878613,
+        39.272339
+      ],
+      [
+        45.279999,
+        40.044804
+      ]
+    ]
+  },
+  {
+    "id": "1059",
+    "name": "РФ — Карта Адыгейской АО 1931 года для навигатора на Андроид",
+    "size": "24 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1931%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%90%D0%B4%D1%8B%D0%B3%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D0%90%D0%9E%201931%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1059.jpg",
+    "bounds": [
+      [
+        84.29618071052539,
+        -166.33575439453125
+      ],
+      [
+        84.30572676043823,
+        -166.1956787109375
+      ]
+    ]
+  },
+  {
+    "id": "1060",
+    "name": "РФ — Карта РККА Карельского перешейка 2 км. для навигатора на Андроид",
+    "size": "38 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1932%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%A0%D0%9A%D0%9A%D0%90%20%D0%9A%D0%B0%D1%80%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BF%D0%B5%D1%80%D0%B5%D1%88%D0%B5%D0%B9%D0%BA%D0%B0%202%20%D0%BA%D0%BC.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1060.jpg",
+    "bounds": [
+      [
+        84.76075609363227,
+        -173.50433349609375
+      ],
+      [
+        84.76927648761853,
+        -173.37249755859375
+      ]
+    ]
+  },
+  {
+    "id": "1061",
+    "name": "РФ — Карта Кузбасса 1932 года для навигатора на Андроид",
+    "size": "20 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1932%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%9A%D1%83%D0%B7%D0%B1%D0%B0%D1%81%D1%81%D0%B0%201932%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1061.jpg",
+    "bounds": [
+      [
+        84.89005758518427,
+        -175.89935302734375
+      ],
+      [
+        84.89861249188542,
+        -175.75927734375
+      ]
+    ]
+  },
+  {
+    "id": "1062",
+    "name": "РФ — Туристическая топографическая карта Эльбруса 1933 года для навигатора на Андроид",
+    "size": "20 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1933%20-%20%D0%A2%D1%83%D1%80%D0%B8%D1%81%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D1%82%D0%BE%D0%BF%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0%20%D0%AD%D0%BB%D1%8C%D0%B1%D1%80%D1%83%D1%81%D0%B0%201933%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1062.jpg",
+    "bounds": [
+      [
+        43.176976,
+        42.312889
+      ],
+      [
+        43.49027,
+        42.604721
+      ]
+    ]
+  },
+  {
+    "id": "1063",
+    "name": "РФ — Верстовка западного побережья центрального Крыма 1933 года для навигатора на Андроид",
+    "size": "172 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1933%20-%20%D0%92%D0%B5%D1%80%D1%81%D1%82%D0%BE%D0%B2%D0%BA%D0%B0%20%D0%B7%D0%B0%D0%BF%D0%B0%D0%B4%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%BF%D0%BE%D0%B1%D0%B5%D1%80%D0%B5%D0%B6%D1%8C%D1%8F%20%D1%86%D0%B5%D0%BD%D1%82%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%9A%D1%80%D1%8B%D0%BC%D0%B0%201933%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1063.jpg",
+    "bounds": [
+      [
+        44.746024,
+        33.474895
+      ],
+      [
+        45.178656,
+        34.041358
+      ]
+    ]
+  },
+  {
+    "id": "1064",
+    "name": "РФ — Верстовка севера Арабатской Стрелки 1933 года для навигатора на Андроид",
+    "size": "64 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1933%20-%20%D0%92%D0%B5%D1%80%D1%81%D1%82%D0%BE%D0%B2%D0%BA%D0%B0%20%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0%20%D0%90%D1%80%D0%B0%D0%B1%D0%B0%D1%82%D1%81%D0%BA%D0%BE%D0%B9%20%D0%A1%D1%82%D1%80%D0%B5%D0%BB%D0%BA%D0%B8%201933%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1064.jpg",
+    "bounds": [
+      [
+        45.548372,
+        34.796224
+      ],
+      [
+        45.986863,
+        35.182442
+      ]
+    ]
+  },
+  {
+    "id": "1065",
+    "name": "РФ — Карта Волгостроя - Рыбинск с окрестностями для навигатора на Андроид",
+    "size": "29 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1934%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%92%D0%BE%D0%BB%D0%B3%D0%BE%D1%81%D1%82%D1%80%D0%BE%D1%8F%20-%20%D0%A0%D1%8B%D0%B1%D0%B8%D0%BD%D1%81%D0%BA%20%D1%81%20%D0%BE%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D1%81%D1%82%D1%8F%D0%BC%D0%B8%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1065.jpg",
+    "bounds": [
+      [
+        57.990087,
+        38.606496
+      ],
+      [
+        58.176484,
+        38.932629
+      ]
+    ]
+  },
+  {
+    "id": "1066",
+    "name": "РФ — Карта Калужского района 1934 года для навигатора на Андроид",
+    "size": "31 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1934%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%9A%D0%B0%D0%BB%D1%83%D0%B6%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%D0%B0%201934%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1066.jpg",
+    "bounds": [
+      [
+        54.280971,
+        35.776567
+      ],
+      [
+        54.780112,
+        36.772245
+      ]
+    ]
+  },
+  {
+    "id": "1067",
+    "name": "РФ — Карта N-39-129-Б 1934 года для навигатора на Андроид",
+    "size": "9 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1934%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20N-39-129-%D0%91%201934%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1067.jpg",
+    "bounds": [
+      [
+        52.48334,
+        52.224836
+      ],
+      [
+        52.682004,
+        52.51665
+      ]
+    ]
+  },
+  {
+    "id": "1068",
+    "name": "РФ — Карта Немцев Поволжья 1934 года 1:100000 для навигатора на Андроид",
+    "size": "80 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1934%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%9D%D0%B5%D0%BC%D1%86%D0%B5%D0%B2%20%D0%9F%D0%BE%D0%B2%D0%BE%D0%BB%D0%B6%D1%8C%D1%8F%201934%20%D0%B3%D0%BE%D0%B4%D0%B0%201%20100000%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1068.jpg",
+    "bounds": [
+      [
+        84.34564658658282,
+        -165.97320556640625
+      ],
+      [
+        84.3672543224835,
+        -165.71502685546875
+      ]
+    ]
+  },
+  {
+    "id": "1069",
+    "name": "РФ — Карта Западно-Сибирского края 1:200000 N-44-VIII и N-44-II для навигатора на Андроид",
+    "size": "26 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1934%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%97%D0%B0%D0%BF%D0%B0%D0%B4%D0%BD%D0%BE-%D0%A1%D0%B8%D0%B1%D0%B8%D1%80%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BA%D1%80%D0%B0%D1%8F%201%20200000%20N-44-VIII%20%D0%B8%20N-44-II%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1069.jpg",
+    "bounds": [
+      [
+        54.510332,
+        78.887706
+      ],
+      [
+        56.077462,
+        80.192651
+      ]
+    ]
+  },
+  {
+    "id": "1070",
+    "name": "РФ — Карта Петербурга - Ленинграда на 1934 - 1948 годы 1:10000 для навигатора на Андроид",
+    "size": "149 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1934%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%D0%B0%20-%20%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%B4%D0%B0%20%D0%BD%D0%B0%201934%20-%201948%20%D0%B3%D0%BE%D0%B4%D1%8B%201%2010000%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1070.jpg",
+    "bounds": [
+      [
+        59.784367,
+        30.080889
+      ],
+      [
+        60.064426,
+        30.548676
+      ]
+    ]
+  },
+  {
+    "id": "1071",
+    "name": "РФ — Топографическая карта Татарской АССР 1935 года для навигатора на Андроид",
+    "size": "98 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1935%20-%20%D0%A2%D0%BE%D0%BF%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0%20%D0%A2%D0%B0%D1%82%D0%B0%D1%80%D1%81%D0%BA%D0%BE%D0%B9%20%D0%90%D0%A1%D0%A1%D0%A0%201935%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1071.jpg",
+    "bounds": [
+      [
+        53.905431,
+        46.910735
+      ],
+      [
+        56.723525,
+        54.532616
+      ]
+    ]
+  },
+  {
+    "id": "1072",
+    "name": "РФ — Карта РККА P-36-81 1:100000, Петрозаводск, для навигатора на Андроид",
+    "size": "17 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1935%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%A0%D0%9A%D0%9A%D0%90%20P-36-81%201%20100000%2C%20%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B7%D0%B0%D0%B2%D0%BE%D0%B4%D1%81%D0%BA%2C%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1072.jpg",
+    "bounds": [
+      [
+        83.8299454239804,
+        -153.26202392578125
+      ],
+      [
+        83.84233150531965,
+        -153.1768798828125
+      ]
+    ]
+  },
+  {
+    "id": "1073",
+    "name": "РФ — Карта РККА северо-запада Смоленской области 1:200000 для навигатора на Андроид",
+    "size": "57 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1935%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%A0%D0%9A%D0%9A%D0%90%20%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%BE-%D0%B7%D0%B0%D0%BF%D0%B0%D0%B4%D0%B0%20%D0%A1%D0%BC%D0%BE%D0%BB%D0%B5%D0%BD%D1%81%D0%BA%D0%BE%D0%B9%20%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B8%201%20200000%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1073.jpg",
+    "bounds": [
+      [
+        54.649342,
+        30.705065
+      ],
+      [
+        56.019051,
+        33.039829
+      ]
+    ]
+  },
+  {
+    "id": "1074",
+    "name": "РФ — Карта РККА N-44 Новосибирск для навигатора на Андроид",
+    "size": "29 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1936%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%A0%D0%9A%D0%9A%D0%90%20N-44%20%D0%9D%D0%BE%D0%B2%D0%BE%D1%81%D0%B8%D0%B1%D0%B8%D1%80%D1%81%D0%BA%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1074.jpg",
+    "bounds": [
+      [
+        51.198706,
+        77.57702
+      ],
+      [
+        56.393499,
+        84.44358
+      ]
+    ]
+  },
+  {
+    "id": "1075",
+    "name": "РФ — Карта РККА Калининградской области 2 км. для навигатора на Андроид",
+    "size": "19 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1936%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%A0%D0%9A%D0%9A%D0%90%20%D0%9A%D0%B0%D0%BB%D0%B8%D0%BD%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%B4%D1%81%D0%BA%D0%BE%D0%B9%20%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B8%202%20%D0%BA%D0%BC.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1075.jpg",
+    "bounds": [
+      [
+        54.301441,
+        19.610706
+      ],
+      [
+        55.330144,
+        22.90649
+      ]
+    ]
+  },
+  {
+    "id": "1076",
+    "name": "РФ — Владивосток и окрестности на карте РККА для навигатора на Андроид",
+    "size": "25 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1936%20-%20%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%B2%D0%BE%D1%81%D1%82%D0%BE%D0%BA%20%D0%B8%20%D0%BE%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B8%20%D0%BD%D0%B0%20%D0%BA%D0%B0%D1%80%D1%82%D0%B5%20%D0%A0%D0%9A%D0%9A%D0%90%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1076.jpg",
+    "bounds": [
+      [
+        42.992691,
+        131.493469
+      ],
+      [
+        43.344482,
+        132.506332
+      ]
+    ]
+  },
+  {
+    "id": "1077",
+    "name": "РФ — Схематическая карта Кинешемского района 1937 г. для навигатора на Андроид",
+    "size": "7 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1937%20-%20%D0%A1%D1%85%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0%20%D0%9A%D0%B8%D0%BD%D0%B5%D1%88%D0%B5%D0%BC%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%D0%B0%201937%20%D0%B3.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1077.jpg",
+    "bounds": [
+      [
+        57.10171,
+        41.902473
+      ],
+      [
+        57.768165,
+        43.001374
+      ]
+    ]
+  },
+  {
+    "id": "1078",
+    "name": "РФ — Японская топографическая карта юга Приморского края 1937 года для навигатора на Андроид",
+    "size": "153 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1937%20-%20%D0%AF%D0%BF%D0%BE%D0%BD%D1%81%D0%BA%D0%B0%D1%8F%20%D1%82%D0%BE%D0%BF%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0%20%D1%8E%D0%B3%D0%B0%20%D0%9F%D1%80%D0%B8%D0%BC%D0%BE%D1%80%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BA%D1%80%D0%B0%D1%8F%201937%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1078.jpg",
+    "bounds": [
+      [
+        43.299742,
+        131.463948
+      ],
+      [
+        45.053806,
+        133.386724
+      ]
+    ]
+  },
+  {
+    "id": "1079",
+    "name": "РФ — Карта Сталинградской области 1938 года для навигатора на Андроид",
+    "size": "60 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1938%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%A1%D1%82%D0%B0%D0%BB%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%B4%D1%81%D0%BA%D0%BE%D0%B9%20%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B8%201938%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1079.jpg",
+    "bounds": [
+      [
+        45.017159,
+        40.422207
+      ],
+      [
+        51.514923,
+        49.623802
+      ]
+    ]
+  },
+  {
+    "id": "1080",
+    "name": "РФ — Немецкая топографическая карта окрестностей Кенигсберга 1938 года для навигатора на Андроид",
+    "size": "51 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1938%20-%20%D0%9D%D0%B5%D0%BC%D0%B5%D1%86%D0%BA%D0%B0%D1%8F%20%D1%82%D0%BE%D0%BF%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0%20%D0%BE%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B5%D0%B9%20%D0%9A%D0%B5%D0%BD%D0%B8%D0%B3%D1%81%D0%B1%D0%B5%D1%80%D0%B3%D0%B0%201938%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1080.jpg",
+    "bounds": [
+      [
+        83.6417567328638,
+        -155.02532958984375
+      ],
+      [
+        83.65876750974161,
+        -154.86053466796875
+      ]
+    ]
+  },
+  {
+    "id": "1081",
+    "name": "РФ — Топографическая карта РККА Магадана и окрестностей 1938 года для навигатора на Андроид",
+    "size": "12 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1938%20-%20%D0%A2%D0%BE%D0%BF%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0%20%D0%A0%D0%9A%D0%9A%D0%90%20%D0%9C%D0%B0%D0%B3%D0%B0%D0%B4%D0%B0%D0%BD%D0%B0%20%D0%B8%20%D0%BE%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B5%D0%B9%201938%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1081.jpg",
+    "bounds": [
+      [
+        84.44516054328716,
+        -159.3511962890625
+      ],
+      [
+        84.45100650090274,
+        -159.2742919921875
+      ]
+    ]
+  },
+  {
+    "id": "1082",
+    "name": "РФ — Карта Ростовской области 1939 года для навигатора на Андроид",
+    "size": "44 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1939%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%A0%D0%BE%D1%81%D1%82%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B9%20%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B8%201939%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1082.jpg",
+    "bounds": [
+      [
+        45.089675,
+        37.479213
+      ],
+      [
+        50.802155,
+        45.169601
+      ]
+    ]
+  },
+  {
+    "id": "1083",
+    "name": "РФ — Топографическая карта окрестностей Владивостока 1939 г. для навигатора на Андроид",
+    "size": "38 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1939%20-%20%D0%A2%D0%BE%D0%BF%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0%20%D0%BE%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B5%D0%B9%20%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%B2%D0%BE%D1%81%D1%82%D0%BE%D0%BA%D0%B0%201939%20%D0%B3.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1083.jpg",
+    "bounds": [
+      [
+        43.057352,
+        131.817797
+      ],
+      [
+        43.270962,
+        132.186895
+      ]
+    ]
+  },
+  {
+    "id": "1084",
+    "name": "РФ — Подробная финская карта северо-запада Ленинградской области для навигатора на Андроид",
+    "size": "451 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1939%20-%20%D0%9F%D0%BE%D0%B4%D1%80%D0%BE%D0%B1%D0%BD%D0%B0%D1%8F%20%D1%84%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0%20%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%BE-%D0%B7%D0%B0%D0%BF%D0%B0%D0%B4%D0%B0%20%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%B4%D1%81%D0%BA%D0%BE%D0%B9%20%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B8%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1084.jpg",
+    "bounds": [
+      [
+        60.133991,
+        28.355324
+      ],
+      [
+        61.04166,
+        29.642578
+      ]
+    ]
+  },
+  {
+    "id": "1085",
+    "name": "РФ — Подробная финская карта Северного Приладожья для навигатора на Андроид",
+    "size": "597 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1939%20-%20%D0%9F%D0%BE%D0%B4%D1%80%D0%BE%D0%B1%D0%BD%D0%B0%D1%8F%20%D1%84%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0%20%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%9F%D1%80%D0%B8%D0%BB%D0%B0%D0%B4%D0%BE%D0%B6%D1%8C%D1%8F%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1085.jpg",
+    "bounds": [
+      [
+        60.944997,
+        29.608354
+      ],
+      [
+        62.028259,
+        31.530984
+      ]
+    ]
+  },
+  {
+    "id": "1086",
+    "name": "РФ — Карта 1939 г. Татарстана 1:200000 для навигатора на Андроид",
+    "size": "111 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1939%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%201939%20%D0%B3.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1086.jpg",
+    "bounds": [
+      [
+        54.641285,
+        47.964293
+      ],
+      [
+        56.659837,
+        52.049955
+      ]
+    ]
+  },
+  {
+    "id": "1087",
+    "name": "РФ — Карта РККА Приморья и Хабаровского края для навигатора на Андроид",
+    "size": "92 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1939%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%A0%D0%9A%D0%9A%D0%90%20%D0%9F%D1%80%D0%B8%D0%BC%D0%BE%D1%80%D1%8C%D1%8F%20%D0%B8%20%D0%A5%D0%B0%D0%B1%D0%B0%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BA%D1%80%D0%B0%D1%8F%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1087.jpg",
+    "bounds": [
+      [
+        41.56625,
+        128.875031
+      ],
+      [
+        50.174503,
+        138.213547
+      ]
+    ]
+  },
+  {
+    "id": "1088",
+    "name": "РФ — Довоенная топографическая карта Казани и окрестностей для навигатора на Андроид",
+    "size": "19 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1939%20-%20%D0%94%D0%BE%D0%B2%D0%BE%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F%20%D1%82%D0%BE%D0%BF%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0%20%D0%9A%D0%B0%D0%B7%D0%B0%D0%BD%D0%B8%20%D0%B8%20%D0%BE%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B5%D0%B9%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1088.jpg",
+    "bounds": [
+      [
+        55.663167,
+        48.495537
+      ],
+      [
+        55.933918,
+        49.319474
+      ]
+    ]
+  },
+  {
+    "id": "1089",
+    "name": "РФ — Карта Мордовской АССР 1939 г. для навигатора на Андроид",
+    "size": "40 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1939%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%9C%D0%BE%D1%80%D0%B4%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B9%20%D0%90%D0%A1%D0%A1%D0%A0%201939%20%D0%B3.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1089.jpg",
+    "bounds": [
+      [
+        84.72426347354936,
+        -173.07586669921875
+      ],
+      [
+        84.73712761542068,
+        -172.8973388671875
+      ]
+    ]
+  },
+  {
+    "id": "1090",
+    "name": "РФ — Карта окрестностей Малого и Большого Толкиша 1939 года для навигатора на Андроид",
+    "size": "23 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1939%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%BE%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B5%D0%B9%20%D0%9C%D0%B0%D0%BB%D0%BE%D0%B3%D0%BE%20%D0%B8%20%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%BE%D0%B3%D0%BE%20%D0%A2%D0%BE%D0%BB%D0%BA%D0%B8%D1%88%D0%B0%201939%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1090.jpg",
+    "bounds": [
+      [
+        55.287928,
+        50.846095
+      ],
+      [
+        55.434602,
+        51.155045
+      ]
+    ]
+  },
+  {
+    "id": "1091",
+    "name": "РФ — Топографическая карта низовьев Камы 1939 года для навигатора на Андроид",
+    "size": "33 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1939%20-%20%D0%A2%D0%BE%D0%BF%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0%20%D0%BD%D0%B8%D0%B7%D0%BE%D0%B2%D1%8C%D0%B5%D0%B2%20%D0%9A%D0%B0%D0%BC%D1%8B%201939%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1091.jpg",
+    "bounds": [
+      [
+        55.286579,
+        49.964314
+      ],
+      [
+        55.715313,
+        52.092869
+      ]
+    ]
+  },
+  {
+    "id": "1092",
+    "name": "РФ — Карта Мордовской АССР 1939 года для навигатора на Андроид",
+    "size": "98 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1939%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%9C%D0%BE%D1%80%D0%B4%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B9%20%D0%90%D0%A1%D0%A1%D0%A0%201939%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1092.jpg",
+    "bounds": [
+      [
+        84.38206187743683,
+        -166.12701416015625
+      ],
+      [
+        84.40111972337601,
+        -165.81939697265625
+      ]
+    ]
+  },
+  {
+    "id": "1093",
+    "name": "РФ — Немецкая карта O-36-XII (Ost) для навигатора на Андроид",
+    "size": "20 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1940%20-%20%D0%9D%D0%B5%D0%BC%D0%B5%D1%86%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0%20O-36-XII%20%28Ost%29%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1093.jpg",
+    "bounds": [
+      [
+        57.259644,
+        34.922417
+      ],
+      [
+        58.050907,
+        36.192585
+      ]
+    ]
+  },
+  {
+    "id": "1094",
+    "name": "РФ — Двухкилометровка окрестностей Ленинграда 1940 года для навигатора на Андроид - немецкое переиздание",
+    "size": "30 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1940%20-%20%D0%94%D0%B2%D1%83%D1%85%D0%BA%D0%B8%D0%BB%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%BA%D0%B0%20%D0%BE%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B5%D0%B9%20%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%B4%D0%B0%201940%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4%20-%20%D0%BD%D0%B5%D0%BC%D0%B5%D1%86%D0%BA%D0%BE%D0%B5%20%D0%BF%D0%B5%D1%80%D0%B5%D0%B8%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1094.jpg",
+    "bounds": [
+      [
+        84.44542640177637,
+        -166.88507080078125
+      ],
+      [
+        84.4549888643092,
+        -166.728515625
+      ]
+    ]
+  },
+  {
+    "id": "1095",
+    "name": "РФ — Двухкилометровка окрестностей Луги, Кингисеппа и Петергофа для навигатора на Андроид - немецкое переиздание",
+    "size": "59 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1940%20-%20%D0%94%D0%B2%D1%83%D1%85%D0%BA%D0%B8%D0%BB%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%BA%D0%B0%20%D0%BE%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B5%D0%B9%20%D0%9B%D1%83%D0%B3%D0%B8%2C%20%D0%9A%D0%B8%D0%BD%D0%B3%D0%B8%D1%81%D0%B5%D0%BF%D0%BF%D0%B0%20%D0%B8%20%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B3%D0%BE%D1%84%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4%20-%20%D0%BD%D0%B5%D0%BC%D0%B5%D1%86%D0%BA%D0%BE%D0%B5%20%D0%BF%D0%B5%D1%80%D0%B5%D0%B8%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1095.jpg",
+    "bounds": [
+      [
+        84.43717888744254,
+        -167.00592041015625
+      ],
+      [
+        84.4549888643092,
+        -166.85760498046875
+      ]
+    ]
+  },
+  {
+    "id": "1096",
+    "name": "РФ — Окрестности Челябинска на американской карте времен Второй Мировой войны для навигатора на Андроид",
+    "size": "18 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1940%20-%20%D0%9E%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B8%20%D0%A7%D0%B5%D0%BB%D1%8F%D0%B1%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%20%D0%BD%D0%B0%20%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D0%BA%D0%B0%D0%BD%D1%81%D0%BA%D0%BE%D0%B9%20%D0%BA%D0%B0%D1%80%D1%82%D0%B5%20%D0%B2%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%20%D0%92%D1%82%D0%BE%D1%80%D0%BE%D0%B9%20%D0%9C%D0%B8%D1%80%D0%BE%D0%B2%D0%BE%D0%B9%20%D0%B2%D0%BE%D0%B9%D0%BD%D1%8B%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1096.jpg",
+    "bounds": [
+      [
+        53.979771,
+        59.960178
+      ],
+      [
+        56.413616,
+        62.019913
+      ]
+    ]
+  },
+  {
+    "id": "1097",
+    "name": "РФ — Окрестности Свердловска на американской карте времен Второй Мировой войны для навигатора на Андроид",
+    "size": "16 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1940%20-%20%D0%9E%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B8%20%D0%A1%D0%B2%D0%B5%D1%80%D0%B4%D0%BB%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%20%D0%BD%D0%B0%20%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D0%BA%D0%B0%D0%BD%D1%81%D0%BA%D0%BE%D0%B9%20%D0%BA%D0%B0%D1%80%D1%82%D0%B5%20%D0%B2%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%20%D0%92%D1%82%D0%BE%D1%80%D0%BE%D0%B9%20%D0%9C%D0%B8%D1%80%D0%BE%D0%B2%D0%BE%D0%B9%20%D0%B2%D0%BE%D0%B9%D0%BD%D1%8B%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1097.jpg",
+    "bounds": [
+      [
+        56.061073,
+        59.960178
+      ],
+      [
+        58.00729,
+        62.019913
+      ]
+    ]
+  },
+  {
+    "id": "1098",
+    "name": "РФ — Немецкая километровка окрестностей Мурманска 1941 года для навигатора на Андроид",
+    "size": "14 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1941%20-%20%D0%9D%D0%B5%D0%BC%D0%B5%D1%86%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%B8%D0%BB%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%BA%D0%B0%20%D0%BE%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B5%D0%B9%20%D0%9C%D1%83%D1%80%D0%BC%D0%B0%D0%BD%D1%81%D0%BA%D0%B0%201941%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1098.jpg",
+    "bounds": [
+      [
+        84.81787724343897,
+        -173.3807373046875
+      ],
+      [
+        84.824075452622,
+        -173.30108642578125
+      ]
+    ]
+  },
+  {
+    "id": "1099",
+    "name": "РФ — Километровка РККА окрестностей Тэдино 1941 года для навигатора на Андроид - немецкое переиздание",
+    "size": "25 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1941%20-%20%D0%9A%D0%B8%D0%BB%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%BA%D0%B0%20%D0%A0%D0%9A%D0%9A%D0%90%20%D0%BE%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B5%D0%B9%20%D0%A2%D1%8D%D0%B4%D0%B8%D0%BD%D0%BE%201941%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4%20-%20%D0%BD%D0%B5%D0%BC%D0%B5%D1%86%D0%BA%D0%BE%D0%B5%20%D0%BF%D0%B5%D1%80%D0%B5%D0%B8%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1099.jpg",
+    "bounds": [
+      [
+        65.929235,
+        31.934594
+      ],
+      [
+        66.702305,
+        33.204948
+      ]
+    ]
+  },
+  {
+    "id": "1100",
+    "name": "РФ — Километровка РККА окрестностей Костомукши 1941 года для навигатора на Андроид - немецкое переиздание",
+    "size": "51 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1941%20-%20%D0%9A%D0%B8%D0%BB%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%BA%D0%B0%20%D0%A0%D0%9A%D0%9A%D0%90%20%D0%BE%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B5%D0%B9%20%D0%9A%D0%BE%D1%81%D1%82%D0%BE%D0%BC%D1%83%D0%BA%D1%88%D0%B8%201941%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4%20-%20%D0%BD%D0%B5%D0%BC%D0%B5%D1%86%D0%BA%D0%BE%D0%B5%20%D0%BF%D0%B5%D1%80%D0%B5%D0%B8%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1100.jpg",
+    "bounds": [
+      [
+        63.931194,
+        29.92035
+      ],
+      [
+        64.705837,
+        32.254914
+      ]
+    ]
+  },
+  {
+    "id": "1101",
+    "name": "РФ — Американская военно-топографическая карта Кубани и Кавказа 1941-1944 годов для навигатора на Андроид",
+    "size": "240 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1941%20-%20%D0%90%D0%BC%D0%B5%D1%80%D0%B8%D0%BA%D0%B0%D0%BD%D1%81%D0%BA%D0%B0%D1%8F%20%D0%B2%D0%BE%D0%B5%D0%BD%D0%BD%D0%BE-%D1%82%D0%BE%D0%BF%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0%20%D0%9A%D1%83%D0%B1%D0%B0%D0%BD%D0%B8%20%D0%B8%20%D0%9A%D0%B0%D0%B2%D0%BA%D0%B0%D0%B7%D0%B0%201941-1944%20%D0%B3%D0%BE%D0%B4%D0%BE%D0%B2%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1101.jpg",
+    "bounds": [
+      [
+        39.022728,
+        35.89769
+      ],
+      [
+        47.062912,
+        50.729153
+      ]
+    ]
+  },
+  {
+    "id": "1102",
+    "name": "РФ — Топографическая карта Ленинградской области 1941 года для навигатора на Андроид",
+    "size": "258 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1941%20-%20%D0%A2%D0%BE%D0%BF%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0%20%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%B4%D1%81%D0%BA%D0%BE%D0%B9%20%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B8%201941%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1102.jpg",
+    "bounds": [
+      [
+        84.43797756722644,
+        -167.02239990234375
+      ],
+      [
+        84.47088984698944,
+        -166.71478271484375
+      ]
+    ]
+  },
+  {
+    "id": "1103",
+    "name": "РФ — Карта РККА Приморья 1:100000 для навигатора на Андроид",
+    "size": "323 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1941%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%A0%D0%9A%D0%9A%D0%90%20%D0%9F%D1%80%D0%B8%D0%BC%D0%BE%D1%80%D1%8C%D1%8F%201%20100000%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1103.jpg",
+    "bounds": [
+      [
+        42.282933,
+        129.961703
+      ],
+      [
+        46.363662,
+        135.649397
+      ]
+    ]
+  },
+  {
+    "id": "1104",
+    "name": "РФ — Топографическая карта Карелии 1941 года Красной Армии для навигатора на Андроид",
+    "size": "355 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1941%20-%20%D0%A2%D0%BE%D0%BF%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0%20%D0%9A%D0%B0%D1%80%D0%B5%D0%BB%D0%B8%D0%B8%201941%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D0%B9%20%D0%90%D1%80%D0%BC%D0%B8%D0%B8%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1104.jpg",
+    "bounds": [
+      [
+        59.277428,
+        26.954592
+      ],
+      [
+        66.668846,
+        36.082043
+      ]
+    ]
+  },
+  {
+    "id": "1105",
+    "name": "РФ — Подробная карта РККА Ленинграда и окрестностей для навигатора на Андроид",
+    "size": "342 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1941%20-%20%D0%9F%D0%BE%D0%B4%D1%80%D0%BE%D0%B1%D0%BD%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0%20%D0%A0%D0%9A%D0%9A%D0%90%20%D0%9B%D0%B5%D0%BD%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%B4%D0%B0%20%D0%B8%20%D0%BE%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B5%D0%B9%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1105.jpg",
+    "bounds": [
+      [
+        59.48093,
+        28.971575
+      ],
+      [
+        60.013733,
+        31.52931
+      ]
+    ]
+  },
+  {
+    "id": "1106",
+    "name": "РФ — Километровка РККА юга Карельского перешейка 1941 года для навигатора на Андроид - немецкое переиздание",
+    "size": "30 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1941%20-%20%D0%9A%D0%B8%D0%BB%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%BA%D0%B0%20%D0%A0%D0%9A%D0%9A%D0%90%20%D1%8E%D0%B3%D0%B0%20%D0%9A%D0%B0%D1%80%D0%B5%D0%BB%D1%8C%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BF%D0%B5%D1%80%D0%B5%D1%88%D0%B5%D0%B9%D0%BA%D0%B0%201941%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4%20-%20%D0%BD%D0%B5%D0%BC%D0%B5%D1%86%D0%BA%D0%BE%D0%B5%20%D0%BF%D0%B5%D1%80%D0%B5%D0%B8%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1106.jpg",
+    "bounds": [
+      [
+        84.45313078273203,
+        -167.003173828125
+      ],
+      [
+        84.4629450458022,
+        -166.86309814453125
+      ]
+    ]
+  },
+  {
+    "id": "1107",
+    "name": "РФ — Карта РККА 5 км. окрестностей Астрахани для навигатора на Андроид",
+    "size": "18 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1941%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%A0%D0%9A%D0%9A%D0%90%205%20%D0%BA%D0%BC.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1107.jpg",
+    "bounds": [
+      [
+        84.87437730735965,
+        -176.4569091796875
+      ],
+      [
+        84.88418309529492,
+        -176.385498046875
+      ]
+    ]
+  },
+  {
+    "id": "1108",
+    "name": "РФ — Карта РККА 1941 года северного Крыма для навигатора на Андроид",
+    "size": "99 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1941%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%A0%D0%9A%D0%9A%D0%90%201941%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%20%D0%9A%D1%80%D1%8B%D0%BC%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1108.jpg",
+    "bounds": [
+      [
+        81.34766259459698,
+        -126.59820556640625
+      ],
+      [
+        81.37159480040083,
+        -126.24664306640625
+      ]
+    ]
+  },
+  {
+    "id": "1109",
+    "name": "РФ — Карта РККА Амурской области и востока Забайкальского края для навигатора на Андроид",
+    "size": "158 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1941%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%A0%D0%9A%D0%9A%D0%90%20%D0%90%D0%BC%D1%83%D1%80%D1%81%D0%BA%D0%BE%D0%B9%20%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B8%20%D0%B8%20%D0%B2%D0%BE%D1%81%D1%82%D0%BE%D0%BA%D0%B0%20%D0%97%D0%B0%D0%B1%D0%B0%D0%B9%D0%BA%D0%B0%D0%BB%D1%8C%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BA%D1%80%D0%B0%D1%8F%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1109.jpg",
+    "bounds": [
+      [
+        84.87879222950937,
+        -175.36376953125
+      ],
+      [
+        84.898368264327,
+        -175.1220703125
+      ]
+    ]
+  },
+  {
+    "id": "1110",
+    "name": "РФ — Карта Ростова-на-Дону и окрестностей 1941 года 1:25000 для навигатора на Андроид",
+    "size": "34 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1941%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%A0%D0%BE%D1%81%D1%82%D0%BE%D0%B2%D0%B0-%D0%BD%D0%B0-%D0%94%D0%BE%D0%BD%D1%83%20%D0%B8%20%D0%BE%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B5%D0%B9%201941%20%D0%B3%D0%BE%D0%B4%D0%B0%201%2025000%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1110.jpg",
+    "bounds": [
+      [
+        47.166325,
+        39.583069
+      ],
+      [
+        47.376598,
+        39.86631
+      ]
+    ]
+  },
+  {
+    "id": "1111",
+    "name": "РФ — Карта РККА окрестностей Новгорода для навигатора на Андроид",
+    "size": "14 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1941%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%A0%D0%9A%D0%9A%D0%90%20%D0%BE%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B5%D0%B9%20%D0%9D%D0%BE%D0%B2%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1111.jpg",
+    "bounds": [
+      [
+        58.490475,
+        31.221578
+      ],
+      [
+        58.67869,
+        31.530481
+      ]
+    ]
+  },
+  {
+    "id": "1112",
+    "name": "РФ — Немецкая километровка окрестностей Кандалакши 1942 года для навигатора на Андроид",
+    "size": "34 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1942%20-%20%D0%9D%D0%B5%D0%BC%D0%B5%D1%86%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%B8%D0%BB%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%BA%D0%B0%20%D0%BE%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B5%D0%B9%20%D0%9A%D0%B0%D0%BD%D0%B4%D0%B0%D0%BB%D0%B0%D0%BA%D1%88%D0%B8%201942%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1112.jpg",
+    "bounds": [
+      [
+        66.567368,
+        31.880536
+      ],
+      [
+        67.400384,
+        34.283556
+      ]
+    ]
+  },
+  {
+    "id": "1113",
+    "name": "РФ — Карта РККА окрестностей Владикавказа для навигатора на Андроид",
+    "size": "45 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1942%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%A0%D0%9A%D0%9A%D0%90%20%D0%BE%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B5%D0%B9%20%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BA%D0%B0%D0%B2%D0%BA%D0%B0%D0%B7%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1113.jpg",
+    "bounds": [
+      [
+        42.965469,
+        44.461945
+      ],
+      [
+        43.367603,
+        45.028408
+      ]
+    ]
+  },
+  {
+    "id": "1114",
+    "name": "РФ — Карта РККА Курильских островов 10 км. для навигатора на Андроид",
+    "size": "70 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1942%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%A0%D0%9A%D0%9A%D0%90%20%D0%9A%D1%83%D1%80%D0%B8%D0%BB%D1%8C%D1%81%D0%BA%D0%B8%D1%85%20%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B2%D0%BE%D0%B2%2010%20%D0%BA%D0%BC.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1114.jpg",
+    "bounds": [
+      [
+        42.750526,
+        143.7789
+      ],
+      [
+        52.37812,
+        162.181274
+      ]
+    ]
+  },
+  {
+    "id": "1115",
+    "name": "РФ — Окрестности Уральска на американской карте времен Второй Мировой войны для навигатора на Андроид",
+    "size": "24 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1942%20-%20%D0%9E%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B8%20%D0%A3%D1%80%D0%B0%D0%BB%D1%8C%D1%81%D0%BA%D0%B0%20%D0%BD%D0%B0%20%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D0%BA%D0%B0%D0%BD%D1%81%D0%BA%D0%BE%D0%B9%20%D0%BA%D0%B0%D1%80%D1%82%D0%B5%20%D0%B2%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%20%D0%92%D1%82%D0%BE%D1%80%D0%BE%D0%B9%20%D0%9C%D0%B8%D1%80%D0%BE%D0%B2%D0%BE%D0%B9%20%D0%B2%D0%BE%D0%B9%D0%BD%D1%8B%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1115.jpg",
+    "bounds": [
+      [
+        49.963696,
+        47.942318
+      ],
+      [
+        52.042786,
+        52.062489
+      ]
+    ]
+  },
+  {
+    "id": "1116",
+    "name": "РФ — Американская карта окрестностей Мурманска 1942 года для навигатора на Андроид",
+    "size": "123 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1942%20-%20%D0%90%D0%BC%D0%B5%D1%80%D0%B8%D0%BA%D0%B0%D0%BD%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0%20%D0%BE%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B5%D0%B9%20%D0%9C%D1%83%D1%80%D0%BC%D0%B0%D0%BD%D1%81%D0%BA%D0%B0%201942%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1116.jpg",
+    "bounds": [
+      [
+        84.57444259584713,
+        -166.86309814453125
+      ],
+      [
+        84.59776510374024,
+        -166.651611328125
+      ]
+    ]
+  },
+  {
+    "id": "1117",
+    "name": "РФ — План Великих Лук и окрестностей 1942 года для навигатора на Андроид",
+    "size": "35 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1942%20-%20%D0%9F%D0%BB%D0%B0%D0%BD%20%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%B8%D1%85%20%D0%9B%D1%83%D0%BA%20%D0%B8%20%D0%BE%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B5%D0%B9%201942%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1117.jpg",
+    "bounds": [
+      [
+        56.296062,
+        30.442512
+      ],
+      [
+        56.384262,
+        30.60987
+      ]
+    ]
+  },
+  {
+    "id": "1118",
+    "name": "РФ — Немецкая карта Бекетовка - Красноармейск 1942 г. для навигатора на Андроид",
+    "size": "38 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1942%20-%20%D0%9D%D0%B5%D0%BC%D0%B5%D1%86%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0%20%D0%91%D0%B5%D0%BA%D0%B5%D1%82%D0%BE%D0%B2%D0%BA%D0%B0%20-%20%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D0%B0%D1%80%D0%BC%D0%B5%D0%B9%D1%81%D0%BA%201942%20%D0%B3.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1118.jpg",
+    "bounds": [
+      [
+        48.450027,
+        44.269894
+      ],
+      [
+        48.621025,
+        44.596043
+      ]
+    ]
+  },
+  {
+    "id": "1119",
+    "name": "РФ — Немецкая топографическая карта M-38-125-Г Бекетовка 1942 г. для навигатора на Андроид",
+    "size": "12 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1942%20-%20%D0%9D%D0%B5%D0%BC%D0%B5%D1%86%D0%BA%D0%B0%D1%8F%20%D1%82%D0%BE%D0%BF%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0%20M-38-125-%D0%93%20%D0%91%D0%B5%D0%BA%D0%B5%D1%82%D0%BE%D0%B2%D0%BA%D0%B0%201942%20%D0%B3.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1119.jpg",
+    "bounds": [
+      [
+        48.471176,
+        44.227257
+      ],
+      [
+        48.68758,
+        44.519054
+      ]
+    ]
+  },
+  {
+    "id": "1120",
+    "name": "РФ — Немецкая километровка окрестностей Ковдозера и Нямозера 1943 года для навигатора на Андроид",
+    "size": "42 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1943%20-%20%D0%9D%D0%B5%D0%BC%D0%B5%D1%86%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%B8%D0%BB%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%BA%D0%B0%20%D0%BE%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B5%D0%B9%20%D0%9A%D0%BE%D0%B2%D0%B4%D0%BE%D0%B7%D0%B5%D1%80%D0%B0%20%D0%B8%20%D0%9D%D1%8F%D0%BC%D0%BE%D0%B7%D0%B5%D1%80%D0%B0%201943%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1120.jpg",
+    "bounds": [
+      [
+        84.54266729009602,
+        -166.88232421875
+      ],
+      [
+        84.5546698742064,
+        -166.728515625
+      ]
+    ]
+  },
+  {
+    "id": "1121",
+    "name": "РФ — Немецкая километровка окрестностей Куземы, Калгалакши и Гридино 1943 года для навигатора на Андроид",
+    "size": "22 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1943%20-%20%D0%9D%D0%B5%D0%BC%D0%B5%D1%86%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%B8%D0%BB%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%BA%D0%B0%20%D0%BE%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B5%D0%B9%20%D0%9A%D1%83%D0%B7%D0%B5%D0%BC%D1%8B%2C%20%D0%9A%D0%B0%D0%BB%D0%B3%D0%B0%D0%BB%D0%B0%D0%BA%D1%88%D0%B8%20%D0%B8%20%D0%93%D1%80%D0%B8%D0%B4%D0%B8%D0%BD%D0%BE%201943%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1121.jpg",
+    "bounds": [
+      [
+        65.25741,
+        33.941808
+      ],
+      [
+        66.03688,
+        35.315071
+      ]
+    ]
+  },
+  {
+    "id": "1122",
+    "name": "РФ — Немецкая карта Черноморского побережья Кавказа 1943 г. для навигатора на Андроид",
+    "size": "105 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1943%20-%20%D0%9D%D0%B5%D0%BC%D0%B5%D1%86%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0%20%D0%A7%D0%B5%D1%80%D0%BD%D0%BE%D0%BC%D0%BE%D1%80%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BF%D0%BE%D0%B1%D0%B5%D1%80%D0%B5%D0%B6%D1%8C%D1%8F%20%D0%9A%D0%B0%D0%B2%D0%BA%D0%B0%D0%B7%D0%B0%201943%20%D0%B3.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1122.jpg",
+    "bounds": [
+      [
+        42.446245,
+        37.945582
+      ],
+      [
+        44.741466,
+        42.374533
+      ]
+    ]
+  },
+  {
+    "id": "1123",
+    "name": "РФ — Американская карта окрестностей Мурманска 1943 года для навигатора на Андроид",
+    "size": "27 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1943%20-%20%D0%90%D0%BC%D0%B5%D1%80%D0%B8%D0%BA%D0%B0%D0%BD%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0%20%D0%BE%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B5%D0%B9%20%D0%9C%D1%83%D1%80%D0%BC%D0%B0%D0%BD%D1%81%D0%BA%D0%B0%201943%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1123.jpg",
+    "bounds": [
+      [
+        67.222895,
+        29.134207
+      ],
+      [
+        70.30422,
+        37.373907
+      ]
+    ]
+  },
+  {
+    "id": "1124",
+    "name": "РФ — Карта РККА 1943 года Донбасса и запада Ростовской области РСФСР для навигатора на Андроид",
+    "size": "133 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1943%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%A0%D0%9A%D0%9A%D0%90%201943%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%94%D0%BE%D0%BD%D0%B1%D0%B0%D1%81%D1%81%D0%B0%20%D0%B8%20%D0%B7%D0%B0%D0%BF%D0%B0%D0%B4%D0%B0%20%D0%A0%D0%BE%D1%81%D1%82%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B9%20%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B8%20%D0%A0%D0%A1%D0%A4%D0%A1%D0%A0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1124.jpg",
+    "bounds": [
+      [
+        84.31906448396876,
+        -166.40716552734375
+      ],
+      [
+        84.34104430961477,
+        -166.2176513671875
+      ]
+    ]
+  },
+  {
+    "id": "1125",
+    "name": "РФ — Карта РККА Таманского полуострова 1 км. для навигатора на Андроид",
+    "size": "42 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1943%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%A0%D0%9A%D0%9A%D0%90%20%D0%A2%D0%B0%D0%BC%D0%B0%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BF%D0%BE%D0%BB%D1%83%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B2%D0%B0%201%20%D0%BA%D0%BC.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1125.jpg",
+    "bounds": [
+      [
+        44.506717,
+        36.025655
+      ],
+      [
+        45.697947,
+        38.531929
+      ]
+    ]
+  },
+  {
+    "id": "1126",
+    "name": "РФ — Окрестности Астрахани на американской карте времен Второй Мировой войны для навигатора на Андроид",
+    "size": "89 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1943%20-%20%D0%9E%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B8%20%D0%90%D1%81%D1%82%D1%80%D0%B0%D1%85%D0%B0%D0%BD%D0%B8%20%D0%BD%D0%B0%20%D0%B0%D0%BC%D0%B5%D1%80%D0%B8%D0%BA%D0%B0%D0%BD%D1%81%D0%BA%D0%BE%D0%B9%20%D0%BA%D0%B0%D1%80%D1%82%D0%B5%20%D0%B2%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%20%D0%92%D1%82%D0%BE%D1%80%D0%BE%D0%B9%20%D0%9C%D0%B8%D1%80%D0%BE%D0%B2%D0%BE%D0%B9%20%D0%B2%D0%BE%D0%B9%D0%BD%D1%8B%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1126.jpg",
+    "bounds": [
+      [
+        84.30109209812095,
+        -165.8770751953125
+      ],
+      [
+        84.31933635793564,
+        -165.62164306640625
+      ]
+    ]
+  },
+  {
+    "id": "1127",
+    "name": "РФ — Карта Новосибирской области 1943 года для навигатора на Андроид",
+    "size": "154 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1943%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%9D%D0%BE%D0%B2%D0%BE%D1%81%D0%B8%D0%B1%D0%B8%D1%80%D1%81%D0%BA%D0%BE%D0%B9%20%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B8%201943%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1127.jpg",
+    "bounds": [
+      [
+        84.89005758518427,
+        -176.05865478515625
+      ],
+      [
+        84.9137318487678,
+        -175.7427978515625
+      ]
+    ]
+  },
+  {
+    "id": "1128",
+    "name": "РФ — Карта РККА Томска 1943 года для навигатора на Андроид",
+    "size": "27 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1943%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%A0%D0%9A%D0%9A%D0%90%20%D0%A2%D0%BE%D0%BC%D1%81%D0%BA%D0%B0%201943%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1128.jpg",
+    "bounds": [
+      [
+        56.375475,
+        84.896867
+      ],
+      [
+        56.518089,
+        85.137195
+      ]
+    ]
+  },
+  {
+    "id": "1129",
+    "name": "РФ — Карта РККА севера Забайкальского края для навигатора на Андроид",
+    "size": "146 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1943%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%A0%D0%9A%D0%9A%D0%90%20%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%B0%20%D0%97%D0%B0%D0%B1%D0%B0%D0%B9%D0%BA%D0%B0%D0%BB%D1%8C%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BA%D1%80%D0%B0%D1%8F%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1129.jpg",
+    "bounds": [
+      [
+        51.933728,
+        112.990559
+      ],
+      [
+        54.348278,
+        117.007381
+      ]
+    ]
+  },
+  {
+    "id": "1130",
+    "name": "РФ — Американская карта 1943 года окрестностей Владивостока для навигатора на Андроид",
+    "size": "74 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1943%20-%20%D0%90%D0%BC%D0%B5%D1%80%D0%B8%D0%BA%D0%B0%D0%BD%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0%201943%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%BE%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B5%D0%B9%20%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%B2%D0%BE%D1%81%D1%82%D0%BE%D0%BA%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1130.jpg",
+    "bounds": [
+      [
+        42.403691,
+        130.921208
+      ],
+      [
+        43.538099,
+        133.084113
+      ]
+    ]
+  },
+  {
+    "id": "1131",
+    "name": "РФ — Немецкий план Ялты времен второй мировой войны для навигатора на Андроид",
+    "size": "7 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1943%20-%20%D0%9D%D0%B5%D0%BC%D0%B5%D1%86%D0%BA%D0%B8%D0%B9%20%D0%BF%D0%BB%D0%B0%D0%BD%20%D0%AF%D0%BB%D1%82%D1%8B%20%D0%B2%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%20%D0%B2%D1%82%D0%BE%D1%80%D0%BE%D0%B9%20%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%BE%D0%B9%20%D0%B2%D0%BE%D0%B9%D0%BD%D1%8B%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1131.jpg",
+    "bounds": [
+      [
+        44.467111152020316,
+        34.12353515625
+      ],
+      [
+        44.52196830685207,
+        34.200439453125
+      ]
+    ]
+  },
+  {
+    "id": "1132",
+    "name": "РФ — Карта Курганской области 1943 года для навигатора на Андроид",
+    "size": "19 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1943%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%9A%D1%83%D1%80%D0%B3%D0%B0%D0%BD%D1%81%D0%BA%D0%BE%D0%B9%20%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B8%201943%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1132.jpg",
+    "bounds": [
+      [
+        84.8927478108155,
+        -176.22894287109375
+      ],
+      [
+        84.90081001523883,
+        -176.10260009765625
+      ]
+    ]
+  },
+  {
+    "id": "1133",
+    "name": "РФ — Карта Алтайского края 1943 г. для навигатора на Андроид",
+    "size": "25 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1943%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%90%D0%BB%D1%82%D0%B0%D0%B9%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BA%D1%80%D0%B0%D1%8F%201943%20%D0%B3.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1133.jpg",
+    "bounds": [
+      [
+        48.152611,
+        75.785773
+      ],
+      [
+        55.139473,
+        91.440813
+      ]
+    ]
+  },
+  {
+    "id": "1134",
+    "name": "РФ — Карта Курской области 1943 г. для навигатора на Андроид",
+    "size": "20 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1943%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%9A%D1%83%D1%80%D1%81%D0%BA%D0%BE%D0%B9%20%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B8%201943%20%D0%B3.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1134.jpg",
+    "bounds": [
+      [
+        84.88271342070735,
+        -176.66290283203125
+      ],
+      [
+        84.89079142321519,
+        -176.572265625
+      ]
+    ]
+  },
+  {
+    "id": "1135",
+    "name": "РФ — Немецкая километровка полуострова Рыбачий 1944 года для навигатора на Андроид",
+    "size": "21 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1944%20-%20%D0%9D%D0%B5%D0%BC%D0%B5%D1%86%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%B8%D0%BB%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%BA%D0%B0%20%D0%BF%D0%BE%D0%BB%D1%83%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B2%D0%B0%20%D0%A0%D1%8B%D0%B1%D0%B0%D1%87%D0%B8%D0%B9%201944%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1135.jpg",
+    "bounds": [
+      [
+        69.273705,
+        29.854081
+      ],
+      [
+        70.038159,
+        33.562144
+      ]
+    ]
+  },
+  {
+    "id": "1136",
+    "name": "РФ — Немецкая километровка центра Калевальского района Карелии 1944 года для навигатора на Андроид",
+    "size": "40 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1944%20-%20%D0%9D%D0%B5%D0%BC%D0%B5%D1%86%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%B8%D0%BB%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%BA%D0%B0%20%D1%86%D0%B5%D0%BD%D1%82%D1%80%D0%B0%20%D0%9A%D0%B0%D0%BB%D0%B5%D0%B2%D0%B0%D0%BB%D1%8C%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%D0%B0%20%D0%9A%D0%B0%D1%80%D0%B5%D0%BB%D0%B8%D0%B8%201944%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1136.jpg",
+    "bounds": [
+      [
+        84.51359580801233,
+        -166.88232421875
+      ],
+      [
+        84.52487600875224,
+        -166.7340087890625
+      ]
+    ]
+  },
+  {
+    "id": "1137",
+    "name": "РФ — Карта Кенигсберга с фортовыми и межфортовыми сооружениями с привязкой",
+    "size": "38 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1944%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%9A%D0%B5%D0%BD%D0%B8%D0%B3%D1%81%D0%B1%D0%B5%D1%80%D0%B3%D0%B0%20%D1%81%20%D1%84%D0%BE%D1%80%D1%82%D0%BE%D0%B2%D1%8B%D0%BC%D0%B8%20%D0%B8%20%D0%BC%D0%B5%D0%B6%D1%84%D0%BE%D1%80%D1%82%D0%BE%D0%B2%D1%8B%D0%BC%D0%B8%20%D1%81%D0%BE%D0%BE%D1%80%D1%83%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F%D0%BC%D0%B8%20%D1%81%20%D0%BF%D1%80%D0%B8%D0%B2%D1%8F%D0%B7%D0%BA%D0%BE%D0%B9.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1137.jpg",
+    "bounds": [
+      [
+        76.6023640294675,
+        -79.84039306640625
+      ],
+      [
+        76.6449365787997,
+        -79.661865234375
+      ]
+    ]
+  },
+  {
+    "id": "1138",
+    "name": "РФ — Карта Башкирии 1944 года для навигатора на Андроид",
+    "size": "166 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1944%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%91%D0%B0%D1%88%D0%BA%D0%B8%D1%80%D0%B8%D0%B8%201944%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1138.jpg",
+    "bounds": [
+      [
+        84.7166816893549,
+        -172.7325439453125
+      ],
+      [
+        84.74367376272866,
+        -172.47711181640625
+      ]
+    ]
+  },
+  {
+    "id": "1139",
+    "name": "РФ — Карта РККА окрестностей Томска 1944 года для навигатора на Андроид",
+    "size": "27 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1944%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%A0%D0%9A%D0%9A%D0%90%20%D0%BE%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B5%D0%B9%20%D0%A2%D0%BE%D0%BC%D1%81%D0%BA%D0%B0%201944%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1139.jpg",
+    "bounds": [
+      [
+        56.317358,
+        84.869962
+      ],
+      [
+        56.555095,
+        85.264744
+      ]
+    ]
+  },
+  {
+    "id": "1140",
+    "name": "РФ — Карта Рязанской области 1944 года для навигатора на Андроид",
+    "size": "55 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1944%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%A0%D1%8F%D0%B7%D0%B0%D0%BD%D1%81%D0%BA%D0%BE%D0%B9%20%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B8%201944%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1140.jpg",
+    "bounds": [
+      [
+        52.394489,
+        38.039455
+      ],
+      [
+        55.627735,
+        43.120529
+      ]
+    ]
+  },
+  {
+    "id": "1141",
+    "name": "РФ — Карта Тульской области 1944 года для навигатора на Андроид",
+    "size": "39 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1944%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%A2%D1%83%D0%BB%D1%8C%D1%81%D0%BA%D0%BE%D0%B9%20%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B8%201944%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1141.jpg",
+    "bounds": [
+      [
+        52.688606,
+        34.93745
+      ],
+      [
+        55.19923,
+        39.469288
+      ]
+    ]
+  },
+  {
+    "id": "1142",
+    "name": "РФ — Карта Камчатки РККА 1945 года для навигатора на Андроид",
+    "size": "146 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1945%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%9A%D0%B0%D0%BC%D1%87%D0%B0%D1%82%D0%BA%D0%B8%20%D0%A0%D0%9A%D0%9A%D0%90%201945%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1142.jpg",
+    "bounds": [
+      [
+        84.35294841843746,
+        -159.01885986328125
+      ],
+      [
+        84.38770542960683,
+        -158.741455078125
+      ]
+    ]
+  },
+  {
+    "id": "1143",
+    "name": "РФ — Карта РККА Кенигсберга с окрестностями 1945 года для навигатора на Андроид",
+    "size": "83 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1945%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%A0%D0%9A%D0%9A%D0%90%20%D0%9A%D0%B5%D0%BD%D0%B8%D0%B3%D1%81%D0%B1%D0%B5%D1%80%D0%B3%D0%B0%20%D1%81%20%D0%BE%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D1%81%D1%82%D1%8F%D0%BC%D0%B8%201945%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1143.jpg",
+    "bounds": [
+      [
+        54.618305,
+        20.278162
+      ],
+      [
+        54.799713,
+        20.690134
+      ]
+    ]
+  },
+  {
+    "id": "1144",
+    "name": "РФ — Карта японского гш юга Сахалина 1945 года для навигатора на Андроид",
+    "size": "75 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1945%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D1%8F%D0%BF%D0%BE%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%B3%D1%88%20%D1%8E%D0%B3%D0%B0%20%D0%A1%D0%B0%D1%85%D0%B0%D0%BB%D0%B8%D0%BD%D0%B0%201945%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1144.jpg",
+    "bounds": [
+      [
+        84.29809119568796,
+        -159.94720458984375
+      ],
+      [
+        84.33508287884057,
+        -159.76043701171875
+      ]
+    ]
+  },
+  {
+    "id": "1145",
+    "name": "РФ — Карта Брянской области 1945 года для навигатора на Андроид",
+    "size": "54 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%A0%D0%A4/%D1%80%D0%B0%D0%B7%D0%BD%D1%8B%D0%B5/1945%20-%20%D0%9A%D0%B0%D1%80%D1%82%D0%B0%20%D0%91%D1%80%D1%8F%D0%BD%D1%81%D0%BA%D0%BE%D0%B9%20%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D0%B8%201945%20%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D0%BD%D0%B0%D0%B2%D0%B8%D0%B3%D0%B0%D1%82%D0%BE%D1%80%D0%B0%20%D0%BD%D0%B0%20%D0%90%D0%BD%D0%B4%D1%80%D0%BE%D0%B8%D0%B4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1145.jpg",
+    "bounds": [
+      [
+        84.71744035643906,
+        -173.419189453125
+      ],
+      [
+        84.73183440828704,
+        -173.2489013671875
+      ]
+    ]
   }
 ]
