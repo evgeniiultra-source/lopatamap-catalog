@@ -18574,5 +18574,77 @@
         33.75
       ]
     ]
+  },
+  {
+    "id": "1162",
+    "name": "Обзорные — Немецкая карта СССР 1942 1-300К (r01c01)",
+    "size": "231 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%9E%D0%B1%D0%B7%D0%BE%D1%80%D0%BD%D1%8B%D0%B5/%D0%9D%D0%B5%D0%BC%D0%B5%D1%86%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0%20%D0%A1%D0%A1%D0%A1%D0%A0%201942%201-300%D0%9A/%D0%9D%D0%B5%D0%BC%D0%B5%D1%86%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0%20%D0%A1%D0%A1%D0%A1%D0%A0%201942%201-300%D0%9A%20r01c01.zip",
+    "category": "Обзорные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1162.jpg",
+    "bounds": [
+      [
+        57.326521,
+        16.875
+      ],
+      [
+        70.612614,
+        47.8125
+      ]
+    ]
+  },
+  {
+    "id": "1163",
+    "name": "Обзорные — Немецкая карта СССР 1942 1-300К (r01c02)",
+    "size": "151 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%9E%D0%B1%D0%B7%D0%BE%D1%80%D0%BD%D1%8B%D0%B5/%D0%9D%D0%B5%D0%BC%D0%B5%D1%86%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0%20%D0%A1%D0%A1%D0%A1%D0%A0%201942%201-300%D0%9A/%D0%9D%D0%B5%D0%BC%D0%B5%D1%86%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0%20%D0%A1%D0%A1%D0%A1%D0%A0%201942%201-300%D0%9A%20r01c02.zip",
+    "category": "Обзорные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1163.jpg",
+    "bounds": [
+      [
+        57.326521,
+        47.8125
+      ],
+      [
+        70.612614,
+        78.75
+      ]
+    ]
+  },
+  {
+    "id": "1164",
+    "name": "Обзорные — Немецкая карта СССР 1942 1-300К (r02c01)",
+    "size": "412 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%9E%D0%B1%D0%B7%D0%BE%D1%80%D0%BD%D1%8B%D0%B5/%D0%9D%D0%B5%D0%BC%D0%B5%D1%86%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0%20%D0%A1%D0%A1%D0%A1%D0%A0%201942%201-300%D0%9A/%D0%9D%D0%B5%D0%BC%D0%B5%D1%86%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0%20%D0%A1%D0%A1%D0%A1%D0%A0%201942%201-300%D0%9A%20r02c01.zip",
+    "category": "Обзорные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1164.jpg",
+    "bounds": [
+      [
+        36.597889,
+        16.875
+      ],
+      [
+        57.326521,
+        47.8125
+      ]
+    ]
+  },
+  {
+    "id": "1165",
+    "name": "Обзорные — Немецкая карта СССР 1942 1-300К (r02c02)",
+    "size": "119 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%9E%D0%B1%D0%B7%D0%BE%D1%80%D0%BD%D1%8B%D0%B5/%D0%9D%D0%B5%D0%BC%D0%B5%D1%86%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0%20%D0%A1%D0%A1%D0%A1%D0%A0%201942%201-300%D0%9A/%D0%9D%D0%B5%D0%BC%D0%B5%D1%86%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0%20%D0%A1%D0%A1%D0%A1%D0%A0%201942%201-300%D0%9A%20r02c02.zip",
+    "category": "Обзорные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1165.jpg",
+    "bounds": [
+      [
+        36.597889,
+        47.8125
+      ],
+      [
+        57.326521,
+        78.75
+      ]
+    ]
   }
 ]
