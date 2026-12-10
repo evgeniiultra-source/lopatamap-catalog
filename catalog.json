@@ -18340,5 +18340,23 @@
         36.035156
       ]
     ]
+  },
+  {
+    "id": "1146",
+    "name": "Молдова — Молдавия 1811",
+    "size": "82 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%9C%D0%BE%D0%BB%D0%B4%D0%BE%D0%B2%D0%B0/%D0%9C%D0%BE%D0%BB%D0%B4%D0%B0%D0%B2%D0%B8%D1%8F%201811%20r01c01.zip",
+    "category": "Молдова",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1146.jpg",
+    "bounds": [
+      [
+        45.089036,
+        23.90625
+      ],
+      [
+        49.837982,
+        30.9375
+      ]
+    ]
   }
 ]
