@@ -18394,5 +18394,185 @@
         56.25
       ]
     ]
+  },
+  {
+    "id": "1152",
+    "name": "Обзорные — Люфтваффе 1942 1-1М",
+    "size": "328 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%9E%D0%B1%D0%B7%D0%BE%D1%80%D0%BD%D1%8B%D0%B5/%D0%9B%D1%8E%D1%84%D1%82%D0%B2%D0%B0%D1%84%D1%84%D0%B5%201942%201-1%D0%9C/%D0%9B%D1%8E%D1%84%D1%82%D0%B2%D0%B0%D1%84%D1%84%D0%B5%201942%201-1%D0%9C%20r01c01.zip",
+    "category": "Обзорные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1152.jpg",
+    "bounds": [
+      [
+        48.922499,
+        16.875
+      ],
+      [
+        76.840816,
+        84.375
+      ]
+    ]
+  },
+  {
+    "id": "1153",
+    "name": "Обзорные — Люфтваффе 1942 1-1М",
+    "size": "73 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%9E%D0%B1%D0%B7%D0%BE%D1%80%D0%BD%D1%8B%D0%B5/%D0%9B%D1%8E%D1%84%D1%82%D0%B2%D0%B0%D1%84%D1%84%D0%B5%201942%201-1%D0%9C/%D0%9B%D1%8E%D1%84%D1%82%D0%B2%D0%B0%D1%84%D1%84%D0%B5%201942%201-1%D0%9C%20r02c01.zip",
+    "category": "Обзорные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1153.jpg",
+    "bounds": [
+      [
+        -11.178402,
+        16.875
+      ],
+      [
+        48.922499,
+        84.375
+      ]
+    ]
+  },
+  {
+    "id": "1154",
+    "name": "Обзорные — Средняя Европа 1920 1-1.68М стратег",
+    "size": "290 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%9E%D0%B1%D0%B7%D0%BE%D1%80%D0%BD%D1%8B%D0%B5/%D0%A1%D1%80%D0%B5%D0%B4%D0%BD%D1%8F%D1%8F%20%D0%95%D0%B2%D1%80%D0%BE%D0%BF%D0%B0%201920%201-1.68%D0%9C%20%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B5%D0%B3/%D0%A1%D1%80%D0%B5%D0%B4%D0%BD%D1%8F%D1%8F%20%D0%95%D0%B2%D1%80%D0%BE%D0%BF%D0%B0%201920%201-1.68%D0%9C%20%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B5%D0%B3%20r01c01.zip",
+    "category": "Обзорные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1154.jpg",
+    "bounds": [
+      [
+        16.636192,
+        -11.25
+      ],
+      [
+        66.51326,
+        61.875
+      ]
+    ]
+  },
+  {
+    "id": "1155",
+    "name": "Обзорные — Центральная Европа 1886 1-750К",
+    "size": "156 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%9E%D0%B1%D0%B7%D0%BE%D1%80%D0%BD%D1%8B%D0%B5/%D0%A6%D0%B5%D0%BD%D1%82%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D0%95%D0%B2%D1%80%D0%BE%D0%BF%D0%B0%201886%201-750%D0%9A/%D0%A6%D0%B5%D0%BD%D1%82%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F%20%D0%95%D0%B2%D1%80%D0%BE%D0%BF%D0%B0%201886%201-750%D0%9A%20r01c01.zip",
+    "category": "Обзорные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1155.jpg",
+    "bounds": [
+      [
+        36.597889,
+        0.0
+      ],
+      [
+        64.168107,
+        45.0
+      ]
+    ]
+  },
+  {
+    "id": "1156",
+    "name": "Обзорные — Западная Россия 1884 1-1.75М нем",
+    "size": "82 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%9E%D0%B1%D0%B7%D0%BE%D1%80%D0%BD%D1%8B%D0%B5/%D0%97%D0%B0%D0%BF%D0%B0%D0%B4%D0%BD%D0%B0%D1%8F%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%201884%201-1.75%D0%9C%20%D0%BD%D0%B5%D0%BC/%D0%97%D0%B0%D0%BF%D0%B0%D0%B4%D0%BD%D0%B0%D1%8F%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%201884%201-1.75%D0%9C%20%D0%BD%D0%B5%D0%BC%20r01c01.zip",
+    "category": "Обзорные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1156.jpg",
+    "bounds": [
+      [
+        40.979898,
+        5.625
+      ],
+      [
+        64.168107,
+        45.0
+      ]
+    ]
+  },
+  {
+    "id": "1157",
+    "name": "Обзорные — Новороссия 1910 1-1.7М",
+    "size": "31 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%9E%D0%B1%D0%B7%D0%BE%D1%80%D0%BD%D1%8B%D0%B5/%D0%9D%D0%BE%D0%B2%D0%BE%D1%80%D0%BE%D1%81%D1%81%D0%B8%D1%8F%201910%201-1.7%D0%9C/%D0%9D%D0%BE%D0%B2%D0%BE%D1%80%D0%BE%D1%81%D1%81%D0%B8%D1%8F%201910%201-1.7%D0%9C%20r01c01.zip",
+    "category": "Обзорные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1157.jpg",
+    "bounds": [
+      [
+        36.597889,
+        22.5
+      ],
+      [
+        55.776573,
+        50.625
+      ]
+    ]
+  },
+  {
+    "id": "1158",
+    "name": "Обзорные — Европейская Россия 1837 1-400К",
+    "size": "69 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%9E%D0%B1%D0%B7%D0%BE%D1%80%D0%BD%D1%8B%D0%B5/%D0%95%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D0%B0%D1%8F%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%201837%201-400%D0%9A/%D0%95%D0%B2%D1%80%D0%BE%D0%BF%D0%B5%D0%B9%D1%81%D0%BA%D0%B0%D1%8F%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%201837%201-400%D0%9A%20r01c01.zip",
+    "category": "Обзорные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1158.jpg",
+    "bounds": [
+      [
+        31.952162,
+        11.25
+      ],
+      [
+        70.612614,
+        78.75
+      ]
+    ]
+  },
+  {
+    "id": "1159",
+    "name": "Обзорные — Новороссийская губ 1800 из 12 уездов 1-420К",
+    "size": "32 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%9E%D0%B1%D0%B7%D0%BE%D1%80%D0%BD%D1%8B%D0%B5/%D0%9D%D0%BE%D0%B2%D0%BE%D1%80%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%B0%D1%8F%20%D0%B3%D1%83%D0%B1%201800%20%D0%B8%D0%B7%2012%20%D1%83%D0%B5%D0%B7%D0%B4%D0%BE%D0%B2%201-420%D0%9A/%D0%9D%D0%BE%D0%B2%D0%BE%D1%80%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%B0%D1%8F%20%D0%B3%D1%83%D0%B1%201800%20%D0%B8%D0%B7%2012%20%D1%83%D0%B5%D0%B7%D0%B4%D0%BE%D0%B2%201-420%D0%9A%20r01c01.zip",
+    "category": "Обзорные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1159.jpg",
+    "bounds": [
+      [
+        40.979898,
+        28.125
+      ],
+      [
+        50.736455,
+        42.1875
+      ]
+    ]
+  },
+  {
+    "id": "1160",
+    "name": "Обзорные — Новороссийская губ 1779 1-420К",
+    "size": "12 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%9E%D0%B1%D0%B7%D0%BE%D1%80%D0%BD%D1%8B%D0%B5/%D0%9D%D0%BE%D0%B2%D0%BE%D1%80%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%B0%D1%8F%20%D0%B3%D1%83%D0%B1%201779%201-420%D0%9A/%D0%9D%D0%BE%D0%B2%D0%BE%D1%80%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%B0%D1%8F%20%D0%B3%D1%83%D0%B1%201779%201-420%D0%9A%20r01c01.zip",
+    "category": "Обзорные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1160.jpg",
+    "bounds": [
+      [
+        43.068888,
+        28.125
+      ],
+      [
+        50.736455,
+        39.375
+      ]
+    ]
+  },
+  {
+    "id": "1161",
+    "name": "Обзорные — Новороссийская губ 1800 1-420К",
+    "size": "7 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%9E%D0%B1%D0%B7%D0%BE%D1%80%D0%BD%D1%8B%D0%B5/%D0%9D%D0%BE%D0%B2%D0%BE%D1%80%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%B0%D1%8F%20%D0%B3%D1%83%D0%B1%201800%201-420%D0%9A/%D0%9D%D0%BE%D0%B2%D0%BE%D1%80%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%B0%D1%8F%20%D0%B3%D1%83%D0%B1%201800%201-420%D0%9A%20r01c01.zip",
+    "category": "Обзорные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1161.jpg",
+    "bounds": [
+      [
+        45.089036,
+        25.3125
+      ],
+      [
+        50.736455,
+        33.75
+      ]
+    ]
   }
 ]
