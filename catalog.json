@@ -18358,5 +18358,41 @@
         30.9375
       ]
     ]
+  },
+  {
+    "id": "1147",
+    "name": "Обзорные — Австрийская карта центра России 1918 1-400К",
+    "size": "243 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%9E%D0%B1%D0%B7%D0%BE%D1%80%D0%BD%D1%8B%D0%B5/%D0%90%D0%B2%D1%81%D1%82%D1%80%D0%B8%D0%B9%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0%20%D1%86%D0%B5%D0%BD%D1%82%D1%80%D0%B0%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B8%201918%201-400%D0%9A/%D0%90%D0%B2%D1%81%D1%82%D1%80%D0%B8%D0%B9%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BA%D0%B0%D1%80%D1%82%D0%B0%20%D1%86%D0%B5%D0%BD%D1%82%D1%80%D0%B0%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B8%201918%201-400%D0%9A%20r01c01.zip",
+    "category": "Обзорные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1147.jpg",
+    "bounds": [
+      [
+        43.068888,
+        19.6875
+      ],
+      [
+        58.813742,
+        45.0
+      ]
+    ]
+  },
+  {
+    "id": "1151",
+    "name": "Обзорные — Восточная Европа 1918 1-800К нем",
+    "size": "85 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%9E%D0%B1%D0%B7%D0%BE%D1%80%D0%BD%D1%8B%D0%B5/%D0%92%D0%BE%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B0%D1%8F%20%D0%95%D0%B2%D1%80%D0%BE%D0%BF%D0%B0%201918%201-800%D0%9A%20%D0%BD%D0%B5%D0%BC/%D0%92%D0%BE%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B0%D1%8F%20%D0%95%D0%B2%D1%80%D0%BE%D0%BF%D0%B0%201918%201-800%D0%9A%20%D0%BD%D0%B5%D0%BC%20r01c01.zip",
+    "category": "Обзорные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1151.jpg",
+    "bounds": [
+      [
+        40.979898,
+        16.875
+      ],
+      [
+        64.168107,
+        56.25
+      ]
+    ]
   }
 ]
