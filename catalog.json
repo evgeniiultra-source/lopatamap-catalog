@@ -19708,5 +19708,419 @@
         48.603516
       ]
     ]
+  },
+  {
+    "id": "1225",
+    "name": "РФ — PGM Aleksandrovsky uyezd",
+    "size": "77 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/PGM_Aleksandrovsky_uyezd.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1225.jpg",
+    "bounds": [
+      [
+        46.679594,
+        34.584961
+      ],
+      [
+        48.341646,
+        38.276367
+      ]
+    ]
+  },
+  {
+    "id": "1226",
+    "name": "РФ — PGM Ardatovsky uyezd Mordovia",
+    "size": "96 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/PGM_Ardatovsky_uyezd_Mordovia.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1226.jpg",
+    "bounds": [
+      [
+        54.136696,
+        45.351562
+      ],
+      [
+        55.166319,
+        46.516113
+      ]
+    ]
+  },
+  {
+    "id": "1227",
+    "name": "РФ — PGM Bogodukhov uyezd Kharkov",
+    "size": "27 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/PGM_Bogodukhov_uyezd_Kharkov.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1227.jpg",
+    "bounds": [
+      [
+        49.922935,
+        34.936523
+      ],
+      [
+        50.764259,
+        35.947266
+      ]
+    ]
+  },
+  {
+    "id": "1228",
+    "name": "РФ — PGM Bogorodsky uyezd Moscow",
+    "size": "120 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/PGM_Bogorodsky_uyezd_Moscow.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1228.jpg",
+    "bounds": [
+      [
+        55.541065,
+        37.419434
+      ],
+      [
+        56.426054,
+        39.375
+      ]
+    ]
+  },
+  {
+    "id": "1229",
+    "name": "РФ — PGM Danilovsky uyezd",
+    "size": "18 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/PGM_Danilovsky_uyezd.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1229.jpg",
+    "bounds": [
+      [
+        57.63364,
+        39.462891
+      ],
+      [
+        58.539595,
+        41.308594
+      ]
+    ]
+  },
+  {
+    "id": "1230",
+    "name": "РФ — PGM Kamyshinsky uyezd meadow",
+    "size": "0 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/PGM_Kamyshinsky_uyezd_meadow.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1230.jpg",
+    "bounds": [
+      [
+        49.639177,
+        45.197754
+      ],
+      [
+        50.401515,
+        45.966797
+      ]
+    ]
+  },
+  {
+    "id": "1231",
+    "name": "РФ — PGM Knyagininsky uyezd",
+    "size": "40 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/PGM_Knyagininsky_uyezd.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1231.jpg",
+    "bounds": [
+      [
+        55.002826,
+        44.077148
+      ],
+      [
+        56.486762,
+        46.010742
+      ]
+    ]
+  },
+  {
+    "id": "1232",
+    "name": "РФ — PGM Kovrovsky uyezd",
+    "size": "91 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/PGM_Kovrovsky_uyezd.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1232.jpg",
+    "bounds": [
+      [
+        56.0475,
+        40.429688
+      ],
+      [
+        57.00485,
+        41.923828
+      ]
+    ]
+  },
+  {
+    "id": "1233",
+    "name": "РФ — PGM Maloarkhangelsk uyezd Orel",
+    "size": "61 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/PGM_Maloarkhangelsk_uyezd_Orel.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1233.jpg",
+    "bounds": [
+      [
+        52.011937,
+        36.013184
+      ],
+      [
+        52.829321,
+        37.529297
+      ]
+    ]
+  },
+  {
+    "id": "1234",
+    "name": "РФ — PGM Mtsensk uyezd Orel",
+    "size": "59 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/PGM_Mtsensk_uyezd_Orel.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1234.jpg",
+    "bounds": [
+      [
+        52.442618,
+        35.991211
+      ],
+      [
+        53.488046,
+        37.111816
+      ]
+    ]
+  },
+  {
+    "id": "1235",
+    "name": "РФ — PGM Nizhny Novgorod uyezd",
+    "size": "26 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/PGM_Nizhny_Novgorod_uyezd.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1235.jpg",
+    "bounds": [
+      [
+        55.453941,
+        43.286133
+      ],
+      [
+        56.438204,
+        44.868164
+      ]
+    ]
+  },
+  {
+    "id": "1236",
+    "name": "РФ — PGM Novomoskovsky uyezd",
+    "size": "88 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/PGM_Novomoskovsky_uyezd.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1236.jpg",
+    "bounds": [
+      [
+        48.122101,
+        34.101562
+      ],
+      [
+        49.296472,
+        35.991211
+      ]
+    ]
+  },
+  {
+    "id": "1237",
+    "name": "РФ — PGM Pavlogradsky uyezd",
+    "size": "129 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/PGM_Pavlogradsky_uyezd.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1237.jpg",
+    "bounds": [
+      [
+        47.872144,
+        34.936523
+      ],
+      [
+        49.267805,
+        37.243652
+      ]
+    ]
+  },
+  {
+    "id": "1238",
+    "name": "РФ — PGM Saratovsky uyezd",
+    "size": "143 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/PGM_Saratovsky_uyezd.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1238.jpg",
+    "bounds": [
+      [
+        51.151786,
+        45.219727
+      ],
+      [
+        52.61639,
+        46.757812
+      ]
+    ]
+  },
+  {
+    "id": "1239",
+    "name": "РФ — PGM Saratovsky uyezd meadow",
+    "size": "0 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/PGM_Saratovsky_uyezd_meadow.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1239.jpg",
+    "bounds": [
+      [
+        51.082822,
+        45.725098
+      ],
+      [
+        51.808615,
+        46.977539
+      ]
+    ]
+  },
+  {
+    "id": "1240",
+    "name": "РФ — PGM Semenovsky uyezd Nizhny Novgorod",
+    "size": "60 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/PGM_Semenovsky_uyezd_Nizhny_Novgorod.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1240.jpg",
+    "bounds": [
+      [
+        56.072035,
+        43.242188
+      ],
+      [
+        57.279043,
+        46.713867
+      ]
+    ]
+  },
+  {
+    "id": "1241",
+    "name": "РФ — PGM Shuysky uyezd Ivanovo",
+    "size": "89 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/PGM_Shuysky_uyezd_Ivanovo.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1241.jpg",
+    "bounds": [
+      [
+        56.619977,
+        40.078125
+      ],
+      [
+        57.279043,
+        41.923828
+      ]
+    ]
+  },
+  {
+    "id": "1242",
+    "name": "РФ — PGM Slavyanoserbsky uyezd Lugansk",
+    "size": "57 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/PGM_Slavyanoserbsky_uyezd_Lugansk.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1242.jpg",
+    "bounds": [
+      [
+        48.063397,
+        38.078613
+      ],
+      [
+        48.994636,
+        39.968262
+      ]
+    ]
+  },
+  {
+    "id": "1243",
+    "name": "РФ — PGM Tulsky uyezd",
+    "size": "57 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/PGM_Tulsky_uyezd.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1243.jpg",
+    "bounds": [
+      [
+        53.852527,
+        36.914062
+      ],
+      [
+        54.661124,
+        38.364258
+      ]
+    ]
+  },
+  {
+    "id": "1244",
+    "name": "РФ — PGM Tverskoy uyezd",
+    "size": "31 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/PGM_Tverskoy_uyezd.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1244.jpg",
+    "bounds": [
+      [
+        56.24335,
+        34.760742
+      ],
+      [
+        57.373938,
+        36.870117
+      ]
+    ]
+  },
+  {
+    "id": "1245",
+    "name": "РФ — PGM Uglichsky uyezd",
+    "size": "26 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/PGM_Uglichsky_uyezd.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1245.jpg",
+    "bounds": [
+      [
+        56.920997,
+        37.792969
+      ],
+      [
+        57.914848,
+        39.550781
+      ]
+    ]
+  },
+  {
+    "id": "1246",
+    "name": "РФ — PGM Valuysky uyezd Belgorod",
+    "size": "95 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/PGM_Valuysky_uyezd_Belgorod.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1246.jpg",
+    "bounds": [
+      [
+        49.681847,
+        37.397461
+      ],
+      [
+        50.583237,
+        39.177246
+      ]
+    ]
+  },
+  {
+    "id": "1247",
+    "name": "РФ — PGM Voskresensky uyezd Moscow",
+    "size": "63 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/PGM_Voskresensky_uyezd_Moscow.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1247.jpg",
+    "bounds": [
+      [
+        55.714735,
+        36.101074
+      ],
+      [
+        56.279961,
+        37.902832
+      ]
+    ]
   }
 ]
