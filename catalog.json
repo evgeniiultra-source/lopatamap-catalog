@@ -19368,60 +19368,6 @@
     ]
   },
   {
-    "id": "1206",
-    "name": "РФ — 1822 Russian Empire Pyadyshev r01c03",
-    "size": "2 MB",
-    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1822_Russian_Empire_Pyadyshev_r01c03.zip",
-    "category": "РФ — разные",
-    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1206.jpg",
-    "bounds": [
-      [
-        45.089036,
-        180.0
-      ],
-      [
-        79.171335,
-        264.375
-      ]
-    ]
-  },
-  {
-    "id": "1207",
-    "name": "РФ — 1822 Russian Empire Pyadyshev r02c01",
-    "size": "9 MB",
-    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1822_Russian_Empire_Pyadyshev_r02c01.zip",
-    "category": "РФ — разные",
-    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1207.jpg",
-    "bounds": [
-      [
-        -31.952162,
-        11.25
-      ],
-      [
-        45.089036,
-        95.625
-      ]
-    ]
-  },
-  {
-    "id": "1208",
-    "name": "РФ — 1822 Russian Empire Pyadyshev r02c02",
-    "size": "2 MB",
-    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1822_Russian_Empire_Pyadyshev_r02c02.zip",
-    "category": "РФ — разные",
-    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1208.jpg",
-    "bounds": [
-      [
-        -31.952162,
-        95.625
-      ],
-      [
-        45.089036,
-        180.0
-      ]
-    ]
-  },
-  {
     "id": "1209",
     "name": "РФ — 1853 Kerch and environs Crimea",
     "size": "24 MB",
