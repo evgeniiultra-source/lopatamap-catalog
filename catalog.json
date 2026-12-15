@@ -20068,5 +20068,77 @@
         37.902832
       ]
     ]
+  },
+  {
+    "id": "1248",
+    "name": "РККА 1:50 000 Беларусь 1933 — лист r01c01",
+    "size": "420 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1933_Belarus_RKKA_1-50K_r01c01.zip",
+    "category": "РККА 1:50 000 Беларусь 1933",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1248.jpg",
+    "bounds": [
+      [
+        53.540307,
+        23.203125
+      ],
+      [
+        56.36525,
+        28.125
+      ]
+    ]
+  },
+  {
+    "id": "1249",
+    "name": "РККА 1:50 000 Беларусь 1933 — лист r01c02",
+    "size": "586 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1933_Belarus_RKKA_1-50K_r01c02.zip",
+    "category": "РККА 1:50 000 Беларусь 1933",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1249.jpg",
+    "bounds": [
+      [
+        53.540307,
+        28.125
+      ],
+      [
+        56.36525,
+        33.046875
+      ]
+    ]
+  },
+  {
+    "id": "1250",
+    "name": "РККА 1:50 000 Беларусь 1933 — лист r02c01",
+    "size": "471 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1933_Belarus_RKKA_1-50K_r02c01.zip",
+    "category": "РККА 1:50 000 Беларусь 1933",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1250.jpg",
+    "bounds": [
+      [
+        50.513427,
+        23.203125
+      ],
+      [
+        53.540307,
+        28.125
+      ]
+    ]
+  },
+  {
+    "id": "1251",
+    "name": "РККА 1:50 000 Беларусь 1933 — лист r02c02",
+    "size": "557 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1933_Belarus_RKKA_1-50K_r02c02.zip",
+    "category": "РККА 1:50 000 Беларусь 1933",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1251.jpg",
+    "bounds": [
+      [
+        50.513427,
+        28.125
+      ],
+      [
+        53.540307,
+        33.046875
+      ]
+    ]
   }
 ]
