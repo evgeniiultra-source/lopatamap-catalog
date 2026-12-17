@@ -20140,5 +20140,23 @@
         33.046875
       ]
     ]
+  },
+  {
+    "id": "1252",
+    "name": "Молдова — Молдавия 1822 (рукописная, водяной знак)",
+    "size": "35 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%9C%D0%BE%D0%BB%D0%B4%D0%BE%D0%B2%D0%B0/Moldowa-1822Hand.zip",
+    "category": "Молдова",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1252.jpg",
+    "bounds": [
+      [
+        44.715514,
+        25.488281
+      ],
+      [
+        49.15297,
+        30.761719
+      ]
+    ]
   }
 ]
