@@ -20360,8 +20360,8 @@
   {
     "id": "1264",
     "name": "РФ — Карта Шокальского 1916",
-    "size": "101 MB",
-    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/karta-shokalskogo-1916.sqlitedb",
+    "size": "93 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/karta-shokalskogo-1916.zip",
     "category": "РФ — разные",
     "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1264.jpg",
     "bounds": [
