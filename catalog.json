@@ -20414,18 +20414,18 @@
   {
     "id": "1267",
     "name": "Молдова — Бессарабия 1:25 000 (1926–1941), водяной знак",
-    "size": "101 MB",
+    "size": "35 MB",
     "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%9C%D0%BE%D0%BB%D0%B4%D0%BE%D0%B2%D0%B0/%D0%9C%D0%BE%D0%BB%D0%B4%D0%BE%D0%B2%D0%B0_1925_1-25.zip",
     "category": "Молдова — 1:25 000",
     "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1267.jpg",
     "bounds": [
       [
-        45.073521,
-        28.410645
+        44.964798,
+        28.125
       ],
       [
-        47.886881,
-        29.772949
+        47.989922,
+        29.882812
       ]
     ]
   }
