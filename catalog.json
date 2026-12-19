@@ -20338,5 +20338,23 @@
         28.125
       ]
     ]
+  },
+  {
+    "id": "1263",
+    "name": "РККА 1:200 000 1940 — лист M-35",
+    "size": "100 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1940_RKKA_sheet_M-35_1-200K_r01c01.zip",
+    "category": "РККА 1:200 000 1940",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1263.jpg",
+    "bounds": [
+      [
+        47.989922,
+        23.90625
+      ],
+      [
+        52.48278,
+        30.9375
+      ]
+    ]
   }
 ]
