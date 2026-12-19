@@ -20392,5 +20392,23 @@
         30.761719
       ]
     ]
+  },
+  {
+    "id": "1266",
+    "name": "Молдова — Militer 1774 (Russhin-Osman), водяной знак",
+    "size": "11 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%9C%D0%BE%D0%BB%D0%B4%D0%BE%D0%B2%D0%B0/%D0%92%D0%BE%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5/militer1774-Russhin-Osman.zip",
+    "category": "Молдова — военные карты",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1266.jpg",
+    "bounds": [
+      [
+        46.073231,
+        28.125
+      ],
+      [
+        47.754098,
+        30.234375
+      ]
+    ]
   }
 ]
