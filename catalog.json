@@ -20428,5 +20428,41 @@
         29.882812
       ]
     ]
+  },
+  {
+    "id": "1268",
+    "name": "Молдова — 84К, часть 1 (северо-запад)",
+    "size": "35 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%9C%D0%BE%D0%BB%D0%B4%D0%BE%D0%B2%D0%B0/84%D0%9A/%D0%9C%D0%BE%D0%BB%D0%B4%D0%BE%D0%B2%D0%B0_84%D0%9A_%D1%81%D1%88%D0%B8%D1%82%D0%B0%D1%8F_%D1%87%D0%B0%D1%81%D1%82%D1%8C1_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%BE-%D0%B7%D0%B0%D0%BF%D0%B0%D0%B4.zip",
+    "category": "Молдова — 84К",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1268.jpg",
+    "bounds": [
+      [
+        46.437857,
+        27.597656
+      ],
+      [
+        47.517201,
+        29.53125
+      ]
+    ]
+  },
+  {
+    "id": "1269",
+    "name": "Молдова — 84К, часть 1 (северо-запад), hi",
+    "size": "126 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/%D0%9C%D0%BE%D0%BB%D0%B4%D0%BE%D0%B2%D0%B0/84%D0%9A/%D0%9C%D0%BE%D0%BB%D0%B4%D0%BE%D0%B2%D0%B0_84%D0%9A_%D1%81%D1%88%D0%B8%D1%82%D0%B0%D1%8F_%D1%87%D0%B0%D1%81%D1%82%D1%8C1_%D1%81%D0%B5%D0%B2%D0%B5%D1%80%D0%BE-%D0%B7%D0%B0%D0%BF%D0%B0%D0%B4hi.zip",
+    "category": "Молдова — 84К",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1269.jpg",
+    "bounds": [
+      [
+        46.437857,
+        27.597656
+      ],
+      [
+        47.517201,
+        29.53125
+      ]
+    ]
   }
 ]
