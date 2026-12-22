@@ -20572,5 +20572,41 @@
         28.566624
       ]
     ]
+  },
+  {
+    "id": "1276",
+    "name": "Латвия — немецкая Osteuropa 1:250 000 (1914), часть 1 из 2",
+    "size": "230 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1914_Latvia_German_Osteuropa_250K_part1of2.zip",
+    "category": "Латвия — немецкая карта 1:250 000 (1914)",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1276.jpg",
+    "bounds": [
+      [
+        55.743324,
+        20.859081
+      ],
+      [
+        58.107986,
+        26.729668
+      ]
+    ]
+  },
+  {
+    "id": "1277",
+    "name": "Латвия — немецкая Osteuropa 1:250 000 (1914), часть 2 из 2",
+    "size": "646 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1914_Latvia_German_Osteuropa_250K_part2of2.zip",
+    "category": "Латвия — немецкая карта 1:250 000 (1914)",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1277.jpg",
+    "bounds": [
+      [
+        55.743324,
+        20.859081
+      ],
+      [
+        58.107986,
+        26.729668
+      ]
+    ]
   }
 ]
