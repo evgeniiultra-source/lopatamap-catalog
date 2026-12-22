@@ -20608,5 +20608,59 @@
         26.729668
       ]
     ]
+  },
+  {
+    "id": "1278",
+    "name": "Тверь — Торопецкий уезд 1838",
+    "size": "42 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1838_Tver_Toropets_uyezd.zip",
+    "category": "РФ — Тверская губерния",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1278.jpg",
+    "bounds": [
+      [
+        55.858746,
+        30.203903
+      ],
+      [
+        56.924858,
+        32.881741
+      ]
+    ]
+  },
+  {
+    "id": "1279",
+    "name": "Тверь — Шуберт, трёхверстовка 1866",
+    "size": "183 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1866_Tver_Schubert_Trehverstovka.zip",
+    "category": "РФ — Тверская губерния",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1279.jpg",
+    "bounds": [
+      [
+        55.61676,
+        30.766211
+      ],
+      [
+        58.225403,
+        34.680229
+      ]
+    ]
+  },
+  {
+    "id": "1280",
+    "name": "РККА 1:100 000 1923 — лист O-36-V (Новгород–Псков–Тверь)",
+    "size": "241 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1923_RKKA_O-36-V_Novgorod_Pskov_Tver.zip",
+    "category": "РФ — Тверская губерния",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1280.jpg",
+    "bounds": [
+      [
+        55.985374,
+        29.989529
+      ],
+      [
+        58.026688,
+        33.010643
+      ]
+    ]
   }
 ]
