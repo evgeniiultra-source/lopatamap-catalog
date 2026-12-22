@@ -20482,5 +20482,95 @@
         31.816406
       ]
     ]
+  },
+  {
+    "id": "1271",
+    "name": "Латвия — топо 1:75 000 (1924–1935), часть 1 из 2",
+    "size": "120 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1924_Latvia_Topo_75K_1924-1935_part1of2.zip",
+    "category": "Латвия — топо 1:75 000 (1924–1935)",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1271.jpg",
+    "bounds": [
+      [
+        55.482651,
+        20.934771
+      ],
+      [
+        58.281578,
+        28.522146
+      ]
+    ]
+  },
+  {
+    "id": "1272",
+    "name": "Латвия — топо 1:75 000 (1924–1935), часть 2 из 2",
+    "size": "371 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1924_Latvia_Topo_75K_1924-1935_part2of2.zip",
+    "category": "Латвия — топо 1:75 000 (1924–1935)",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1272.jpg",
+    "bounds": [
+      [
+        55.482651,
+        20.934771
+      ],
+      [
+        58.281578,
+        28.522146
+      ]
+    ]
+  },
+  {
+    "id": "1273",
+    "name": "Латвия — север, верстовка 1905",
+    "size": "350 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1905_Latvia_North_Verstovka.zip",
+    "category": "Латвия — верстовка (север) 1905",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1273.jpg",
+    "bounds": [
+      [
+        56.493877,
+        23.405766
+      ],
+      [
+        58.001049,
+        26.135086
+      ]
+    ]
+  },
+  {
+    "id": "1274",
+    "name": "Латвия — двухверстка 1915–1927, часть 1 из 2",
+    "size": "104 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1915_Latvia_Dvuhverstka_1915-1927_part1of2.zip",
+    "category": "Латвия — двухверстка (1915–1927)",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1274.jpg",
+    "bounds": [
+      [
+        55.485474,
+        20.842131
+      ],
+      [
+        58.011787,
+        28.566624
+      ]
+    ]
+  },
+  {
+    "id": "1275",
+    "name": "Латвия — двухверстка 1915–1927, часть 2 из 2",
+    "size": "392 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1915_Latvia_Dvuhverstka_1915-1927_part2of2.zip",
+    "category": "Латвия — двухверстка (1915–1927)",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1275.jpg",
+    "bounds": [
+      [
+        55.485474,
+        20.842131
+      ],
+      [
+        58.011787,
+        28.566624
+      ]
+    ]
   }
 ]
