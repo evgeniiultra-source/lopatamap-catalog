@@ -21040,5 +21040,473 @@
         97.140862
       ]
     ]
+  },
+  {
+    "id": "1302",
+    "name": "РФ — 1875 Astrakhanskaya guberniya",
+    "size": "12 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1875_Astrakhanskaya_guberniya.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1302.jpg",
+    "bounds": [
+      [
+        44.419346,
+        42.674561
+      ],
+      [
+        50.728062,
+        51.462753
+      ]
+    ]
+  },
+  {
+    "id": "1303",
+    "name": "РФ — 1881 Srednyaya Asia",
+    "size": "42 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1881_Srednyaya_Asia.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1303.jpg",
+    "bounds": [
+      [
+        14.79578,
+        30.84173
+      ],
+      [
+        56.00737,
+        102.251907
+      ]
+    ]
+  },
+  {
+    "id": "1304",
+    "name": "РФ — 1907 Tobolsk uezd",
+    "size": "8 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1907_Tobolsk_uezd.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1304.jpg",
+    "bounds": [
+      [
+        56.187717,
+        63.253063
+      ],
+      [
+        58.489014,
+        68.472046
+      ]
+    ]
+  },
+  {
+    "id": "1305",
+    "name": "РФ — 1909 Perm guberniya part",
+    "size": "21 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1909_Perm_guberniya_part.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1305.jpg",
+    "bounds": [
+      [
+        54.98843,
+        52.281757
+      ],
+      [
+        59.029747,
+        65.740211
+      ]
+    ]
+  },
+  {
+    "id": "1306",
+    "name": "РФ — 1911 Atlas dorogi",
+    "size": "84 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1911_Atlas_dorogi.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1306.jpg",
+    "bounds": [
+      [
+        26.965475,
+        35.57732
+      ],
+      [
+        68.508591,
+        156.422684
+      ]
+    ]
+  },
+  {
+    "id": "1307",
+    "name": "РФ — 1911 Tobolskaya guberniya",
+    "size": "8 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1911_Tobolskaya_guberniya.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1307.jpg",
+    "bounds": [
+      [
+        53.242245,
+        60.931332
+      ],
+      [
+        60.168789,
+        77.412018
+      ]
+    ]
+  },
+  {
+    "id": "1308",
+    "name": "РФ — 1914 Akmolinskaya oblast",
+    "size": "12 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1914_Akmolinskaya_oblast.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1308.jpg",
+    "bounds": [
+      [
+        46.664597,
+        61.667652
+      ],
+      [
+        57.132706,
+        78.147682
+      ]
+    ]
+  },
+  {
+    "id": "1309",
+    "name": "РФ — 1914 Perm guberniya",
+    "size": "10 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1914_Perm_guberniya.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1309.jpg",
+    "bounds": [
+      [
+        53.981438,
+        51.478371
+      ],
+      [
+        63.109688,
+        66.310143
+      ]
+    ]
+  },
+  {
+    "id": "1310",
+    "name": "РФ — 1918 Orenburgskaya guberniya",
+    "size": "8 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1918_Orenburgskaya_guberniya.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1310.jpg",
+    "bounds": [
+      [
+        49.756718,
+        50.874111
+      ],
+      [
+        56.963398,
+        67.353859
+      ]
+    ]
+  },
+  {
+    "id": "1311",
+    "name": "РФ — 1924 Dachi Urala",
+    "size": "8 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1924_Dachi_Urala.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1311.jpg",
+    "bounds": [
+      [
+        47.988605,
+        48.797363
+      ],
+      [
+        63.768791,
+        71.86161
+      ]
+    ]
+  },
+  {
+    "id": "1312",
+    "name": "РФ — 1925 Tyumenskiy okrug",
+    "size": "18 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1925_Tyumenskiy_okrug.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1312.jpg",
+    "bounds": [
+      [
+        55.466297,
+        62.231709
+      ],
+      [
+        58.2481,
+        69.372849
+      ]
+    ]
+  },
+  {
+    "id": "1313",
+    "name": "РФ — 1931 Kazakhstan",
+    "size": "70 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1931_Kazakhstan.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1313.jpg",
+    "bounds": [
+      [
+        36.598549,
+        38.190605
+      ],
+      [
+        56.98542,
+        93.669868
+      ]
+    ]
+  },
+  {
+    "id": "1314",
+    "name": "РФ — 1935 Omsk",
+    "size": "10 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1935_Omsk.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1314.jpg",
+    "bounds": [
+      [
+        53.064144,
+        63.269539
+      ],
+      [
+        60.293034,
+        77.549217
+      ]
+    ]
+  },
+  {
+    "id": "1315",
+    "name": "РФ — 1942 RKKA Europa",
+    "size": "141 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1942_RKKA_Europa.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1315.jpg",
+    "bounds": [
+      [
+        26.199986,
+        -19.96682
+      ],
+      [
+        72.928894,
+        82.208527
+      ]
+    ]
+  },
+  {
+    "id": "1316",
+    "name": "РФ — 1942 Stalingrad D49",
+    "size": "19 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1942_Stalingrad_D49.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1316.jpg",
+    "bounds": [
+      [
+        47.579395,
+        43.557484
+      ],
+      [
+        49.135124,
+        46.92226
+      ]
+    ]
+  },
+  {
+    "id": "1317",
+    "name": "РФ — 1942 Stalingrad okrestnosti",
+    "size": "11 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1942_Stalingrad_okrestnosti.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1317.jpg",
+    "bounds": [
+      [
+        48.595844,
+        44.267025
+      ],
+      [
+        48.732311,
+        44.550285
+      ]
+    ]
+  },
+  {
+    "id": "1318",
+    "name": "РФ — 1943 Atlas poletnaya Sverdlovsk Omsk",
+    "size": "22 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1943_Atlas_poletnaya_Sverdlovsk_Omsk.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1318.jpg",
+    "bounds": [
+      [
+        53.792332,
+        58.699249
+      ],
+      [
+        57.810688,
+        76.551933
+      ]
+    ]
+  },
+  {
+    "id": "1319",
+    "name": "РФ — 1945 Stalingradskaya oblast",
+    "size": "30 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1945_Stalingradskaya_oblast.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1319.jpg",
+    "bounds": [
+      [
+        46.706993,
+        40.918293
+      ],
+      [
+        51.396046,
+        48.196369
+      ]
+    ]
+  },
+  {
+    "id": "1320",
+    "name": "РФ — Atlas 1938",
+    "size": "185 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/Atlas_1938.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1320.jpg",
+    "bounds": [
+      [
+        34.751553,
+        6.978723
+      ],
+      [
+        73.088959,
+        82.785301
+      ]
+    ]
+  },
+  {
+    "id": "1321",
+    "name": "РФ — Atlas Dorozhnaya",
+    "size": "108 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/Atlas_Dorozhnaya.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1321.jpg",
+    "bounds": [
+      [
+        35.886047,
+        8.988101
+      ],
+      [
+        71.505135,
+        49.628834
+      ]
+    ]
+  },
+  {
+    "id": "1322",
+    "name": "РФ — Atlas N501 part1of2",
+    "size": "190 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/Atlas_N501_part1of2.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1322.jpg",
+    "bounds": [
+      [
+        41.103333,
+        27.401236
+      ],
+      [
+        62.0,
+        48.000874
+      ]
+    ]
+  },
+  {
+    "id": "1323",
+    "name": "РФ — Atlas N501 part2of2",
+    "size": "576 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/Atlas_N501_part2of2.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1323.jpg",
+    "bounds": [
+      [
+        41.103333,
+        27.401236
+      ],
+      [
+        62.0,
+        48.000874
+      ]
+    ]
+  },
+  {
+    "id": "1324",
+    "name": "РФ — Atlas UG Pogran",
+    "size": "193 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/Atlas_UG_Pogran.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1324.jpg",
+    "bounds": [
+      [
+        29.723419,
+        41.835697
+      ],
+      [
+        59.6152,
+        150.598907
+      ]
+    ]
+  },
+  {
+    "id": "1325",
+    "name": "РФ — Atlas USSR 1939",
+    "size": "241 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/Atlas_USSR_1939.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1325.jpg",
+    "bounds": [
+      [
+        24.017969,
+        2.022415
+      ],
+      [
+        81.998672,
+        179.999939
+      ]
+    ]
+  },
+  {
+    "id": "1326",
+    "name": "РФ — Strelbickiy USSR",
+    "size": "166 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/Strelbickiy_USSR.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1326.jpg",
+    "bounds": [
+      [
+        49.904812,
+        51.798157
+      ],
+      [
+        61.767673,
+        68.14019
+      ]
+    ]
+  },
+  {
+    "id": "1327",
+    "name": "РФ — Tobolsk rayon koncessiy",
+    "size": "9 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/Tobolsk_rayon_koncessiy.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1327.jpg",
+    "bounds": [
+      [
+        53.704449,
+        55.786388
+      ],
+      [
+        67.497337,
+        97.531891
+      ]
+    ]
   }
 ]
