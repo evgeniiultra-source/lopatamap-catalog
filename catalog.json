@@ -20662,5 +20662,383 @@
         33.010643
       ]
     ]
+  },
+  {
+    "id": "1281",
+    "name": "РФ — 1850 Tumen okrug",
+    "size": "12 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1850_Tumen_okrug.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1281.jpg",
+    "bounds": [
+      [
+        56.398109,
+        63.712372
+      ],
+      [
+        57.707504,
+        66.939507
+      ]
+    ]
+  },
+  {
+    "id": "1282",
+    "name": "РФ — 1862 Tumen okrug",
+    "size": "9 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1862_Tumen_okrug.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1282.jpg",
+    "bounds": [
+      [
+        56.40593,
+        64.031311
+      ],
+      [
+        57.493874,
+        66.846474
+      ]
+    ]
+  },
+  {
+    "id": "1283",
+    "name": "РФ — 1865 Kirgizskaya step",
+    "size": "11 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1865_Kirgizskaya_step.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1283.jpg",
+    "bounds": [
+      [
+        33.323032,
+        39.869164
+      ],
+      [
+        58.08992,
+        70.630714
+      ]
+    ]
+  },
+  {
+    "id": "1284",
+    "name": "РФ — 1869 Orenburgskaya guberniya",
+    "size": "20 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1869_Orenburgskaya_guberniya.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1284.jpg",
+    "bounds": [
+      [
+        50.135124,
+        51.557987
+      ],
+      [
+        56.531124,
+        66.664803
+      ]
+    ]
+  },
+  {
+    "id": "1285",
+    "name": "РФ — 1871 Orenburgskoe voysko",
+    "size": "33 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1871_Orenburgskoe_voysko.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1285.jpg",
+    "bounds": [
+      [
+        50.812008,
+        53.183643
+      ],
+      [
+        55.666191,
+        65.543449
+      ]
+    ]
+  },
+  {
+    "id": "1286",
+    "name": "РФ — 1871 Strelbickiy Spetsialnaya karta",
+    "size": "440 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1871_Strelbickiy_Spetsialnaya_karta.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1286.jpg",
+    "bounds": [
+      [
+        42.263378,
+        26.588594
+      ],
+      [
+        62.043343,
+        46.364021
+      ]
+    ]
+  },
+  {
+    "id": "1287",
+    "name": "РФ — 1889 Tobolsk",
+    "size": "37 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1889_Tobolsk.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1287.jpg",
+    "bounds": [
+      [
+        53.012676,
+        56.382236
+      ],
+      [
+        70.977539,
+        83.84848
+      ]
+    ]
+  },
+  {
+    "id": "1288",
+    "name": "РФ — 1895 Koverskiy",
+    "size": "43 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1895_Koverskiy.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1288.jpg",
+    "bounds": [
+      [
+        18.612753,
+        39.384762
+      ],
+      [
+        83.231766,
+        179.998993
+      ]
+    ]
+  },
+  {
+    "id": "1289",
+    "name": "РФ — 1901 Podolia Archaeological Sitsinsky",
+    "size": "27 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1901_Podolia_Archaeological_Sitsinsky.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1289.jpg",
+    "bounds": [
+      [
+        47.014946,
+        25.455887
+      ],
+      [
+        50.112728,
+        31.223139
+      ]
+    ]
+  },
+  {
+    "id": "1290",
+    "name": "РФ — 1905 Tobolskaya guberniya",
+    "size": "15 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1905_Tobolskaya_guberniya.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1290.jpg",
+    "bounds": [
+      [
+        52.853928,
+        60.447903
+      ],
+      [
+        62.241821,
+        76.928398
+      ]
+    ]
+  },
+  {
+    "id": "1291",
+    "name": "РФ — 1910 Austrian Operationskarte R",
+    "size": "355 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1910_Austrian_Operationskarte_R.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1291.jpg",
+    "bounds": [
+      [
+        43.43219,
+        22.345787
+      ],
+      [
+        57.565582,
+        39.925579
+      ]
+    ]
+  },
+  {
+    "id": "1292",
+    "name": "РФ — 1915 Karte des westlichen Russlands 1-100K r01c01",
+    "size": "317 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1915_Karte_des_westlichen_Russlands_1-100K_r01c01.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1292.jpg",
+    "bounds": [
+      [
+        53.540307,
+        22.5
+      ],
+      [
+        56.170023,
+        27.070312
+      ]
+    ]
+  },
+  {
+    "id": "1293",
+    "name": "РФ — 1915 Karte des westlichen Russlands 1-100K r01c02",
+    "size": "49 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1915_Karte_des_westlichen_Russlands_1-100K_r01c02.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1293.jpg",
+    "bounds": [
+      [
+        53.540307,
+        27.070312
+      ],
+      [
+        56.170023,
+        31.640625
+      ]
+    ]
+  },
+  {
+    "id": "1294",
+    "name": "РФ — 1915 Karte des westlichen Russlands 1-100K r02c01",
+    "size": "459 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1915_Karte_des_westlichen_Russlands_1-100K_r02c01.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1294.jpg",
+    "bounds": [
+      [
+        50.736455,
+        22.5
+      ],
+      [
+        53.540307,
+        27.070312
+      ]
+    ]
+  },
+  {
+    "id": "1295",
+    "name": "РФ — 1915 Karte des westlichen Russlands 1-100K r02c02",
+    "size": "32 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1915_Karte_des_westlichen_Russlands_1-100K_r02c02.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1295.jpg",
+    "bounds": [
+      [
+        50.736455,
+        27.070312
+      ],
+      [
+        53.540307,
+        31.640625
+      ]
+    ]
+  },
+  {
+    "id": "1296",
+    "name": "Молдова — трёхверстовка 1918",
+    "size": "240 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1918_Moldova_Trehverstovka.zip",
+    "category": "Молдова — трёхверстовка",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1296.jpg",
+    "bounds": [
+      [
+        45.004593,
+        26.258661
+      ],
+      [
+        48.904449,
+        30.378479
+      ]
+    ]
+  },
+  {
+    "id": "1297",
+    "name": "Беларусь — польская топокарта 1924–1939",
+    "size": "1 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1924_Belarus_Polish_Topo_1924-1939.zip",
+    "category": "Беларусь — польская топо 1924–1939",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1297.jpg",
+    "bounds": [
+      [
+        51.492928,
+        22.80327
+      ],
+      [
+        56.005001,
+        28.365263
+      ]
+    ]
+  },
+  {
+    "id": "1298",
+    "name": "Молдова — румынская топокарта 1941 (WWII)",
+    "size": "320 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1941_Romania_Topo_Moldova_WWII.zip",
+    "category": "Молдова — военные карты",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1298.jpg",
+    "bounds": [
+      [
+        44.769657,
+        26.524624
+      ],
+      [
+        48.617832,
+        30.644617
+      ]
+    ]
+  },
+  {
+    "id": "1299",
+    "name": "РФ — Atlas Orenburgskogo kraya",
+    "size": "241 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/Atlas_Orenburgskogo_kraya.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1299.jpg",
+    "bounds": [
+      [
+        39.10754,
+        43.462967
+      ],
+      [
+        57.509235,
+        70.654228
+      ]
+    ]
+  },
+  {
+    "id": "1300",
+    "name": "РФ — Tobolsk Brockhaus Efron",
+    "size": "6 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/Tobolsk_Brockhaus_Efron.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1300.jpg",
+    "bounds": [
+      [
+        52.3456,
+        52.703297
+      ],
+      [
+        73.331047,
+        90.065933
+      ]
+    ]
+  },
+  {
+    "id": "1301",
+    "name": "РФ — Tobolsk Tomsk",
+    "size": "12 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/Tobolsk_Tomsk.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1301.jpg",
+    "bounds": [
+      [
+        51.582554,
+        55.397411
+      ],
+      [
+        69.053131,
+        97.140862
+      ]
+    ]
   }
 ]
