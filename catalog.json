@@ -21508,5 +21508,149 @@
         97.531891
       ]
     ]
+  },
+  {
+    "id": "1328",
+    "name": "РФ — 1944 Kazakhskaya SSR",
+    "size": "70 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1944_Kazakhskaya_SSR.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1328.jpg",
+    "bounds": [
+      [
+        37.374229,
+        40.786762
+      ],
+      [
+        57.212093,
+        91.32605
+      ]
+    ]
+  },
+  {
+    "id": "1329",
+    "name": "РФ — Alma Ata Frunze USA",
+    "size": "104 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/Alma_Ata_Frunze_USA.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1329.jpg",
+    "bounds": [
+      [
+        40.790565,
+        73.882584
+      ],
+      [
+        45.075939,
+        82.122223
+      ]
+    ]
+  },
+  {
+    "id": "1330",
+    "name": "РФ — Almaty BSAM",
+    "size": "2 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/Almaty_BSAM.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1330.jpg",
+    "bounds": [
+      [
+        43.121147,
+        76.759499
+      ],
+      [
+        43.422298,
+        77.137245
+      ]
+    ]
+  },
+  {
+    "id": "1331",
+    "name": "РФ — 1911 Semirechenskaya oblast Vernenskiy uezd",
+    "size": "15 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1911_Semirechenskaya_oblast_Vernenskiy_uezd.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1331.jpg",
+    "bounds": [
+      [
+        42.593864,
+        73.358551
+      ],
+      [
+        45.660641,
+        79.538391
+      ]
+    ]
+  },
+  {
+    "id": "1332",
+    "name": "РФ — 1914 Syr Darya rayon",
+    "size": "15 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1914_Syr_Darya_rayon.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1332.jpg",
+    "bounds": [
+      [
+        32.493626,
+        53.94836
+      ],
+      [
+        51.854435,
+        78.669106
+      ]
+    ]
+  },
+  {
+    "id": "1333",
+    "name": "РФ — 1929 Kazakhstan",
+    "size": "74 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1929_Kazakhstan.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1333.jpg",
+    "bounds": [
+      [
+        36.327377,
+        39.2285
+      ],
+      [
+        56.799534,
+        93.060158
+      ]
+    ]
+  },
+  {
+    "id": "1334",
+    "name": "РФ — 1838 Atlas Europe part1of2",
+    "size": "326 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1838_Atlas_Europe_part1of2.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1334.jpg",
+    "bounds": [
+      [
+        40.796299,
+        -6.917279
+      ],
+      [
+        58.813374,
+        24.668436
+      ]
+    ]
+  },
+  {
+    "id": "1335",
+    "name": "РФ — 1838 Atlas Europe part2of2",
+    "size": "738 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1838_Atlas_Europe_part2of2.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1335.jpg",
+    "bounds": [
+      [
+        40.796299,
+        -6.917279
+      ],
+      [
+        58.813374,
+        24.668436
+      ]
+    ]
   }
 ]
