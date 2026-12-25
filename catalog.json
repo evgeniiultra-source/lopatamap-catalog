@@ -21652,5 +21652,41 @@
         24.668436
       ]
     ]
+  },
+  {
+    "id": "1336",
+    "name": "Германия — Karte des Deutschen Reiches 1:100 000, часть 1 из 2",
+    "size": "609 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/Karte_des_Deutschen_Reiches_part1of2.zip",
+    "category": "Германия — Karte des Deutschen Reiches 1:100 000",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1336.jpg",
+    "bounds": [
+      [
+        47.242168,
+        5.629492
+      ],
+      [
+        56.124966,
+        22.929773
+      ]
+    ]
+  },
+  {
+    "id": "1337",
+    "name": "Германия — Karte des Deutschen Reiches 1:100 000, часть 2 из 2",
+    "size": "1955 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/Karte_des_Deutschen_Reiches_part2of2.zip",
+    "category": "Германия — Karte des Deutschen Reiches 1:100 000",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1337.jpg",
+    "bounds": [
+      [
+        47.242168,
+        5.629492
+      ],
+      [
+        56.124966,
+        22.929773
+      ]
+    ]
   }
 ]
