@@ -21958,5 +21958,275 @@
         14.501953
       ]
     ]
+  },
+  {
+    "id": "1357",
+    "name": "РФ — 1895 Barnaul city",
+    "size": "4 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1895_Barnaul_city.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1357.jpg",
+    "bounds": [
+      [
+        53.30228,
+        83.734436
+      ],
+      [
+        53.361404,
+        83.815994
+      ]
+    ]
+  },
+  {
+    "id": "1358",
+    "name": "РФ — 1816 Kolyvan Barnaul",
+    "size": "51 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1816_Kolyvan_Barnaul.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1358.jpg",
+    "bounds": [
+      [
+        48.246269,
+        66.887604
+      ],
+      [
+        58.381413,
+        93.804771
+      ]
+    ]
+  },
+  {
+    "id": "1359",
+    "name": "РФ — 1798 Kuznetskiy uezd",
+    "size": "18 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1798_Kuznetskiy_uezd.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1359.jpg",
+    "bounds": [
+      [
+        49.23724,
+        78.662659
+      ],
+      [
+        56.676537,
+        92.944885
+      ]
+    ]
+  },
+  {
+    "id": "1360",
+    "name": "РФ — 1798 Tobolskaya guberniya",
+    "size": "33 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1798_Tobolskaya_guberniya.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1360.jpg",
+    "bounds": [
+      [
+        46.983604,
+        53.79792
+      ],
+      [
+        78.702095,
+        117.521683
+      ]
+    ]
+  },
+  {
+    "id": "1361",
+    "name": "РФ — Altayskiy gorniy okrug",
+    "size": "96 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/Altayskiy_gorniy_okrug.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1361.jpg",
+    "bounds": [
+      [
+        48.675014,
+        77.533089
+      ],
+      [
+        56.585003,
+        91.265724
+      ]
+    ]
+  },
+  {
+    "id": "1362",
+    "name": "РФ — Atlas Tsesarevich 1",
+    "size": "38 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/Atlas_Tsesarevich_1.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1362.jpg",
+    "bounds": [
+      [
+        48.409313,
+        49.656685
+      ],
+      [
+        57.63586,
+        124.362282
+      ]
+    ]
+  },
+  {
+    "id": "1363",
+    "name": "РФ — 1893 Atlas part1of2",
+    "size": "72 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1893_Atlas_part1of2.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1363.jpg",
+    "bounds": [
+      [
+        37.84116,
+        54.500343
+      ],
+      [
+        59.539074,
+        146.784225
+      ]
+    ]
+  },
+  {
+    "id": "1364",
+    "name": "РФ — 1893 Atlas part2of2",
+    "size": "290 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1893_Atlas_part2of2.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1364.jpg",
+    "bounds": [
+      [
+        37.84116,
+        54.500343
+      ],
+      [
+        59.539074,
+        146.784225
+      ]
+    ]
+  },
+  {
+    "id": "1365",
+    "name": "РФ — 1900 Altayskiy okrug",
+    "size": "43 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1900_Altayskiy_okrug.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1365.jpg",
+    "bounds": [
+      [
+        48.213509,
+        76.277534
+      ],
+      [
+        57.03371,
+        92.207359
+      ]
+    ]
+  },
+  {
+    "id": "1366",
+    "name": "РФ — 1905 Ost Sibir Reutovskiy",
+    "size": "36 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1905_Ost_Sibir_Reutovskiy.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1366.jpg",
+    "bounds": [
+      [
+        42.984009,
+        71.796745
+      ],
+      [
+        59.613846,
+        130.576813
+      ]
+    ]
+  },
+  {
+    "id": "1367",
+    "name": "РФ — 1911 Tomskaya guberniya",
+    "size": "15 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1911_Tomskaya_guberniya.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1367.jpg",
+    "bounds": [
+      [
+        47.18996,
+        71.522118
+      ],
+      [
+        61.455486,
+        91.845909
+      ]
+    ]
+  },
+  {
+    "id": "1368",
+    "name": "РФ — 1913 Tomskaya guberniya",
+    "size": "19 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1913_Tomskaya_guberniya.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1368.jpg",
+    "bounds": [
+      [
+        47.191845,
+        71.522118
+      ],
+      [
+        61.71843,
+        91.845909
+      ]
+    ]
+  },
+  {
+    "id": "1369",
+    "name": "РФ — 1914 Tumen Asia",
+    "size": "15 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1914_Tumen_Asia.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1369.jpg",
+    "bounds": [
+      [
+        48.806133,
+        58.273315
+      ],
+      [
+        73.620155,
+        86.837769
+      ]
+    ]
+  },
+  {
+    "id": "1370",
+    "name": "РФ — 1924 Barnaul guberniya",
+    "size": "38 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1924_Barnaul_guberniya.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1370.jpg",
+    "bounds": [
+      [
+        48.145271,
+        75.897301
+      ],
+      [
+        57.126427,
+        92.101326
+      ]
+    ]
+  },
+  {
+    "id": "1371",
+    "name": "РФ — 1943 Atlas poletnaya Omsk Krasnoyarsk",
+    "size": "27 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1943_Atlas_poletnaya_Omsk_Krasnoyarsk.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1371.jpg",
+    "bounds": [
+      [
+        53.324417,
+        71.233582
+      ],
+      [
+        57.683617,
+        95.129089
+      ]
+    ]
   }
 ]
