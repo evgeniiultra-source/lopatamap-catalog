@@ -22228,5 +22228,545 @@
         95.129089
       ]
     ]
+  },
+  {
+    "id": "1372",
+    "name": "РФ — 1784 Eniseyskiy uezd",
+    "size": "22 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1784_Eniseyskiy_uezd.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1372.jpg",
+    "bounds": [
+      [
+        53.170338,
+        82.906967
+      ],
+      [
+        65.151955,
+        114.218323
+      ]
+    ]
+  },
+  {
+    "id": "1373",
+    "name": "РФ — 1798 Krasnoyarskiy uezd",
+    "size": "16 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1798_Krasnoyarskiy_uezd.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1373.jpg",
+    "bounds": [
+      [
+        51.836945,
+        87.574303
+      ],
+      [
+        57.992973,
+        97.461395
+      ]
+    ]
+  },
+  {
+    "id": "1374",
+    "name": "РФ — 1855 South Yeniseyskaya guberniya",
+    "size": "21 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1855_South_Yeniseyskaya_guberniya.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1374.jpg",
+    "bounds": [
+      [
+        51.208511,
+        86.564659
+      ],
+      [
+        58.761642,
+        99.748451
+      ]
+    ]
+  },
+  {
+    "id": "1375",
+    "name": "РФ — 1859 Achinskiy okrug",
+    "size": "16 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1859_Achinskiy_okrug.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1375.jpg",
+    "bounds": [
+      [
+        53.702,
+        87.401947
+      ],
+      [
+        58.021503,
+        93.306923
+      ]
+    ]
+  },
+  {
+    "id": "1376",
+    "name": "РФ — 1864 Minusinskiy okrug petrographic",
+    "size": "3 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1864_Minusinskiy_okrug_petrographic.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1376.jpg",
+    "bounds": [
+      [
+        50.102417,
+        86.838905
+      ],
+      [
+        56.955898,
+        95.626083
+      ]
+    ]
+  },
+  {
+    "id": "1377",
+    "name": "РФ — 1871 Yeniseyskaya guberniya Ilyin",
+    "size": "18 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1871_Yeniseyskaya_guberniya_Ilyin.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1377.jpg",
+    "bounds": [
+      [
+        50.111137,
+        84.090874
+      ],
+      [
+        61.199146,
+        108.810249
+      ]
+    ]
+  },
+  {
+    "id": "1378",
+    "name": "РФ — 1873 Minusinsk hypsometric",
+    "size": "6 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1873_Minusinsk_hypsometric.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1378.jpg",
+    "bounds": [
+      [
+        50.334217,
+        86.972862
+      ],
+      [
+        57.154083,
+        97.40905
+      ]
+    ]
+  },
+  {
+    "id": "1379",
+    "name": "РФ — 1888 Minusinskiy okrug archaeological",
+    "size": "2 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1888_Minusinskiy_okrug_archaeological.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1379.jpg",
+    "bounds": [
+      [
+        52.273262,
+        88.623833
+      ],
+      [
+        56.439133,
+        94.664467
+      ]
+    ]
+  },
+  {
+    "id": "1380",
+    "name": "РФ — 1893 Minusinskiy okrug",
+    "size": "6 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1893_Minusinskiy_okrug.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1380.jpg",
+    "bounds": [
+      [
+        52.110245,
+        88.721214
+      ],
+      [
+        55.676552,
+        96.961227
+      ]
+    ]
+  },
+  {
+    "id": "1381",
+    "name": "РФ — 1905 Yeniseyskaya guberniya settled",
+    "size": "9 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1905_Yeniseyskaya_guberniya_settled.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1381.jpg",
+    "bounds": [
+      [
+        50.784573,
+        87.263924
+      ],
+      [
+        58.983658,
+        99.898125
+      ]
+    ]
+  },
+  {
+    "id": "1382",
+    "name": "РФ — 1910 Yeniseyskaya guberniya",
+    "size": "38 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1910_Yeniseyskaya_guberniya.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1382.jpg",
+    "bounds": [
+      [
+        50.349106,
+        86.144325
+      ],
+      [
+        62.029133,
+        103.996719
+      ]
+    ]
+  },
+  {
+    "id": "1383",
+    "name": "РФ — 1911 Yeniseyskaya guberniya",
+    "size": "9 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1911_Yeniseyskaya_guberniya.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1383.jpg",
+    "bounds": [
+      [
+        50.194054,
+        85.758324
+      ],
+      [
+        61.261665,
+        103.334709
+      ]
+    ]
+  },
+  {
+    "id": "1384",
+    "name": "РФ — 1912 Yeniseyskaya guberniya",
+    "size": "11 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1912_Yeniseyskaya_guberniya.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1384.jpg",
+    "bounds": [
+      [
+        50.768883,
+        86.836388
+      ],
+      [
+        60.895775,
+        102.2108
+      ]
+    ]
+  },
+  {
+    "id": "1385",
+    "name": "РФ — 1912 Yeniseyskaya guberniya schematic",
+    "size": "12 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1912_Yeniseyskaya_guberniya_schematic.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1385.jpg",
+    "bounds": [
+      [
+        50.508789,
+        86.434189
+      ],
+      [
+        60.429131,
+        102.364883
+      ]
+    ]
+  },
+  {
+    "id": "1386",
+    "name": "РФ — 1914 Minusinskiy uezd",
+    "size": "27 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1914_Minusinskiy_uezd.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1386.jpg",
+    "bounds": [
+      [
+        25.956276,
+        -31.186558
+      ],
+      [
+        83.357124,
+        179.757004
+      ]
+    ]
+  },
+  {
+    "id": "1387",
+    "name": "РФ — 1914 Yeniseyskaya guberniya",
+    "size": "5 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1914_Yeniseyskaya_guberniya.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1387.jpg",
+    "bounds": [
+      [
+        48.396183,
+        84.237434
+      ],
+      [
+        63.058262,
+        106.206169
+      ]
+    ]
+  },
+  {
+    "id": "1388",
+    "name": "РФ — 1914 Yeniseyskaya guberniya Asia atlas",
+    "size": "28 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1914_Yeniseyskaya_guberniya_Asia_atlas.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1388.jpg",
+    "bounds": [
+      [
+        48.487381,
+        68.952026
+      ],
+      [
+        78.045494,
+        117.29187
+      ]
+    ]
+  },
+  {
+    "id": "1389",
+    "name": "РФ — 1918 Krasnoyarsk environs fr",
+    "size": "12 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1918_Krasnoyarsk_environs_fr.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1389.jpg",
+    "bounds": [
+      [
+        51.092438,
+        83.640343
+      ],
+      [
+        60.88073,
+        101.219742
+      ]
+    ]
+  },
+  {
+    "id": "1390",
+    "name": "РФ — 1920 Middle Siberia Krasnoyarsk Minusinsk",
+    "size": "24 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1920_Middle_Siberia_Krasnoyarsk_Minusinsk.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1390.jpg",
+    "bounds": [
+      [
+        52.037041,
+        88.725342
+      ],
+      [
+        57.058788,
+        95.317238
+      ]
+    ]
+  },
+  {
+    "id": "1391",
+    "name": "РФ — 1926 Khakasskiy okrug",
+    "size": "15 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1926_Khakasskiy_okrug.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1391.jpg",
+    "bounds": [
+      [
+        52.055832,
+        87.588737
+      ],
+      [
+        56.623138,
+        92.532097
+      ]
+    ]
+  },
+  {
+    "id": "1392",
+    "name": "РФ — 1927 Prieniseyskiy kray",
+    "size": "65 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1927_Prieniseyskiy_kray.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1392.jpg",
+    "bounds": [
+      [
+        50.06974,
+        83.526222
+      ],
+      [
+        63.343143,
+        104.949059
+      ]
+    ]
+  },
+  {
+    "id": "1393",
+    "name": "РФ — 1928 Krasnoyarsk resettlement",
+    "size": "3 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1928_Krasnoyarsk_resettlement.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1393.jpg",
+    "bounds": [
+      [
+        53.68697,
+        88.563316
+      ],
+      [
+        58.588886,
+        100.647545
+      ]
+    ]
+  },
+  {
+    "id": "1394",
+    "name": "РФ — 1928 Prieniseyskiy kray",
+    "size": "14 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1928_Prieniseyskiy_kray.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1394.jpg",
+    "bounds": [
+      [
+        49.980232,
+        83.937141
+      ],
+      [
+        62.908188,
+        105.359169
+      ]
+    ]
+  },
+  {
+    "id": "1395",
+    "name": "РФ — 1930 Minusinsk Yenisey minerals",
+    "size": "9 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1930_Minusinsk_Yenisey_minerals.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1395.jpg",
+    "bounds": [
+      [
+        50.82983,
+        86.327171
+      ],
+      [
+        61.476532,
+        102.804649
+      ]
+    ]
+  },
+  {
+    "id": "1396",
+    "name": "РФ — 1934 Khakasskaya AO",
+    "size": "3 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1934_Khakasskaya_AO.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1396.jpg",
+    "bounds": [
+      [
+        50.908062,
+        86.159668
+      ],
+      [
+        56.4422,
+        94.398193
+      ]
+    ]
+  },
+  {
+    "id": "1397",
+    "name": "РФ — 1939 Abakan Minusinsk GUGK",
+    "size": "12 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1939_Abakan_Minusinsk_GUGK.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1397.jpg",
+    "bounds": [
+      [
+        51.583214,
+        89.828339
+      ],
+      [
+        54.157848,
+        93.810944
+      ]
+    ]
+  },
+  {
+    "id": "1398",
+    "name": "РФ — 1943 Flight map Krasnoyarsk Irkutsk",
+    "size": "34 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1943_Flight_map_Krasnoyarsk_Irkutsk.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1398.jpg",
+    "bounds": [
+      [
+        50.182751,
+        90.877777
+      ],
+      [
+        58.778507,
+        110.10437
+      ]
+    ]
+  },
+  {
+    "id": "1399",
+    "name": "РФ — 1943 Flight map Omsk Krasnoyarsk",
+    "size": "27 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1943_Flight_map_Omsk_Krasnoyarsk.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1399.jpg",
+    "bounds": [
+      [
+        53.324417,
+        71.233582
+      ],
+      [
+        57.683617,
+        95.129089
+      ]
+    ]
+  },
+  {
+    "id": "1400",
+    "name": "РФ — 1946 Krasnoyarskiy kray admin",
+    "size": "101 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1946_Krasnoyarskiy_kray_admin.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1400.jpg",
+    "bounds": [
+      [
+        49.530304,
+        71.876404
+      ],
+      [
+        74.822495,
+        115.271645
+      ]
+    ]
+  },
+  {
+    "id": "1401",
+    "name": "РФ — 1957 Krasnoyarskiy kray south admin",
+    "size": "33 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1957_Krasnoyarskiy_kray_south_admin.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1401.jpg",
+    "bounds": [
+      [
+        50.792397,
+        86.324234
+      ],
+      [
+        58.990463,
+        98.95726
+      ]
+    ]
   }
 ]
