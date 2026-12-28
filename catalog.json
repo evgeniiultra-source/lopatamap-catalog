@@ -23344,5 +23344,1247 @@
         34.413288
       ]
     ]
+  },
+  {
+    "id": "1434",
+    "name": "РФ — orenburg 1735",
+    "size": "3 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_1735.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1434.jpg",
+    "bounds": [
+      [
+        51.741756,
+        55.072922
+      ],
+      [
+        51.781689,
+        55.133022
+      ]
+    ]
+  },
+  {
+    "id": "1435",
+    "name": "РФ — orenburg 1744",
+    "size": "8 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_1744.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1435.jpg",
+    "bounds": [
+      [
+        51.728695,
+        55.045647
+      ],
+      [
+        51.787285,
+        55.148632
+      ]
+    ]
+  },
+  {
+    "id": "1436",
+    "name": "РФ — orenburg 1750",
+    "size": "11 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_1750.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1436.jpg",
+    "bounds": [
+      [
+        51.739452,
+        55.06675
+      ],
+      [
+        51.780701,
+        55.141842
+      ]
+    ]
+  },
+  {
+    "id": "1437",
+    "name": "РФ — orenburg 1760",
+    "size": "6 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_1760.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1437.jpg",
+    "bounds": [
+      [
+        51.716118,
+        55.0429
+      ],
+      [
+        51.790691,
+        55.171623
+      ]
+    ]
+  },
+  {
+    "id": "1438",
+    "name": "РФ — orenburg 1774",
+    "size": "24 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_1774.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1438.jpg",
+    "bounds": [
+      [
+        51.714653,
+        54.954308
+      ],
+      [
+        51.879601,
+        55.203197
+      ]
+    ]
+  },
+  {
+    "id": "1439",
+    "name": "РФ — orenburg 1786",
+    "size": "2 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_1786.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1439.jpg",
+    "bounds": [
+      [
+        51.742649,
+        55.064434
+      ],
+      [
+        51.782581,
+        55.133102
+      ]
+    ]
+  },
+  {
+    "id": "1440",
+    "name": "РФ — orenburg 1788",
+    "size": "2 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_1788.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1440.jpg",
+    "bounds": [
+      [
+        51.746616,
+        55.083035
+      ],
+      [
+        51.781223,
+        55.155987
+      ]
+    ]
+  },
+  {
+    "id": "1441",
+    "name": "РФ — orenburg 1822",
+    "size": "1 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_1822.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1441.jpg",
+    "bounds": [
+      [
+        51.743954,
+        55.057308
+      ],
+      [
+        51.781223,
+        55.143162
+      ]
+    ]
+  },
+  {
+    "id": "1442",
+    "name": "РФ — orenburg 1828",
+    "size": "19 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_1828.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1442.jpg",
+    "bounds": [
+      [
+        51.73595,
+        55.058987
+      ],
+      [
+        51.795853,
+        55.17054
+      ]
+    ]
+  },
+  {
+    "id": "1443",
+    "name": "РФ — orenburg 1836",
+    "size": "2 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_1836.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1443.jpg",
+    "bounds": [
+      [
+        51.749016,
+        55.086128
+      ],
+      [
+        51.773651,
+        55.126904
+      ]
+    ]
+  },
+  {
+    "id": "1444",
+    "name": "РФ — orenburg 1841",
+    "size": "4 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_1841.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1444.jpg",
+    "bounds": [
+      [
+        51.742493,
+        55.078022
+      ],
+      [
+        51.779774,
+        55.13166
+      ]
+    ]
+  },
+  {
+    "id": "1445",
+    "name": "РФ — orenburg 1849",
+    "size": "10 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_1849.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1445.jpg",
+    "bounds": [
+      [
+        51.712162,
+        54.875954
+      ],
+      [
+        51.855873,
+        55.210686
+      ]
+    ]
+  },
+  {
+    "id": "1446",
+    "name": "РФ — orenburg 1853",
+    "size": "3 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_1853.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1446.jpg",
+    "bounds": [
+      [
+        51.74128,
+        55.066387
+      ],
+      [
+        51.781212,
+        55.135052
+      ]
+    ]
+  },
+  {
+    "id": "1447",
+    "name": "РФ — orenburg 1864",
+    "size": "6 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_1864.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1447.jpg",
+    "bounds": [
+      [
+        51.744091,
+        55.064819
+      ],
+      [
+        51.788025,
+        55.124905
+      ]
+    ]
+  },
+  {
+    "id": "1448",
+    "name": "РФ — orenburg 1869",
+    "size": "5 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_1869.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1448.jpg",
+    "bounds": [
+      [
+        51.737495,
+        55.055767
+      ],
+      [
+        51.790745,
+        55.150177
+      ]
+    ]
+  },
+  {
+    "id": "1449",
+    "name": "РФ — orenburg 1870",
+    "size": "5 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_1870.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1449.jpg",
+    "bounds": [
+      [
+        51.745152,
+        55.068897
+      ],
+      [
+        51.774452,
+        55.118256
+      ]
+    ]
+  },
+  {
+    "id": "1450",
+    "name": "РФ — orenburg 1871",
+    "size": "1 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_1871.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1450.jpg",
+    "bounds": [
+      [
+        51.745152,
+        55.021187
+      ],
+      [
+        51.782421,
+        55.149944
+      ]
+    ]
+  },
+  {
+    "id": "1451",
+    "name": "РФ — orenburg 1871ilyin",
+    "size": "31 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_1871ilyin.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1451.jpg",
+    "bounds": [
+      [
+        50.297211,
+        50.074356
+      ],
+      [
+        56.971649,
+        66.554642
+      ]
+    ]
+  },
+  {
+    "id": "1452",
+    "name": "РФ — orenburg 1875",
+    "size": "10 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_1875.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1452.jpg",
+    "bounds": [
+      [
+        51.745296,
+        55.061893
+      ],
+      [
+        51.792553,
+        55.143429
+      ]
+    ]
+  },
+  {
+    "id": "1453",
+    "name": "РФ — orenburg 1885",
+    "size": "6 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_1885.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1453.jpg",
+    "bounds": [
+      [
+        51.746616,
+        55.057289
+      ],
+      [
+        51.799858,
+        55.155987
+      ]
+    ]
+  },
+  {
+    "id": "1454",
+    "name": "РФ — orenburg 1888",
+    "size": "5 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_1888.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1454.jpg",
+    "bounds": [
+      [
+        51.749016,
+        55.066814
+      ],
+      [
+        51.780972,
+        55.120464
+      ]
+    ]
+  },
+  {
+    "id": "1455",
+    "name": "РФ — orenburg 1891-voysko",
+    "size": "4 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_1891-voysko.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1455.jpg",
+    "bounds": [
+      [
+        43.631454,
+        43.445053
+      ],
+      [
+        59.223827,
+        67.62088
+      ]
+    ]
+  },
+  {
+    "id": "1456",
+    "name": "РФ — orenburg 1892",
+    "size": "11 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_1892.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1456.jpg",
+    "bounds": [
+      [
+        51.747814,
+        55.062996
+      ],
+      [
+        51.799732,
+        55.140244
+      ]
+    ]
+  },
+  {
+    "id": "1457",
+    "name": "РФ — orenburg 1897-brockhaus-efron",
+    "size": "2 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_1897-brockhaus-efron.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1457.jpg",
+    "bounds": [
+      [
+        50.004395,
+        52.076923
+      ],
+      [
+        56.572491,
+        66.36264
+      ]
+    ]
+  },
+  {
+    "id": "1458",
+    "name": "РФ — orenburg 1902",
+    "size": "12 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_1902.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1458.jpg",
+    "bounds": [
+      [
+        51.743824,
+        55.056561
+      ],
+      [
+        51.79707,
+        55.142387
+      ]
+    ]
+  },
+  {
+    "id": "1459",
+    "name": "РФ — orenburg 1904",
+    "size": "11 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_1904.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1459.jpg",
+    "bounds": [
+      [
+        51.7173,
+        55.005787
+      ],
+      [
+        51.826466,
+        55.151703
+      ]
+    ]
+  },
+  {
+    "id": "1460",
+    "name": "РФ — orenburg 1905",
+    "size": "2 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_1905.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1460.jpg",
+    "bounds": [
+      [
+        51.746883,
+        55.054478
+      ],
+      [
+        51.800121,
+        55.157467
+      ]
+    ]
+  },
+  {
+    "id": "1461",
+    "name": "РФ — orenburg 1914-uezd",
+    "size": "10 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_1914-uezd.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1461.jpg",
+    "bounds": [
+      [
+        50.593204,
+        53.049686
+      ],
+      [
+        53.553223,
+        57.719833
+      ]
+    ]
+  },
+  {
+    "id": "1462",
+    "name": "РФ — orenburg 1915",
+    "size": "6 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_1915.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1462.jpg",
+    "bounds": [
+      [
+        51.743938,
+        55.068634
+      ],
+      [
+        51.810497,
+        55.141594
+      ]
+    ]
+  },
+  {
+    "id": "1463",
+    "name": "РФ — orenburg 1916",
+    "size": "23 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_1916.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1463.jpg",
+    "bounds": [
+      [
+        51.719952,
+        55.010101
+      ],
+      [
+        51.826469,
+        55.194641
+      ]
+    ]
+  },
+  {
+    "id": "1464",
+    "name": "РФ — orenburg 1926",
+    "size": "11 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_1926.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1464.jpg",
+    "bounds": [
+      [
+        51.730629,
+        55.031551
+      ],
+      [
+        51.821148,
+        55.160275
+      ]
+    ]
+  },
+  {
+    "id": "1465",
+    "name": "РФ — orenburg 1930",
+    "size": "7 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_1930.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1465.jpg",
+    "bounds": [
+      [
+        51.747829,
+        55.027241
+      ],
+      [
+        51.803738,
+        55.151695
+      ]
+    ]
+  },
+  {
+    "id": "1466",
+    "name": "РФ — orenburg 1932",
+    "size": "35 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_1932.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1466.jpg",
+    "bounds": [
+      [
+        51.73597,
+        55.038704
+      ],
+      [
+        51.818485,
+        55.156704
+      ]
+    ]
+  },
+  {
+    "id": "1467",
+    "name": "РФ — orenburg 1975-admin",
+    "size": "15 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_1975-admin.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1467.jpg",
+    "bounds": [
+      [
+        49.685539,
+        50.152683
+      ],
+      [
+        54.89967,
+        62.512234
+      ]
+    ]
+  },
+  {
+    "id": "1468",
+    "name": "РФ — orenburg 1979",
+    "size": "22 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_1979.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1468.jpg",
+    "bounds": [
+      [
+        51.743969,
+        55.010101
+      ],
+      [
+        51.831764,
+        55.198933
+      ]
+    ]
+  },
+  {
+    "id": "1469",
+    "name": "РФ — orenburg 1982-admin",
+    "size": "17 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_1982-admin.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1469.jpg",
+    "bounds": [
+      [
+        49.723919,
+        49.95768
+      ],
+      [
+        54.93248,
+        62.866543
+      ]
+    ]
+  },
+  {
+    "id": "1470",
+    "name": "РФ — orenburg 1985",
+    "size": "3 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_1985.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1470.jpg",
+    "bounds": [
+      [
+        51.746605,
+        55.066322
+      ],
+      [
+        51.7892,
+        55.139278
+      ]
+    ]
+  },
+  {
+    "id": "1471",
+    "name": "РФ — orenburg 1997",
+    "size": "4 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_1997.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1471.jpg",
+    "bounds": [
+      [
+        51.691521,
+        54.998283
+      ],
+      [
+        51.904354,
+        55.290028
+      ]
+    ]
+  },
+  {
+    "id": "1472",
+    "name": "РФ — orenburg 1998",
+    "size": "10 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_1998.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1472.jpg",
+    "bounds": [
+      [
+        51.67741,
+        54.997211
+      ],
+      [
+        51.885033,
+        55.237553
+      ]
+    ]
+  },
+  {
+    "id": "1473",
+    "name": "РФ — orenburg 2006-gorod",
+    "size": "8 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_2006-gorod.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1473.jpg",
+    "bounds": [
+      [
+        51.687225,
+        55.001732
+      ],
+      [
+        51.889496,
+        55.259228
+      ]
+    ]
+  },
+  {
+    "id": "1474",
+    "name": "РФ — orenburg administrativnaya-1957",
+    "size": "17 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_administrativnaya-1957.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1474.jpg",
+    "bounds": [
+      [
+        50.012386,
+        49.964298
+      ],
+      [
+        54.717487,
+        62.597321
+      ]
+    ]
+  },
+  {
+    "id": "1475",
+    "name": "РФ — orenburg administrativnaya-1989",
+    "size": "20 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_administrativnaya-1989.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1475.jpg",
+    "bounds": [
+      [
+        50.04055,
+        49.857193
+      ],
+      [
+        54.739876,
+        62.764847
+      ]
+    ]
+  },
+  {
+    "id": "1476",
+    "name": "РФ — orenburg arkheo-1874",
+    "size": "18 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_arkheo-1874.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1476.jpg",
+    "bounds": [
+      [
+        50.463158,
+        52.522072
+      ],
+      [
+        56.81311,
+        67.628998
+      ]
+    ]
+  },
+  {
+    "id": "1477",
+    "name": "РФ — orenburg chast-belebeevskogo-kantona",
+    "size": "13 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_chast-belebeevskogo-kantona.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1477.jpg",
+    "bounds": [
+      [
+        51.638371,
+        52.803673
+      ],
+      [
+        53.519897,
+        55.274925
+      ]
+    ]
+  },
+  {
+    "id": "1478",
+    "name": "РФ — orenburg chkalov-1944",
+    "size": "6 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_chkalov-1944.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1478.jpg",
+    "bounds": [
+      [
+        51.747883,
+        55.028011
+      ],
+      [
+        51.806454,
+        55.16106
+      ]
+    ]
+  },
+  {
+    "id": "1479",
+    "name": "РФ — orenburg chkalov-bsam",
+    "size": "6 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_chkalov-bsam.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1479.jpg",
+    "bounds": [
+      [
+        49.315479,
+        48.410069
+      ],
+      [
+        55.358616,
+        64.336845
+      ]
+    ]
+  },
+  {
+    "id": "1480",
+    "name": "РФ — orenburg chkalovskaya-obl-1939",
+    "size": "20 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_chkalovskaya-obl-1939.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1480.jpg",
+    "bounds": [
+      [
+        49.889931,
+        50.022221
+      ],
+      [
+        54.923004,
+        63.205742
+      ]
+    ]
+  },
+  {
+    "id": "1481",
+    "name": "РФ — orenburg chkalovskaya-obl-1951",
+    "size": "21 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_chkalovskaya-obl-1951.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1481.jpg",
+    "bounds": [
+      [
+        49.596443,
+        49.376579
+      ],
+      [
+        54.977528,
+        63.38295
+      ]
+    ]
+  },
+  {
+    "id": "1482",
+    "name": "РФ — orenburg chkalovskaya-obl-1954",
+    "size": "20 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_chkalovskaya-obl-1954.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1482.jpg",
+    "bounds": [
+      [
+        49.863335,
+        49.651215
+      ],
+      [
+        54.898476,
+        62.833679
+      ]
+    ]
+  },
+  {
+    "id": "1483",
+    "name": "РФ — orenburg chkalovskaya-oblast-1949",
+    "size": "4 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_chkalovskaya-oblast-1949.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1483.jpg",
+    "bounds": [
+      [
+        49.461937,
+        49.187859
+      ],
+      [
+        55.488071,
+        64.018951
+      ]
+    ]
+  },
+  {
+    "id": "1484",
+    "name": "РФ — orenburg guberniya-1802",
+    "size": "98 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_guberniya-1802.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1484.jpg",
+    "bounds": [
+      [
+        50.615509,
+        49.805378
+      ],
+      [
+        56.566883,
+        65.872147
+      ]
+    ]
+  },
+  {
+    "id": "1485",
+    "name": "РФ — orenburg guberniya-1831",
+    "size": "14 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_guberniya-1831.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1485.jpg",
+    "bounds": [
+      [
+        48.733665,
+        47.417667
+      ],
+      [
+        61.765476,
+        68.84314
+      ]
+    ]
+  },
+  {
+    "id": "1486",
+    "name": "РФ — orenburg guberniya-1923",
+    "size": "77 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_guberniya-1923.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1486.jpg",
+    "bounds": [
+      [
+        50.34306,
+        52.981804
+      ],
+      [
+        53.606392,
+        61.01545
+      ]
+    ]
+  },
+  {
+    "id": "1487",
+    "name": "РФ — orenburg guberniya",
+    "size": "20 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_guberniya.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1487.jpg",
+    "bounds": [
+      [
+        50.593582,
+        52.122555
+      ],
+      [
+        56.166618,
+        66.128731
+      ]
+    ]
+  },
+  {
+    "id": "1488",
+    "name": "РФ — orenburg kray-1851-1854",
+    "size": "43 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_kray-1851-1854.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1488.jpg",
+    "bounds": [
+      [
+        36.560337,
+        41.05035
+      ],
+      [
+        60.38868,
+        72.90876
+      ]
+    ]
+  },
+  {
+    "id": "1489",
+    "name": "РФ — orenburg kray-1851-1875",
+    "size": "51 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_kray-1851-1875.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1489.jpg",
+    "bounds": [
+      [
+        35.668991,
+        41.599632
+      ],
+      [
+        60.388676,
+        72.90876
+      ]
+    ]
+  },
+  {
+    "id": "1490",
+    "name": "РФ — orenburg obl-turist-1985",
+    "size": "15 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_obl-turist-1985.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1490.jpg",
+    "bounds": [
+      [
+        50.04055,
+        50.269314
+      ],
+      [
+        54.580647,
+        62.627522
+      ]
+    ]
+  },
+  {
+    "id": "1491",
+    "name": "РФ — orenburg okrestnosti",
+    "size": "7 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_okrestnosti.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1491.jpg",
+    "bounds": [
+      [
+        51.128235,
+        54.44508
+      ],
+      [
+        52.026478,
+        56.024029
+      ]
+    ]
+  },
+  {
+    "id": "1492",
+    "name": "РФ — orenburg orenburgskaya-gub-1800",
+    "size": "12 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_orenburgskaya-gub-1800.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1492.jpg",
+    "bounds": [
+      [
+        49.544636,
+        48.871075
+      ],
+      [
+        57.971745,
+        66.999825
+      ]
+    ]
+  },
+  {
+    "id": "1493",
+    "name": "РФ — orenburg orenburgskaya-guberniya-1913",
+    "size": "17 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_orenburgskaya-guberniya-1913.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1493.jpg",
+    "bounds": [
+      [
+        50.534981,
+        52.075638
+      ],
+      [
+        56.11525,
+        66.358444
+      ]
+    ]
+  },
+  {
+    "id": "1494",
+    "name": "РФ — orenburg orenburgskaya-oblast-1935",
+    "size": "50 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_orenburgskaya-oblast-1935.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1494.jpg",
+    "bounds": [
+      [
+        50.078621,
+        50.029144
+      ],
+      [
+        54.773983,
+        62.938278
+      ]
+    ]
+  },
+  {
+    "id": "1495",
+    "name": "РФ — orenburg orenburgskiy-kray-1850",
+    "size": "26 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_orenburgskiy-kray-1850.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1495.jpg",
+    "bounds": [
+      [
+        43.163403,
+        43.277687
+      ],
+      [
+        61.881065,
+        67.999878
+      ]
+    ]
+  },
+  {
+    "id": "1496",
+    "name": "РФ — orenburg slobodka-1854",
+    "size": "2 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_slobodka-1854.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1496.jpg",
+    "bounds": [
+      [
+        51.751957,
+        55.070705
+      ],
+      [
+        51.775925,
+        55.102894
+      ]
+    ]
+  },
+  {
+    "id": "1497",
+    "name": "РФ — orenburg sputnik-1965 part1of2",
+    "size": "71 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_sputnik-1965_part1of2.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1497.jpg",
+    "bounds": [
+      [
+        51.641525,
+        54.889462
+      ],
+      [
+        51.907757,
+        55.22205
+      ]
+    ]
+  },
+  {
+    "id": "1498",
+    "name": "РФ — orenburg sputnik-1965 part2of2",
+    "size": "285 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_sputnik-1965_part2of2.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1498.jpg",
+    "bounds": [
+      [
+        51.641525,
+        54.889462
+      ],
+      [
+        51.907757,
+        55.22205
+      ]
+    ]
+  },
+  {
+    "id": "1499",
+    "name": "РФ — orenburg staraya-karta",
+    "size": "12 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_staraya-karta.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1499.jpg",
+    "bounds": [
+      [
+        51.719967,
+        55.001518
+      ],
+      [
+        51.826466,
+        55.177437
+      ]
+    ]
+  },
+  {
+    "id": "1500",
+    "name": "РФ — orenburg turist-1985",
+    "size": "3 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_turist-1985.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1500.jpg",
+    "bounds": [
+      [
+        51.747257,
+        55.06839
+      ],
+      [
+        51.789852,
+        55.137058
+      ]
+    ]
+  },
+  {
+    "id": "1501",
+    "name": "РФ — orenburg usa",
+    "size": "8 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_usa.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1501.jpg",
+    "bounds": [
+      [
+        50.983963,
+        51.979401
+      ],
+      [
+        52.012714,
+        58.021973
+      ]
+    ]
+  },
+  {
+    "id": "1502",
+    "name": "РФ — orenburg voysko",
+    "size": "31 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/orenburg_voysko.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1502.jpg",
+    "bounds": [
+      [
+        37.323139,
+        42.456203
+      ],
+      [
+        60.041241,
+        72.117805
+      ]
+    ]
   }
 ]
