@@ -22768,5 +22768,581 @@
         98.95726
       ]
     ]
+  },
+  {
+    "id": "1402",
+    "name": "РФ — 1776 Pskov pochtovaya karta",
+    "size": "32 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1776_Pskov_pochtovaya_karta.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1402.jpg",
+    "bounds": [
+      [
+        54.09502,
+        24.823544
+      ],
+      [
+        59.298798,
+        34.435993
+      ]
+    ]
+  },
+  {
+    "id": "1403",
+    "name": "РФ — PGM Opochyotskiy uezd",
+    "size": "27 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/PGM_Opochyotskiy_uezd.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1403.jpg",
+    "bounds": [
+      [
+        25.956276,
+        -31.186558
+      ],
+      [
+        83.357124,
+        179.757004
+      ]
+    ]
+  },
+  {
+    "id": "1404",
+    "name": "РФ — 1786 Pskovskoe namestnichestvo",
+    "size": "62 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1786_Pskovskoe_namestnichestvo.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1404.jpg",
+    "bounds": [
+      [
+        55.528645,
+        26.882404
+      ],
+      [
+        58.63002,
+        32.856014
+      ]
+    ]
+  },
+  {
+    "id": "1405",
+    "name": "РФ — 1787 Atlas SPb Novgorod Pskov",
+    "size": "13 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1787_Atlas_SPb_Novgorod_Pskov.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1405.jpg",
+    "bounds": [
+      [
+        55.331482,
+        26.392857
+      ],
+      [
+        60.839146,
+        34.634617
+      ]
+    ]
+  },
+  {
+    "id": "1406",
+    "name": "РФ — 1794 Atlas Pskov Riga Vitebsk",
+    "size": "7 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1794_Atlas_Pskov_Riga_Vitebsk.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1406.jpg",
+    "bounds": [
+      [
+        54.724335,
+        20.187016
+      ],
+      [
+        60.052231,
+        34.469166
+      ]
+    ]
+  },
+  {
+    "id": "1407",
+    "name": "РФ — 1800 Pskovskaya guberniya",
+    "size": "25 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1800_Pskovskaya_guberniya.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1407.jpg",
+    "bounds": [
+      [
+        55.488117,
+        26.422895
+      ],
+      [
+        58.62859,
+        33.976357
+      ]
+    ]
+  },
+  {
+    "id": "1408",
+    "name": "РФ — Schubert 10 verst Western Russia part1of2",
+    "size": "813 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/Schubert_10_verst_Western_Russia_part1of2.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1408.jpg",
+    "bounds": [
+      [
+        42.687279,
+        13.832461
+      ],
+      [
+        65.028748,
+        50.087204
+      ]
+    ]
+  },
+  {
+    "id": "1409",
+    "name": "РФ — Schubert 10 verst Western Russia part2of2",
+    "size": "2278 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/Schubert_10_verst_Western_Russia_part2of2.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1409.jpg",
+    "bounds": [
+      [
+        42.687279,
+        13.832461
+      ],
+      [
+        65.028748,
+        50.087204
+      ]
+    ]
+  },
+  {
+    "id": "1410",
+    "name": "РФ — 1838 Ostrovskiy uezd",
+    "size": "47 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1838_Ostrovskiy_uezd.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1410.jpg",
+    "bounds": [
+      [
+        56.766743,
+        27.303974
+      ],
+      [
+        57.917568,
+        30.188391
+      ]
+    ]
+  },
+  {
+    "id": "1411",
+    "name": "РФ — 1838 Opochyotskiy uezd",
+    "size": "47 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1838_Opochyotskiy_uezd.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1411.jpg",
+    "bounds": [
+      [
+        56.071831,
+        27.693258
+      ],
+      [
+        57.411175,
+        30.130836
+      ]
+    ]
+  },
+  {
+    "id": "1412",
+    "name": "РФ — 1838 Pskovskaya guberniya",
+    "size": "7 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1838_Pskovskaya_guberniya.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1412.jpg",
+    "bounds": [
+      [
+        55.657524,
+        26.671778
+      ],
+      [
+        59.209831,
+        33.263676
+      ]
+    ]
+  },
+  {
+    "id": "1413",
+    "name": "РФ — 1852 Pskovskaya guberniya forest",
+    "size": "19 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1852_Pskovskaya_guberniya_forest.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1413.jpg",
+    "bounds": [
+      [
+        55.694832,
+        25.977903
+      ],
+      [
+        58.460335,
+        33.668968
+      ]
+    ]
+  },
+  {
+    "id": "1414",
+    "name": "РФ — 1871 Pskovskaya guberniya Ilyin",
+    "size": "7 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1871_Pskovskaya_guberniya_Ilyin.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1414.jpg",
+    "bounds": [
+      [
+        55.583683,
+        26.283131
+      ],
+      [
+        58.716805,
+        33.424355
+      ]
+    ]
+  },
+  {
+    "id": "1415",
+    "name": "РФ — 1873 Opochyotskiy uezd",
+    "size": "33 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1873_Opochyotskiy_uezd.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1415.jpg",
+    "bounds": [
+      [
+        56.087379,
+        27.632586
+      ],
+      [
+        57.370575,
+        29.79549
+      ]
+    ]
+  },
+  {
+    "id": "1416",
+    "name": "РФ — Pskov Trehverstovka Schubert part1of2",
+    "size": "162 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/Pskov_Trehverstovka_Schubert_part1of2.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1416.jpg",
+    "bounds": [
+      [
+        55.468529,
+        26.386465
+      ],
+      [
+        59.354851,
+        31.639469
+      ]
+    ]
+  },
+  {
+    "id": "1417",
+    "name": "РФ — Pskov Trehverstovka Schubert part2of2",
+    "size": "533 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/Pskov_Trehverstovka_Schubert_part2of2.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1417.jpg",
+    "bounds": [
+      [
+        55.468529,
+        26.386465
+      ],
+      [
+        59.354851,
+        31.639469
+      ]
+    ]
+  },
+  {
+    "id": "1418",
+    "name": "РФ — 1890 Pskovskaya guberniya",
+    "size": "4 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1890_Pskovskaya_guberniya.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1418.jpg",
+    "bounds": [
+      [
+        55.659851,
+        26.682772
+      ],
+      [
+        58.356258,
+        32.999874
+      ]
+    ]
+  },
+  {
+    "id": "1419",
+    "name": "РФ — 1897 Pskovskaya guberniya forests",
+    "size": "41 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1897_Pskovskaya_guberniya_forests.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1419.jpg",
+    "bounds": [
+      [
+        55.219269,
+        26.337273
+      ],
+      [
+        58.811592,
+        34.027317
+      ]
+    ]
+  },
+  {
+    "id": "1420",
+    "name": "РФ — 1898 Pskovskaya guberniya Brokhaus Efron",
+    "size": "6 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1898_Pskovskaya_guberniya_Brokhaus_Efron.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1420.jpg",
+    "bounds": [
+      [
+        55.780788,
+        26.663485
+      ],
+      [
+        58.468727,
+        32.980515
+      ]
+    ]
+  },
+  {
+    "id": "1421",
+    "name": "РФ — 1909 Pskovskaya guberniya",
+    "size": "23 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1909_Pskovskaya_guberniya.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1421.jpg",
+    "bounds": [
+      [
+        55.392269,
+        26.182867
+      ],
+      [
+        58.684074,
+        33.873524
+      ]
+    ]
+  },
+  {
+    "id": "1422",
+    "name": "РФ — 1914 Pskovskaya pochvennaya karta",
+    "size": "23 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1914_Pskovskaya_pochvennaya_karta.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1422.jpg",
+    "bounds": [
+      [
+        55.210747,
+        26.285269
+      ],
+      [
+        58.803749,
+        33.289078
+      ]
+    ]
+  },
+  {
+    "id": "1423",
+    "name": "РФ — 1927 Verstovka opochka sebezh",
+    "size": "27 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1927_Verstovka_opochka_sebezh.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1423.jpg",
+    "bounds": [
+      [
+        25.956276,
+        -31.186558
+      ],
+      [
+        83.357124,
+        179.757004
+      ]
+    ]
+  },
+  {
+    "id": "1424",
+    "name": "РФ — 1927 Verstovka novorzhev ostrov",
+    "size": "27 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1927_Verstovka_novorzhev_ostrov.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1424.jpg",
+    "bounds": [
+      [
+        25.956276,
+        -31.186558
+      ],
+      [
+        83.357124,
+        179.757004
+      ]
+    ]
+  },
+  {
+    "id": "1425",
+    "name": "РФ — 1927 Pskovskaya guberniya",
+    "size": "18 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1927_Pskovskaya_guberniya.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1425.jpg",
+    "bounds": [
+      [
+        54.7756,
+        27.134186
+      ],
+      [
+        58.767391,
+        33.039967
+      ]
+    ]
+  },
+  {
+    "id": "1426",
+    "name": "РФ — 1928 Zapadnaya oblast admin",
+    "size": "21 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1928_Zapadnaya_oblast_admin.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1426.jpg",
+    "bounds": [
+      [
+        50.257732,
+        26.586927
+      ],
+      [
+        58.696629,
+        38.122219
+      ]
+    ]
+  },
+  {
+    "id": "1427",
+    "name": "РФ — Pskov Dvuhverstka yug",
+    "size": "183 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/Pskov_Dvuhverstka_yug.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1427.jpg",
+    "bounds": [
+      [
+        55.724915,
+        27.583115
+      ],
+      [
+        57.281624,
+        30.363981
+      ]
+    ]
+  },
+  {
+    "id": "1428",
+    "name": "РФ — 1930 Pskovskiy okrug",
+    "size": "37 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1930_Pskovskiy_okrug.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1428.jpg",
+    "bounds": [
+      [
+        56.287342,
+        27.247837
+      ],
+      [
+        58.582355,
+        31.093391
+      ]
+    ]
+  },
+  {
+    "id": "1429",
+    "name": "РФ — RKKA O-35-G Pskov",
+    "size": "250 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/RKKA_O-35-G_Pskov.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1429.jpg",
+    "bounds": [
+      [
+        55.900757,
+        26.960861
+      ],
+      [
+        58.037712,
+        30.050814
+      ]
+    ]
+  },
+  {
+    "id": "1430",
+    "name": "РФ — RKKA opochka sebezh 500m",
+    "size": "27 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/RKKA_opochka_sebezh_500m.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1430.jpg",
+    "bounds": [
+      [
+        25.956276,
+        -31.186558
+      ],
+      [
+        83.357124,
+        179.757004
+      ]
+    ]
+  },
+  {
+    "id": "1431",
+    "name": "РФ — 1945 Pskovskaya oblast admin",
+    "size": "23 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1945_Pskovskaya_oblast_admin.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1431.jpg",
+    "bounds": [
+      [
+        56.426178,
+        26.410536
+      ],
+      [
+        59.698895,
+        31.491957
+      ]
+    ]
+  },
+  {
+    "id": "1432",
+    "name": "РФ — 1956 Pskovskaya oblast admin",
+    "size": "8 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1956_Pskovskaya_oblast_admin.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1432.jpg",
+    "bounds": [
+      [
+        56.426247,
+        26.714384
+      ],
+      [
+        59.629631,
+        31.108479
+      ]
+    ]
+  },
+  {
+    "id": "1433",
+    "name": "РФ — 1957 Velikolukskaya oblast admin",
+    "size": "7 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1957_Velikolukskaya_oblast_admin.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1433.jpg",
+    "bounds": [
+      [
+        55.098854,
+        26.998838
+      ],
+      [
+        57.687298,
+        34.413288
+      ]
+    ]
   }
 ]
