@@ -24586,5 +24586,1211 @@
         72.117805
       ]
     ]
+  },
+  {
+    "id": "1503",
+    "name": "РФ — altay 1863",
+    "size": "10 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/altay_1863.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1503.jpg",
+    "bounds": [
+      [
+        48.732731,
+        83.460182
+      ],
+      [
+        54.533558,
+        90.874855
+      ]
+    ]
+  },
+  {
+    "id": "1504",
+    "name": "РФ — altay 1942",
+    "size": "6 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/altay_1942.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1504.jpg",
+    "bounds": [
+      [
+        50.592419,
+        83.832474
+      ],
+      [
+        52.139645,
+        86.16684
+      ]
+    ]
+  },
+  {
+    "id": "1505",
+    "name": "РФ — altay 1949-fizicheskaya",
+    "size": "12 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/altay_1949-fizicheskaya.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1505.jpg",
+    "bounds": [
+      [
+        48.147972,
+        81.415039
+      ],
+      [
+        53.037266,
+        91.027122
+      ]
+    ]
+  },
+  {
+    "id": "1506",
+    "name": "РФ — altay 1997",
+    "size": "27 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/altay_1997.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1506.jpg",
+    "bounds": [
+      [
+        48.942139,
+        83.633018
+      ],
+      [
+        52.76424,
+        90.224525
+      ]
+    ]
+  },
+  {
+    "id": "1507",
+    "name": "РФ — altay altay-marshruty-1901",
+    "size": "4 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/altay_altay-marshruty-1901.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1507.jpg",
+    "bounds": [
+      [
+        48.123154,
+        81.516647
+      ],
+      [
+        53.672344,
+        90.854103
+      ]
+    ]
+  },
+  {
+    "id": "1508",
+    "name": "РФ — altay dorogi-gorno-altaysk",
+    "size": "2 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/altay_dorogi-gorno-altaysk.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1508.jpg",
+    "bounds": [
+      [
+        51.911983,
+        85.876915
+      ],
+      [
+        51.991486,
+        86.014137
+      ]
+    ]
+  },
+  {
+    "id": "1509",
+    "name": "РФ — altay dukhovniy-1869",
+    "size": "20 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/altay_dukhovniy-1869.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1509.jpg",
+    "bounds": [
+      [
+        48.647274,
+        80.515244
+      ],
+      [
+        55.563087,
+        92.050537
+      ]
+    ]
+  },
+  {
+    "id": "1510",
+    "name": "РФ — altay gorniy-altay-1900",
+    "size": "29 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/altay_gorniy-altay-1900.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1510.jpg",
+    "bounds": [
+      [
+        48.814426,
+        82.881897
+      ],
+      [
+        53.309547,
+        90.435028
+      ]
+    ]
+  },
+  {
+    "id": "1511",
+    "name": "РФ — altay gorno-altaysk-sheme",
+    "size": "12 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/altay_gorno-altaysk-sheme.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1511.jpg",
+    "bounds": [
+      [
+        51.90741,
+        85.860657
+      ],
+      [
+        52.002892,
+        86.023865
+      ]
+    ]
+  },
+  {
+    "id": "1512",
+    "name": "РФ — altay gorno-altayskaya-ao-1982",
+    "size": "10 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/altay_gorno-altayskaya-ao-1982.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1512.jpg",
+    "bounds": [
+      [
+        48.213177,
+        83.332726
+      ],
+      [
+        53.260994,
+        90.472313
+      ]
+    ]
+  },
+  {
+    "id": "1513",
+    "name": "РФ — altay gorno-altayskaya-oblast-bse",
+    "size": "3 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/altay_gorno-altayskaya-oblast-bse.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1513.jpg",
+    "bounds": [
+      [
+        48.299232,
+        82.547371
+      ],
+      [
+        52.843067,
+        90.785355
+      ]
+    ]
+  },
+  {
+    "id": "1514",
+    "name": "РФ — altay sputnik",
+    "size": "140 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/altay_sputnik.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1514.jpg",
+    "bounds": [
+      [
+        51.822418,
+        85.621277
+      ],
+      [
+        52.032021,
+        86.282158
+      ]
+    ]
+  },
+  {
+    "id": "1515",
+    "name": "РФ — altay topo-2km",
+    "size": "50 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/altay_topo-2km.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1515.jpg",
+    "bounds": [
+      [
+        49.251591,
+        85.947815
+      ],
+      [
+        52.044693,
+        89.037766
+      ]
+    ]
+  },
+  {
+    "id": "1516",
+    "name": "РФ — altay topo-center",
+    "size": "17 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/altay_topo-center.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1516.jpg",
+    "bounds": [
+      [
+        51.054947,
+        85.595161
+      ],
+      [
+        52.166397,
+        87.243103
+      ]
+    ]
+  },
+  {
+    "id": "1517",
+    "name": "РФ — altay topographic-map part1of2",
+    "size": "98 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/altay_topographic-map_part1of2.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1517.jpg",
+    "bounds": [
+      [
+        49.038658,
+        83.859779
+      ],
+      [
+        52.718761,
+        90.108307
+      ]
+    ]
+  },
+  {
+    "id": "1518",
+    "name": "РФ — altay topographic-map part2of2",
+    "size": "349 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/altay_topographic-map_part2of2.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1518.jpg",
+    "bounds": [
+      [
+        49.038658,
+        83.859779
+      ],
+      [
+        52.718761,
+        90.108307
+      ]
+    ]
+  },
+  {
+    "id": "1519",
+    "name": "РФ — barnaul 1734",
+    "size": "6 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/barnaul_1734.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1519.jpg",
+    "bounds": [
+      [
+        49.3405,
+        75.923531
+      ],
+      [
+        55.692837,
+        90.203209
+      ]
+    ]
+  },
+  {
+    "id": "1520",
+    "name": "РФ — barnaul 1821-biyskiy-uezd",
+    "size": "3 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/barnaul_1821-biyskiy-uezd.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1520.jpg",
+    "bounds": [
+      [
+        47.777386,
+        72.123657
+      ],
+      [
+        57.721127,
+        95.195007
+      ]
+    ]
+  },
+  {
+    "id": "1521",
+    "name": "РФ — barnaul 1821-biyskoe",
+    "size": "12 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/barnaul_1821-biyskoe.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1521.jpg",
+    "bounds": [
+      [
+        50.333298,
+        77.434227
+      ],
+      [
+        56.092228,
+        88.145493
+      ]
+    ]
+  },
+  {
+    "id": "1522",
+    "name": "РФ — barnaul 1821-kolyvan",
+    "size": "3 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/barnaul_1821-kolyvan.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1522.jpg",
+    "bounds": [
+      [
+        48.176453,
+        78.808105
+      ],
+      [
+        53.392536,
+        89.24408
+      ]
+    ]
+  },
+  {
+    "id": "1523",
+    "name": "РФ — barnaul 1826",
+    "size": "8 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/barnaul_1826.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1523.jpg",
+    "bounds": [
+      [
+        50.353474,
+        77.554253
+      ],
+      [
+        54.703136,
+        86.070137
+      ]
+    ]
+  },
+  {
+    "id": "1524",
+    "name": "РФ — barnaul 1835-barnaulskiy-okrug",
+    "size": "29 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/barnaul_1835-barnaulskiy-okrug.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1524.jpg",
+    "bounds": [
+      [
+        51.336971,
+        77.997253
+      ],
+      [
+        55.045364,
+        86.511543
+      ]
+    ]
+  },
+  {
+    "id": "1525",
+    "name": "РФ — barnaul 1877",
+    "size": "4 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/barnaul_1877.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1525.jpg",
+    "bounds": [
+      [
+        53.305069,
+        83.748528
+      ],
+      [
+        53.356445,
+        83.821495
+      ]
+    ]
+  },
+  {
+    "id": "1526",
+    "name": "РФ — barnaul 1899",
+    "size": "7 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/barnaul_1899.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1526.jpg",
+    "bounds": [
+      [
+        48.650021,
+        75.780296
+      ],
+      [
+        56.639446,
+        91.708534
+      ]
+    ]
+  },
+  {
+    "id": "1527",
+    "name": "РФ — barnaul 1907",
+    "size": "21 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/barnaul_1907.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1527.jpg",
+    "bounds": [
+      [
+        53.301197,
+        83.728043
+      ],
+      [
+        53.366692,
+        83.80957
+      ]
+    ]
+  },
+  {
+    "id": "1528",
+    "name": "РФ — barnaul 1914-kabinet",
+    "size": "4 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/barnaul_1914-kabinet.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1528.jpg",
+    "bounds": [
+      [
+        46.949814,
+        74.160011
+      ],
+      [
+        59.936401,
+        91.735992
+      ]
+    ]
+  },
+  {
+    "id": "1529",
+    "name": "РФ — barnaul 1923-altay",
+    "size": "2 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/barnaul_1923-altay.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1529.jpg",
+    "bounds": [
+      [
+        48.813728,
+        75.797211
+      ],
+      [
+        56.775429,
+        92.273766
+      ]
+    ]
+  },
+  {
+    "id": "1530",
+    "name": "РФ — barnaul 1923",
+    "size": "24 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/barnaul_1923.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1530.jpg",
+    "bounds": [
+      [
+        53.295345,
+        83.730293
+      ],
+      [
+        53.396786,
+        83.813988
+      ]
+    ]
+  },
+  {
+    "id": "1531",
+    "name": "РФ — barnaul 1924-guberniya",
+    "size": "21 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/barnaul_1924-guberniya.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1531.jpg",
+    "bounds": [
+      [
+        49.367443,
+        76.530373
+      ],
+      [
+        55.716618,
+        90.811554
+      ]
+    ]
+  },
+  {
+    "id": "1532",
+    "name": "РФ — barnaul 1925-a",
+    "size": "17 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/barnaul_1925-a.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1532.jpg",
+    "bounds": [
+      [
+        53.26421,
+        83.682472
+      ],
+      [
+        53.379837,
+        83.828392
+      ]
+    ]
+  },
+  {
+    "id": "1533",
+    "name": "РФ — barnaul 1925-guberniya",
+    "size": "7 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/barnaul_1925-guberniya.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1533.jpg",
+    "bounds": [
+      [
+        49.097637,
+        76.667725
+      ],
+      [
+        55.483353,
+        90.398186
+      ]
+    ]
+  },
+  {
+    "id": "1534",
+    "name": "РФ — barnaul 1925",
+    "size": "3 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/barnaul_1925.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1534.jpg",
+    "bounds": [
+      [
+        53.299229,
+        83.715508
+      ],
+      [
+        53.376289,
+        83.818497
+      ]
+    ]
+  },
+  {
+    "id": "1535",
+    "name": "РФ — barnaul 1926-okrug",
+    "size": "33 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/barnaul_1926-okrug.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1535.jpg",
+    "bounds": [
+      [
+        52.051826,
+        80.643532
+      ],
+      [
+        54.48008,
+        86.137047
+      ]
+    ]
+  },
+  {
+    "id": "1536",
+    "name": "РФ — barnaul 1927",
+    "size": "31 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/barnaul_1927.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1536.jpg",
+    "bounds": [
+      [
+        53.175625,
+        83.567116
+      ],
+      [
+        53.504375,
+        83.93615
+      ]
+    ]
+  },
+  {
+    "id": "1537",
+    "name": "РФ — barnaul 1983",
+    "size": "6 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/barnaul_1983.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1537.jpg",
+    "bounds": [
+      [
+        53.271034,
+        83.667923
+      ],
+      [
+        53.404617,
+        83.813866
+      ]
+    ]
+  },
+  {
+    "id": "1538",
+    "name": "РФ — barnaul 1989-admin",
+    "size": "8 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/barnaul_1989-admin.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1538.jpg",
+    "bounds": [
+      [
+        48.447464,
+        77.214462
+      ],
+      [
+        54.921803,
+        90.947586
+      ]
+    ]
+  },
+  {
+    "id": "1539",
+    "name": "РФ — barnaul 1997",
+    "size": "6 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/barnaul_1997.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1539.jpg",
+    "bounds": [
+      [
+        53.287941,
+        83.608551
+      ],
+      [
+        53.406078,
+        83.831734
+      ]
+    ]
+  },
+  {
+    "id": "1540",
+    "name": "РФ — barnaul administrativnaya-1955",
+    "size": "9 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/barnaul_administrativnaya-1955.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1540.jpg",
+    "bounds": [
+      [
+        48.389038,
+        76.928589
+      ],
+      [
+        55.185883,
+        91.211281
+      ]
+    ]
+  },
+  {
+    "id": "1541",
+    "name": "РФ — barnaul altay-10verst-1864",
+    "size": "76 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/barnaul_altay-10verst-1864.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1541.jpg",
+    "bounds": [
+      [
+        48.392113,
+        75.980774
+      ],
+      [
+        57.327927,
+        92.323418
+      ]
+    ]
+  },
+  {
+    "id": "1542",
+    "name": "РФ — barnaul altay-spec-zapad-sibir",
+    "size": "73 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/barnaul_altay-spec-zapad-sibir.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1542.jpg",
+    "bounds": [
+      [
+        48.799576,
+        77.708176
+      ],
+      [
+        54.512718,
+        90.067665
+      ]
+    ]
+  },
+  {
+    "id": "1543",
+    "name": "РФ — barnaul altayskaya-guberniya-1919",
+    "size": "6 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/barnaul_altayskaya-guberniya-1919.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1543.jpg",
+    "bounds": [
+      [
+        48.35976,
+        76.478226
+      ],
+      [
+        55.474003,
+        91.856804
+      ]
+    ]
+  },
+  {
+    "id": "1544",
+    "name": "РФ — barnaul altayskiy-kray-1939",
+    "size": "40 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/barnaul_altayskiy-kray-1939.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1544.jpg",
+    "bounds": [
+      [
+        48.159348,
+        75.006256
+      ],
+      [
+        55.924568,
+        91.759384
+      ]
+    ]
+  },
+  {
+    "id": "1545",
+    "name": "РФ — barnaul altayskiy-kray-1943",
+    "size": "32 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/barnaul_altayskiy-kray-1943.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1545.jpg",
+    "bounds": [
+      [
+        48.152611,
+        75.785774
+      ],
+      [
+        55.139473,
+        91.440811
+      ]
+    ]
+  },
+  {
+    "id": "1546",
+    "name": "РФ — barnaul altayskiy-kray-1988",
+    "size": "35 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/barnaul_altayskiy-kray-1988.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1546.jpg",
+    "bounds": [
+      [
+        48.443012,
+        77.144341
+      ],
+      [
+        54.916672,
+        91.150894
+      ]
+    ]
+  },
+  {
+    "id": "1547",
+    "name": "РФ — barnaul altayskiy-kray-5km",
+    "size": "57 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/barnaul_altayskiy-kray-5km.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1547.jpg",
+    "bounds": [
+      [
+        50.461884,
+        77.635384
+      ],
+      [
+        54.643219,
+        87.385902
+      ]
+    ]
+  },
+  {
+    "id": "1548",
+    "name": "РФ — barnaul altayskiy-kray-bse",
+    "size": "3 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/barnaul_altayskiy-kray-bse.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1548.jpg",
+    "bounds": [
+      [
+        47.55788,
+        76.252747
+      ],
+      [
+        55.729298,
+        91.63736
+      ]
+    ]
+  },
+  {
+    "id": "1549",
+    "name": "РФ — barnaul altayskiy-rayon-1837",
+    "size": "4 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/barnaul_altayskiy-rayon-1837.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1549.jpg",
+    "bounds": [
+      [
+        46.383987,
+        68.956329
+      ],
+      [
+        57.803421,
+        92.026917
+      ]
+    ]
+  },
+  {
+    "id": "1550",
+    "name": "РФ — barnaul altayskiy-rayon-1931",
+    "size": "6 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/barnaul_altayskiy-rayon-1931.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1550.jpg",
+    "bounds": [
+      [
+        51.262585,
+        84.531731
+      ],
+      [
+        52.411091,
+        86.111092
+      ]
+    ]
+  },
+  {
+    "id": "1551",
+    "name": "РФ — barnaul atlas-1915 naselenie-okruga-1906",
+    "size": "11 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/barnaul_atlas-1915_naselenie-okruga-1906.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1551.jpg",
+    "bounds": [
+      [
+        47.99239,
+        72.797379
+      ],
+      [
+        57.30154,
+        94.768692
+      ]
+    ]
+  },
+  {
+    "id": "1552",
+    "name": "РФ — barnaul atlas-1915 zemli-okruga-1899",
+    "size": "11 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/barnaul_atlas-1915_zemli-okruga-1899.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1552.jpg",
+    "bounds": [
+      [
+        47.99239,
+        72.797379
+      ],
+      [
+        57.30154,
+        94.768692
+      ]
+    ]
+  },
+  {
+    "id": "1553",
+    "name": "РФ — barnaul atlas-1915 zemli-okruga-1906",
+    "size": "9 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/barnaul_atlas-1915_zemli-okruga-1906.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1553.jpg",
+    "bounds": [
+      [
+        47.99239,
+        72.797379
+      ],
+      [
+        57.30154,
+        94.768692
+      ]
+    ]
+  },
+  {
+    "id": "1554",
+    "name": "РФ — barnaul atlas-1915 zemli-okruga-1916",
+    "size": "12 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/barnaul_atlas-1915_zemli-okruga-1916.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1554.jpg",
+    "bounds": [
+      [
+        47.99239,
+        72.797379
+      ],
+      [
+        57.30154,
+        94.768692
+      ]
+    ]
+  },
+  {
+    "id": "1555",
+    "name": "РФ — barnaul atlas-1980 administrativnaya",
+    "size": "6 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/barnaul_atlas-1980_administrativnaya.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1555.jpg",
+    "bounds": [
+      [
+        48.710052,
+        77.447929
+      ],
+      [
+        54.512913,
+        90.631721
+      ]
+    ]
+  },
+  {
+    "id": "1556",
+    "name": "РФ — barnaul barnaulskiy-rayon-1930",
+    "size": "3 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/barnaul_barnaulskiy-rayon-1930.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1556.jpg",
+    "bounds": [
+      [
+        52.53862,
+        82.772079
+      ],
+      [
+        54.100597,
+        84.694283
+      ]
+    ]
+  },
+  {
+    "id": "1557",
+    "name": "РФ — barnaul biyskiy-uezd-1911",
+    "size": "3 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/barnaul_biyskiy-uezd-1911.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1557.jpg",
+    "bounds": [
+      [
+        49.239918,
+        82.244804
+      ],
+      [
+        53.367889,
+        90.48333
+      ]
+    ]
+  },
+  {
+    "id": "1558",
+    "name": "РФ — barnaul koop-1920",
+    "size": "36 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/barnaul_koop-1920.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1558.jpg",
+    "bounds": [
+      [
+        48.180454,
+        75.708862
+      ],
+      [
+        57.156311,
+        92.462791
+      ]
+    ]
+  },
+  {
+    "id": "1559",
+    "name": "РФ — barnaul novosib-altay-bsam",
+    "size": "33 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/barnaul_novosib-altay-bsam.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1559.jpg",
+    "bounds": [
+      [
+        47.470074,
+        68.13752
+      ],
+      [
+        62.169987,
+        99.999817
+      ]
+    ]
+  },
+  {
+    "id": "1560",
+    "name": "РФ — barnaul okrug-1890",
+    "size": "8 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/barnaul_okrug-1890.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1560.jpg",
+    "bounds": [
+      [
+        51.122177,
+        76.774796
+      ],
+      [
+        55.555305,
+        86.661888
+      ]
+    ]
+  },
+  {
+    "id": "1561",
+    "name": "РФ — barnaul okrug-1918",
+    "size": "10 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/barnaul_okrug-1918.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1561.jpg",
+    "bounds": [
+      [
+        48.330765,
+        75.942917
+      ],
+      [
+        56.978428,
+        91.870735
+      ]
+    ]
+  },
+  {
+    "id": "1562",
+    "name": "РФ — barnaul rayon-koncessiy-2",
+    "size": "17 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/barnaul_rayon-koncessiy-2.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1562.jpg",
+    "bounds": [
+      [
+        43.910168,
+        69.912109
+      ],
+      [
+        58.281284,
+        96.278496
+      ]
+    ]
+  },
+  {
+    "id": "1563",
+    "name": "РФ — barnaul russischen-altai-1839",
+    "size": "18 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/barnaul_russischen-altai-1839.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1563.jpg",
+    "bounds": [
+      [
+        48.577202,
+        78.728088
+      ],
+      [
+        54.07436,
+        90.263672
+      ]
+    ]
+  },
+  {
+    "id": "1564",
+    "name": "РФ — barnaul sputnik-1972",
+    "size": "230 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/barnaul_sputnik-1972.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1564.jpg",
+    "bounds": [
+      [
+        53.134014,
+        83.342194
+      ],
+      [
+        53.506615,
+        83.921516
+      ]
+    ]
+  },
+  {
+    "id": "1565",
+    "name": "РФ — barnaul topographic-map part1of2",
+    "size": "131 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/barnaul_topographic-map_part1of2.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1565.jpg",
+    "bounds": [
+      [
+        50.5984,
+        77.815521
+      ],
+      [
+        54.479156,
+        87.222504
+      ]
+    ]
+  },
+  {
+    "id": "1566",
+    "name": "РФ — barnaul topographic-map part2of2",
+    "size": "361 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/barnaul_topographic-map_part2of2.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1566.jpg",
+    "bounds": [
+      [
+        50.5984,
+        77.815521
+      ],
+      [
+        54.479156,
+        87.222504
+      ]
+    ]
+  },
+  {
+    "id": "1567",
+    "name": "РФ — barnaul usa",
+    "size": "17 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/barnaul_usa.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1567.jpg",
+    "bounds": [
+      [
+        51.967777,
+        81.930641
+      ],
+      [
+        54.520374,
+        86.050812
+      ]
+    ]
+  },
+  {
+    "id": "1568",
+    "name": "РФ — topo m45 gorno-altaysk",
+    "size": "218 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/topo_m45_gorno-altaysk.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1568.jpg",
+    "bounds": [
+      [
+        51.325172,
+        84.997253
+      ],
+      [
+        52.001293,
+        86.001457
+      ]
+    ]
+  },
+  {
+    "id": "1569",
+    "name": "РФ — ussr m-45",
+    "size": "234 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/ussr_m-45.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1569.jpg",
+    "bounds": [
+      [
+        47.990807,
+        83.977684
+      ],
+      [
+        52.004436,
+        90.019913
+      ]
+    ]
   }
 ]
