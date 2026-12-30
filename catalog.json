@@ -22482,24 +22482,6 @@
     ]
   },
   {
-    "id": "1386",
-    "name": "РФ — 1914 Minusinskiy uezd",
-    "size": "27 MB",
-    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1914_Minusinskiy_uezd.zip",
-    "category": "РФ — разные",
-    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1386.jpg",
-    "bounds": [
-      [
-        25.956276,
-        -31.186558
-      ],
-      [
-        83.357124,
-        179.757004
-      ]
-    ]
-  },
-  {
     "id": "1387",
     "name": "РФ — 1914 Yeniseyskaya guberniya",
     "size": "5 MB",
@@ -22784,24 +22766,6 @@
       [
         59.298798,
         34.435993
-      ]
-    ]
-  },
-  {
-    "id": "1403",
-    "name": "РФ — PGM Opochyotskiy uezd",
-    "size": "27 MB",
-    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/PGM_Opochyotskiy_uezd.zip",
-    "category": "РФ — разные",
-    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1403.jpg",
-    "bounds": [
-      [
-        25.956276,
-        -31.186558
-      ],
-      [
-        83.357124,
-        179.757004
       ]
     ]
   },
@@ -23148,42 +23112,6 @@
     ]
   },
   {
-    "id": "1423",
-    "name": "РФ — 1927 Verstovka opochka sebezh",
-    "size": "27 MB",
-    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1927_Verstovka_opochka_sebezh.zip",
-    "category": "РФ — разные",
-    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1423.jpg",
-    "bounds": [
-      [
-        25.956276,
-        -31.186558
-      ],
-      [
-        83.357124,
-        179.757004
-      ]
-    ]
-  },
-  {
-    "id": "1424",
-    "name": "РФ — 1927 Verstovka novorzhev ostrov",
-    "size": "27 MB",
-    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/1927_Verstovka_novorzhev_ostrov.zip",
-    "category": "РФ — разные",
-    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1424.jpg",
-    "bounds": [
-      [
-        25.956276,
-        -31.186558
-      ],
-      [
-        83.357124,
-        179.757004
-      ]
-    ]
-  },
-  {
     "id": "1425",
     "name": "РФ — 1927 Pskovskaya guberniya",
     "size": "18 MB",
@@ -23270,24 +23198,6 @@
       [
         58.037712,
         30.050814
-      ]
-    ]
-  },
-  {
-    "id": "1430",
-    "name": "РФ — RKKA opochka sebezh 500m",
-    "size": "27 MB",
-    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/RKKA_opochka_sebezh_500m.zip",
-    "category": "РФ — разные",
-    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1430.jpg",
-    "bounds": [
-      [
-        25.956276,
-        -31.186558
-      ],
-      [
-        83.357124,
-        179.757004
       ]
     ]
   },
@@ -28962,78 +28872,6 @@
     ]
   },
   {
-    "id": "1746",
-    "name": "РФ — moscow 1853 bogorodskiy-uezd",
-    "size": "27 MB",
-    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/moscow_1853_bogorodskiy-uezd.zip",
-    "category": "РФ — разные",
-    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1746.jpg",
-    "bounds": [
-      [
-        25.956276,
-        -31.186558
-      ],
-      [
-        83.357124,
-        179.757004
-      ]
-    ]
-  },
-  {
-    "id": "1747",
-    "name": "РФ — moscow 1853 bronnickiy-uezd",
-    "size": "27 MB",
-    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/moscow_1853_bronnickiy-uezd.zip",
-    "category": "РФ — разные",
-    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1747.jpg",
-    "bounds": [
-      [
-        25.956276,
-        -31.186558
-      ],
-      [
-        83.357124,
-        179.757004
-      ]
-    ]
-  },
-  {
-    "id": "1748",
-    "name": "РФ — moscow 1853 dmitrovskiy-uezd",
-    "size": "27 MB",
-    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/moscow_1853_dmitrovskiy-uezd.zip",
-    "category": "РФ — разные",
-    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1748.jpg",
-    "bounds": [
-      [
-        25.956276,
-        -31.186558
-      ],
-      [
-        83.357124,
-        179.757004
-      ]
-    ]
-  },
-  {
-    "id": "1749",
-    "name": "РФ — moscow 1853 moskovskiy-uezd",
-    "size": "27 MB",
-    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/moscow_1853_moskovskiy-uezd.zip",
-    "category": "РФ — разные",
-    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1749.jpg",
-    "bounds": [
-      [
-        25.956276,
-        -31.186558
-      ],
-      [
-        83.357124,
-        179.757004
-      ]
-    ]
-  },
-  {
     "id": "1750",
     "name": "РФ — moscow 1873 guberniya",
     "size": "13 MB",
@@ -29880,42 +29718,6 @@
     ]
   },
   {
-    "id": "1797",
-    "name": "РФ — moscow pgm-dmitrovskogo-uezda",
-    "size": "27 MB",
-    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/moscow_pgm-dmitrovskogo-uezda.zip",
-    "category": "РФ — разные",
-    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1797.jpg",
-    "bounds": [
-      [
-        25.956276,
-        -31.186558
-      ],
-      [
-        83.357124,
-        179.757004
-      ]
-    ]
-  },
-  {
-    "id": "1798",
-    "name": "РФ — moscow pgm-kolomenskogo-uezda",
-    "size": "27 MB",
-    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/moscow_pgm-kolomenskogo-uezda.zip",
-    "category": "РФ — разные",
-    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1798.jpg",
-    "bounds": [
-      [
-        25.956276,
-        -31.186558
-      ],
-      [
-        83.357124,
-        179.757004
-      ]
-    ]
-  },
-  {
     "id": "1799",
     "name": "РФ — moscow pgm-moskovskogo-uezda",
     "size": "39 MB",
@@ -29948,42 +29750,6 @@
       [
         55.758083,
         38.323643
-      ]
-    ]
-  },
-  {
-    "id": "1801",
-    "name": "РФ — moscow pgm-vereyskogo-uezda",
-    "size": "27 MB",
-    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/moscow_pgm-vereyskogo-uezda.zip",
-    "category": "РФ — разные",
-    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1801.jpg",
-    "bounds": [
-      [
-        25.956276,
-        -31.186558
-      ],
-      [
-        83.357124,
-        179.757004
-      ]
-    ]
-  },
-  {
-    "id": "1802",
-    "name": "РФ — moscow pgm-zvenigorodskogo-uezda",
-    "size": "27 MB",
-    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/moscow_pgm-zvenigorodskogo-uezda.zip",
-    "category": "РФ — разные",
-    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1802.jpg",
-    "bounds": [
-      [
-        25.956276,
-        -31.186558
-      ],
-      [
-        83.357124,
-        179.757004
       ]
     ]
   },
@@ -30294,24 +30060,6 @@
     ]
   },
   {
-    "id": "1820",
-    "name": "РФ — moskva klin pgm",
-    "size": "27 MB",
-    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/moskva_klin_pgm.zip",
-    "category": "РФ — разные",
-    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1820.jpg",
-    "bounds": [
-      [
-        25.956276,
-        -31.186558
-      ],
-      [
-        83.357124,
-        179.757004
-      ]
-    ]
-  },
-  {
     "id": "1821",
     "name": "РФ — moskva kolomna kolomenskiy-uezd-1790",
     "size": "21 MB",
@@ -30510,24 +30258,6 @@
     ]
   },
   {
-    "id": "1832",
-    "name": "РФ — moskva moskovskiy-uezd-1797",
-    "size": "27 MB",
-    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/moskva_moskovskiy-uezd-1797.zip",
-    "category": "РФ — разные",
-    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1832.jpg",
-    "bounds": [
-      [
-        25.956276,
-        -31.186558
-      ],
-      [
-        83.357124,
-        179.757004
-      ]
-    ]
-  },
-  {
     "id": "1833",
     "name": "РФ — moskva moskovskiy-uezd-1900",
     "size": "16 MB",
@@ -30614,42 +30344,6 @@
       [
         56.272087,
         39.422256
-      ]
-    ]
-  },
-  {
-    "id": "1838",
-    "name": "РФ — moskva pgm-dmitrov-bogorodsk-1800",
-    "size": "27 MB",
-    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/moskva_pgm-dmitrov-bogorodsk-1800.zip",
-    "category": "РФ — разные",
-    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1838.jpg",
-    "bounds": [
-      [
-        25.956276,
-        -31.186558
-      ],
-      [
-        83.357124,
-        179.757004
-      ]
-    ]
-  },
-  {
-    "id": "1839",
-    "name": "РФ — moskva pgm-kolomna-bronitsy-1800",
-    "size": "27 MB",
-    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/moskva_pgm-kolomna-bronitsy-1800.zip",
-    "category": "РФ — разные",
-    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1839.jpg",
-    "bounds": [
-      [
-        25.956276,
-        -31.186558
-      ],
-      [
-        83.357124,
-        179.757004
       ]
     ]
   },
@@ -30780,24 +30474,6 @@
     ]
   },
   {
-    "id": "1847",
-    "name": "РФ — moskva vereya pgm",
-    "size": "27 MB",
-    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/moskva_vereya_pgm.zip",
-    "category": "РФ — разные",
-    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1847.jpg",
-    "bounds": [
-      [
-        25.956276,
-        -31.186558
-      ],
-      [
-        83.357124,
-        179.757004
-      ]
-    ]
-  },
-  {
     "id": "1848",
     "name": "РФ — moskva vereya vereyskiy-rayon-1930",
     "size": "11 MB",
@@ -30812,24 +30488,6 @@
       [
         55.696049,
         36.75816
-      ]
-    ]
-  },
-  {
-    "id": "1849",
-    "name": "РФ — moskva zvenigorod pgm",
-    "size": "27 MB",
-    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/moskva_zvenigorod_pgm.zip",
-    "category": "РФ — разные",
-    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1849.jpg",
-    "bounds": [
-      [
-        25.956276,
-        -31.186558
-      ],
-      [
-        83.357124,
-        179.757004
       ]
     ]
   },
@@ -31086,24 +30744,6 @@
     ]
   },
   {
-    "id": "1864",
-    "name": "РФ — rkka center",
-    "size": "27 MB",
-    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/rkka_center.zip",
-    "category": "РФ — разные",
-    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1864.jpg",
-    "bounds": [
-      [
-        25.956276,
-        -31.186558
-      ],
-      [
-        83.357124,
-        179.757004
-      ]
-    ]
-  },
-  {
     "id": "1865",
     "name": "РФ — rkka n-36-a",
     "size": "238 MB",
@@ -31172,24 +30812,6 @@
       [
         56.005386,
         39.011158
-      ]
-    ]
-  },
-  {
-    "id": "1869",
-    "name": "РФ — rkka o-37-v",
-    "size": "27 MB",
-    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/rkka_o-37-v.zip",
-    "category": "РФ — разные",
-    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1869.jpg",
-    "bounds": [
-      [
-        25.956276,
-        -31.186558
-      ],
-      [
-        83.357124,
-        179.757004
       ]
     ]
   },
@@ -32544,96 +32166,6 @@
     ]
   },
   {
-    "id": "1945",
-    "name": "РФ — smolensk pgm-elninskogo-uezda",
-    "size": "27 MB",
-    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/smolensk_pgm-elninskogo-uezda.zip",
-    "category": "РФ — разные",
-    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1945.jpg",
-    "bounds": [
-      [
-        25.956276,
-        -31.186558
-      ],
-      [
-        83.357124,
-        179.757004
-      ]
-    ]
-  },
-  {
-    "id": "1946",
-    "name": "РФ — smolensk pgm-krasninskogo-uezda",
-    "size": "27 MB",
-    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/smolensk_pgm-krasninskogo-uezda.zip",
-    "category": "РФ — разные",
-    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1946.jpg",
-    "bounds": [
-      [
-        25.956276,
-        -31.186558
-      ],
-      [
-        83.357124,
-        179.757004
-      ]
-    ]
-  },
-  {
-    "id": "1947",
-    "name": "РФ — smolensk pgm-roslavlskogo-uezda-1801",
-    "size": "27 MB",
-    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/smolensk_pgm-roslavlskogo-uezda-1801.zip",
-    "category": "РФ — разные",
-    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1947.jpg",
-    "bounds": [
-      [
-        25.956276,
-        -31.186558
-      ],
-      [
-        83.357124,
-        179.757004
-      ]
-    ]
-  },
-  {
-    "id": "1948",
-    "name": "РФ — smolensk pgm-roslavlskogo-uezda",
-    "size": "27 MB",
-    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/smolensk_pgm-roslavlskogo-uezda.zip",
-    "category": "РФ — разные",
-    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1948.jpg",
-    "bounds": [
-      [
-        25.956276,
-        -31.186558
-      ],
-      [
-        83.357124,
-        179.757004
-      ]
-    ]
-  },
-  {
-    "id": "1949",
-    "name": "РФ — smolensk pgm-smolenskogo-uezda",
-    "size": "27 MB",
-    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/smolensk_pgm-smolenskogo-uezda.zip",
-    "category": "РФ — разные",
-    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1949.jpg",
-    "bounds": [
-      [
-        25.956276,
-        -31.186558
-      ],
-      [
-        83.357124,
-        179.757004
-      ]
-    ]
-  },
-  {
     "id": "1950",
     "name": "РФ — smolensk plan-1882",
     "size": "5 MB",
@@ -32666,60 +32198,6 @@
       [
         54.820759,
         32.136997
-      ]
-    ]
-  },
-  {
-    "id": "1952",
-    "name": "РФ — smolensk rkka-500m",
-    "size": "27 MB",
-    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/smolensk_rkka-500m.zip",
-    "category": "РФ — разные",
-    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1952.jpg",
-    "bounds": [
-      [
-        25.956276,
-        -31.186558
-      ],
-      [
-        83.357124,
-        179.757004
-      ]
-    ]
-  },
-  {
-    "id": "1953",
-    "name": "РФ — smolensk rkka-elnya-500m",
-    "size": "27 MB",
-    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/smolensk_rkka-elnya-500m.zip",
-    "category": "РФ — разные",
-    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1953.jpg",
-    "bounds": [
-      [
-        25.956276,
-        -31.186558
-      ],
-      [
-        83.357124,
-        179.757004
-      ]
-    ]
-  },
-  {
-    "id": "1954",
-    "name": "РФ — smolensk rkka-vyazma-500m",
-    "size": "27 MB",
-    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/smolensk_rkka-vyazma-500m.zip",
-    "category": "РФ — разные",
-    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1954.jpg",
-    "bounds": [
-      [
-        25.956276,
-        -31.186558
-      ],
-      [
-        83.357124,
-        179.757004
       ]
     ]
   },
@@ -32958,24 +32436,6 @@
     ]
   },
   {
-    "id": "1968",
-    "name": "РФ — smolensk trehverstovka",
-    "size": "27 MB",
-    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/smolensk_trehverstovka.zip",
-    "category": "РФ — разные",
-    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1968.jpg",
-    "bounds": [
-      [
-        25.956276,
-        -31.186558
-      ],
-      [
-        83.357124,
-        179.757004
-      ]
-    ]
-  },
-  {
     "id": "1969",
     "name": "РФ — smolensk volosti-1924",
     "size": "2 MB",
@@ -33134,24 +32594,6 @@
       [
         59.545448,
         40.619293
-      ]
-    ]
-  },
-  {
-    "id": "1978",
-    "name": "РФ — tver pgm-belskogo-uezda",
-    "size": "27 MB",
-    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/tver_pgm-belskogo-uezda.zip",
-    "category": "РФ — разные",
-    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/1978.jpg",
-    "bounds": [
-      [
-        25.956276,
-        -31.186558
-      ],
-      [
-        83.357124,
-        179.757004
       ]
     ]
   },
