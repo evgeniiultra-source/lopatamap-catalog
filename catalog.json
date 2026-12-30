@@ -35548,5 +35548,95 @@
         90.554932
       ]
     ]
+  },
+  {
+    "id": "2112",
+    "name": "РФ — kazakhstan almaty 1967",
+    "size": "59 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/kazakhstan_almaty_1967.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2112.jpg",
+    "bounds": [
+      [
+        43.129009,
+        76.781227
+      ],
+      [
+        43.404991,
+        77.051613
+      ]
+    ]
+  },
+  {
+    "id": "2113",
+    "name": "РФ — kazakhstan almaty bse",
+    "size": "2 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/kazakhstan_almaty_bse.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2113.jpg",
+    "bounds": [
+      [
+        40.904472,
+        71.07692
+      ],
+      [
+        47.234299,
+        83.164833
+      ]
+    ]
+  },
+  {
+    "id": "2114",
+    "name": "РФ — kazakhstan almaty sputnik-1964 part1of2",
+    "size": "70 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/kazakhstan_almaty_sputnik-1964_part1of2.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2114.jpg",
+    "bounds": [
+      [
+        43.169167,
+        76.813972
+      ],
+      [
+        43.434021,
+        77.161606
+      ]
+    ]
+  },
+  {
+    "id": "2115",
+    "name": "РФ — kazakhstan almaty sputnik-1964 part2of2",
+    "size": "241 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/kazakhstan_almaty_sputnik-1964_part2of2.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2115.jpg",
+    "bounds": [
+      [
+        43.169167,
+        76.813972
+      ],
+      [
+        43.434021,
+        77.161606
+      ]
+    ]
+  },
+  {
+    "id": "2116",
+    "name": "РФ — kazakhstan taraz djambulskaya-oblast-bse",
+    "size": "3 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/kazakhstan_taraz_djambulskaya-oblast-bse.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2116.jpg",
+    "bounds": [
+      [
+        41.626087,
+        67.321426
+      ],
+      [
+        46.379543,
+        77.760986
+      ]
+    ]
   }
 ]
