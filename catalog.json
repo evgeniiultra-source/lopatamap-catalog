@@ -34972,5 +34972,581 @@
         41.484375
       ]
     ]
+  },
+  {
+    "id": "2080",
+    "name": "РФ — kazakhstan 1980",
+    "size": "68 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/kazakhstan_1980.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2080.jpg",
+    "bounds": [
+      [
+        37.928246,
+        41.898945
+      ],
+      [
+        57.880527,
+        91.889366
+      ]
+    ]
+  },
+  {
+    "id": "2081",
+    "name": "РФ — kazakhstan akmolinsk 1957",
+    "size": "22 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/kazakhstan_akmolinsk_1957.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2081.jpg",
+    "bounds": [
+      [
+        51.050037,
+        71.237534
+      ],
+      [
+        51.303577,
+        71.632263
+      ]
+    ]
+  },
+  {
+    "id": "2082",
+    "name": "РФ — kazakhstan akmolinsk akmolinskiy-rayon-1956",
+    "size": "3 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/kazakhstan_akmolinsk_akmolinskiy-rayon-1956.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2082.jpg",
+    "bounds": [
+      [
+        50.322723,
+        69.994507
+      ],
+      [
+        51.793911,
+        72.604393
+      ]
+    ]
+  },
+  {
+    "id": "2083",
+    "name": "РФ — kazakhstan akmolinsk atbasar-1927",
+    "size": "46 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/kazakhstan_akmolinsk_atbasar-1927.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2083.jpg",
+    "bounds": [
+      [
+        47.688446,
+        64.935776
+      ],
+      [
+        53.286938,
+        75.09787
+      ]
+    ]
+  },
+  {
+    "id": "2084",
+    "name": "РФ — kazakhstan akmolinsk okrest-m-42-35-1954",
+    "size": "5 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/kazakhstan_akmolinsk_okrest-m-42-35-1954.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2084.jpg",
+    "bounds": [
+      [
+        50.968258,
+        70.978714
+      ],
+      [
+        51.356766,
+        71.527977
+      ]
+    ]
+  },
+  {
+    "id": "2085",
+    "name": "РФ — kazakhstan akmolinsk tselinograd-1983",
+    "size": "92 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/kazakhstan_akmolinsk_tselinograd-1983.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2085.jpg",
+    "bounds": [
+      [
+        51.07185,
+        71.242622
+      ],
+      [
+        51.290329,
+        71.680344
+      ]
+    ]
+  },
+  {
+    "id": "2086",
+    "name": "РФ — kazakhstan almaty 1942-10km",
+    "size": "10 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/kazakhstan_almaty_1942-10km.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2086.jpg",
+    "bounds": [
+      [
+        37.883263,
+        70.848953
+      ],
+      [
+        44.512775,
+        79.087883
+      ]
+    ]
+  },
+  {
+    "id": "2087",
+    "name": "РФ — kazakhstan almaty alma-ata-1937",
+    "size": "10 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/kazakhstan_almaty_alma-ata-1937.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2087.jpg",
+    "bounds": [
+      [
+        43.22963,
+        76.861816
+      ],
+      [
+        43.295498,
+        77.007706
+      ]
+    ]
+  },
+  {
+    "id": "2088",
+    "name": "РФ — kazakhstan almaty alma-ata-1945",
+    "size": "9 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/kazakhstan_almaty_alma-ata-1945.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2088.jpg",
+    "bounds": [
+      [
+        43.222664,
+        76.878334
+      ],
+      [
+        43.2948,
+        77.00708
+      ]
+    ]
+  },
+  {
+    "id": "2089",
+    "name": "РФ — kazakhstan almaty alma-ata-selsk-1941",
+    "size": "3 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/kazakhstan_almaty_alma-ata-selsk-1941.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2089.jpg",
+    "bounds": [
+      [
+        42.703831,
+        76.645721
+      ],
+      [
+        43.658482,
+        77.46962
+      ]
+    ]
+  },
+  {
+    "id": "2090",
+    "name": "РФ — kazakhstan almaty rayon-koncessiy-4",
+    "size": "10 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/kazakhstan_almaty_rayon-koncessiy-4.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2090.jpg",
+    "bounds": [
+      [
+        38.384327,
+        66.23922
+      ],
+      [
+        49.810165,
+        87.661903
+      ]
+    ]
+  },
+  {
+    "id": "2091",
+    "name": "РФ — kazakhstan almaty semirechenskaya-oblast-1911",
+    "size": "5 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/kazakhstan_almaty_semirechenskaya-oblast-1911.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2091.jpg",
+    "bounds": [
+      [
+        39.540035,
+        71.208992
+      ],
+      [
+        49.343994,
+        83.843193
+      ]
+    ]
+  },
+  {
+    "id": "2092",
+    "name": "РФ — kazakhstan almaty vernyi-1868",
+    "size": "12 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/kazakhstan_almaty_vernyi-1868.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2092.jpg",
+    "bounds": [
+      [
+        43.07119,
+        76.698326
+      ],
+      [
+        43.510059,
+        77.282021
+      ]
+    ]
+  },
+  {
+    "id": "2093",
+    "name": "РФ — kazakhstan almaty vernyi-1898",
+    "size": "10 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/kazakhstan_almaty_vernyi-1898.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2093.jpg",
+    "bounds": [
+      [
+        43.225803,
+        76.878334
+      ],
+      [
+        43.304199,
+        76.998512
+      ]
+    ]
+  },
+  {
+    "id": "2094",
+    "name": "РФ — kazakhstan bsam",
+    "size": "21 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/kazakhstan_bsam.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2094.jpg",
+    "bounds": [
+      [
+        35.354591,
+        40.775883
+      ],
+      [
+        60.470135,
+        92.405731
+      ]
+    ]
+  },
+  {
+    "id": "2095",
+    "name": "РФ — kazakhstan karaganda-bse",
+    "size": "3 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/kazakhstan_karaganda-bse.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2095.jpg",
+    "bounds": [
+      [
+        44.636036,
+        60.692757
+      ],
+      [
+        52.622795,
+        79.367661
+      ]
+    ]
+  },
+  {
+    "id": "2096",
+    "name": "РФ — kazakhstan karaganda karagandinskaya-obl-1978",
+    "size": "9 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/kazakhstan_karaganda_karagandinskaya-obl-1978.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2096.jpg",
+    "bounds": [
+      [
+        47.953884,
+        69.526176
+      ],
+      [
+        51.854382,
+        78.31588
+      ]
+    ]
+  },
+  {
+    "id": "2097",
+    "name": "РФ — kazakhstan kazakhskaya-ssr-bse",
+    "size": "7 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/kazakhstan_kazakhskaya-ssr-bse.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2097.jpg",
+    "bounds": [
+      [
+        33.110779,
+        38.67033
+      ],
+      [
+        59.675224,
+        93.615387
+      ]
+    ]
+  },
+  {
+    "id": "2098",
+    "name": "РФ — kazakhstan kokchetavskaya-oblast-bse",
+    "size": "1 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/kazakhstan_kokchetavskaya-oblast-bse.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2098.jpg",
+    "bounds": [
+      [
+        50.417446,
+        64.549454
+      ],
+      [
+        55.078873,
+        75.53846
+      ]
+    ]
+  },
+  {
+    "id": "2099",
+    "name": "РФ — kazakhstan semirechenskaya-oblast 1908",
+    "size": "23 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/kazakhstan_semirechenskaya-oblast_1908.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2099.jpg",
+    "bounds": [
+      [
+        39.229904,
+        70.928986
+      ],
+      [
+        47.987553,
+        84.112343
+      ]
+    ]
+  },
+  {
+    "id": "2100",
+    "name": "РФ — kazakhstan semirechenskaya-oblast 1912",
+    "size": "6 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/kazakhstan_semirechenskaya-oblast_1912.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2100.jpg",
+    "bounds": [
+      [
+        39.716331,
+        71.159554
+      ],
+      [
+        49.13356,
+        83.793755
+      ]
+    ]
+  },
+  {
+    "id": "2101",
+    "name": "РФ — kazakhstan semirechenskaya-oblast 1914",
+    "size": "6 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/kazakhstan_semirechenskaya-oblast_1914.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2101.jpg",
+    "bounds": [
+      [
+        39.269367,
+        71.418015
+      ],
+      [
+        49.475216,
+        84.05191
+      ]
+    ]
+  },
+  {
+    "id": "2102",
+    "name": "РФ — kazakhstan semirechenskaya-oblast vernenskiy-uezd-1909",
+    "size": "1 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/kazakhstan_semirechenskaya-oblast_vernenskiy-uezd-1909.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2102.jpg",
+    "bounds": [
+      [
+        41.349312,
+        74.816582
+      ],
+      [
+        45.35548,
+        81.955521
+      ]
+    ]
+  },
+  {
+    "id": "2103",
+    "name": "РФ — kazakhstan semirechenskaya-oblast volosti-1893",
+    "size": "5 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/kazakhstan_semirechenskaya-oblast_volosti-1893.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2103.jpg",
+    "bounds": [
+      [
+        40.206711,
+        68.113525
+      ],
+      [
+        48.828159,
+        85.691917
+      ]
+    ]
+  },
+  {
+    "id": "2104",
+    "name": "РФ — kazakhstan syr-darya rayon-1912",
+    "size": "15 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/kazakhstan_syr-darya_rayon-1912.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2104.jpg",
+    "bounds": [
+      [
+        32.940655,
+        54.992741
+      ],
+      [
+        51.157837,
+        76.966454
+      ]
+    ]
+  },
+  {
+    "id": "2105",
+    "name": "РФ — kazakhstan topo part1of2",
+    "size": "179 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/kazakhstan_topo_part1of2.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2105.jpg",
+    "bounds": [
+      [
+        39.548058,
+        44.85305
+      ],
+      [
+        56.163563,
+        90.170959
+      ]
+    ]
+  },
+  {
+    "id": "2106",
+    "name": "РФ — kazakhstan topo part2of2",
+    "size": "471 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/kazakhstan_topo_part2of2.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2106.jpg",
+    "bounds": [
+      [
+        39.548058,
+        44.85305
+      ],
+      [
+        56.163563,
+        90.170959
+      ]
+    ]
+  },
+  {
+    "id": "2107",
+    "name": "РФ — kazakhstan turist-1988",
+    "size": "15 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/kazakhstan_turist-1988.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2107.jpg",
+    "bounds": [
+      [
+        37.439117,
+        41.990112
+      ],
+      [
+        56.660507,
+        91.422554
+      ]
+    ]
+  },
+  {
+    "id": "2108",
+    "name": "РФ — kazakhstan turkestan-1885",
+    "size": "50 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/kazakhstan_turkestan-1885.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2108.jpg",
+    "bounds": [
+      [
+        27.194969,
+        46.700615
+      ],
+      [
+        48.297752,
+        87.350899
+      ]
+    ]
+  },
+  {
+    "id": "2109",
+    "name": "РФ — kazakhstan turkestan-1893",
+    "size": "96 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/kazakhstan_turkestan-1893.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2109.jpg",
+    "bounds": [
+      [
+        33.137779,
+        47.822803
+      ],
+      [
+        50.260429,
+        82.16346
+      ]
+    ]
+  },
+  {
+    "id": "2110",
+    "name": "РФ — kazakhstan turkestanskiy-kray-geology-1881",
+    "size": "78 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/kazakhstan_turkestanskiy-kray-geology-1881.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2110.jpg",
+    "bounds": [
+      [
+        35.444958,
+        56.596252
+      ],
+      [
+        49.571499,
+        85.710114
+      ]
+    ]
+  },
+  {
+    "id": "2111",
+    "name": "РФ — kazakhstan ussr-srednyaya-azia-1943",
+    "size": "96 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/kazakhstan_ussr-srednyaya-azia-1943.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2111.jpg",
+    "bounds": [
+      [
+        34.822247,
+        61.990387
+      ],
+      [
+        48.531933,
+        90.554932
+      ]
+    ]
   }
 ]
