@@ -35638,5 +35638,23 @@
         77.760986
       ]
     ]
+  },
+  {
+    "id": "2117",
+    "name": "РФ — kazakhstan almaty alma-ata-1974-tourist",
+    "size": "18 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/kazakhstan_almaty_alma-ata-1974-tourist.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2117.jpg",
+    "bounds": [
+      [
+        43.210106,
+        76.874054
+      ],
+      [
+        43.304199,
+        76.998512
+      ]
+    ]
   }
 ]
