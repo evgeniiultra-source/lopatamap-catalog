@@ -44062,5 +44062,365 @@
         43.95068
       ]
     ]
+  },
+  {
+    "id": "2616",
+    "name": "РФ — komi ustsysolsk-okruga-1794",
+    "size": "25 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/komi_ustsysolsk-okruga-1794.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2616.jpg",
+    "bounds": [
+      [
+        58.273335,
+        43.794014
+      ],
+      [
+        65.607582,
+        66.040649
+      ]
+    ]
+  },
+  {
+    "id": "2617",
+    "name": "РФ — krym kerch-rkka-250m",
+    "size": "37 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/krym_kerch-rkka-250m.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2617.jpg",
+    "bounds": [
+      [
+        44.997868,
+        34.988754
+      ],
+      [
+        45.507122,
+        36.756851
+      ]
+    ]
+  },
+  {
+    "id": "2618",
+    "name": "РФ — krym kerch-taman-1943-nem",
+    "size": "28 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/krym_kerch-taman-1943-nem.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2618.jpg",
+    "bounds": [
+      [
+        44.935032,
+        35.964691
+      ],
+      [
+        45.541477,
+        37.029011
+      ]
+    ]
+  },
+  {
+    "id": "2619",
+    "name": "РФ — krym rkka-northern-crimea",
+    "size": "119 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/krym_rkka-northern-crimea.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2619.jpg",
+    "bounds": [
+      [
+        45.823402,
+        33.614475
+      ],
+      [
+        46.259735,
+        35.004936
+      ]
+    ]
+  },
+  {
+    "id": "2620",
+    "name": "РФ — krym tarkhankut-rkka-1941",
+    "size": "7 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/krym_tarkhankut-rkka-1941.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2620.jpg",
+    "bounds": [
+      [
+        45.301414,
+        32.452759
+      ],
+      [
+        45.55529,
+        32.778942
+      ]
+    ]
+  },
+  {
+    "id": "2621",
+    "name": "РФ — smolensk 1855-pochva",
+    "size": "1 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/smolensk_1855-pochva.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2621.jpg",
+    "bounds": [
+      [
+        52.946537,
+        30.347412
+      ],
+      [
+        56.742302,
+        36.384399
+      ]
+    ]
+  },
+  {
+    "id": "2622",
+    "name": "РФ — smolensk gzhatskiy-uezd-1801",
+    "size": "12 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/smolensk_gzhatskiy-uezd-1801.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2622.jpg",
+    "bounds": [
+      [
+        54.963074,
+        33.841038
+      ],
+      [
+        56.16935,
+        36.793697
+      ]
+    ]
+  },
+  {
+    "id": "2623",
+    "name": "РФ — smolensk rkka-2km",
+    "size": "26 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/smolensk_rkka-2km.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2623.jpg",
+    "bounds": [
+      [
+        54.649342,
+        30.705065
+      ],
+      [
+        56.019051,
+        33.039829
+      ]
+    ]
+  },
+  {
+    "id": "2624",
+    "name": "РФ — smolensk uezd-1801",
+    "size": "11 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/smolensk_uezd-1801.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2624.jpg",
+    "bounds": [
+      [
+        54.058815,
+        30.926706
+      ],
+      [
+        55.252735,
+        33.810333
+      ]
+    ]
+  },
+  {
+    "id": "2625",
+    "name": "РФ — smolensk verstovka-1868",
+    "size": "31 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/smolensk_verstovka-1868.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2625.jpg",
+    "bounds": [
+      [
+        54.635162,
+        31.195707
+      ],
+      [
+        54.962433,
+        32.191387
+      ]
+    ]
+  },
+  {
+    "id": "2626",
+    "name": "РФ — smolensk verstovka",
+    "size": "146 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/smolensk_verstovka.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2626.jpg",
+    "bounds": [
+      [
+        53.659885,
+        32.30143
+      ],
+      [
+        54.09605,
+        33.382889
+      ]
+    ]
+  },
+  {
+    "id": "2627",
+    "name": "РФ — stavropol eparhiya",
+    "size": "24 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/stavropol_eparhiya.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2627.jpg",
+    "bounds": [
+      [
+        42.982422,
+        36.154991
+      ],
+      [
+        46.88232,
+        46.179859
+      ]
+    ]
+  },
+  {
+    "id": "2628",
+    "name": "РФ — stavropol mineralvodskiy-rayon-1932",
+    "size": "4 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/stavropol_mineralvodskiy-rayon-1932.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2628.jpg",
+    "bounds": [
+      [
+        43.998257,
+        42.765862
+      ],
+      [
+        44.541023,
+        43.280903
+      ]
+    ]
+  },
+  {
+    "id": "2629",
+    "name": "РФ — stavropol nikiforaki",
+    "size": "24 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/stavropol_nikiforaki.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2629.jpg",
+    "bounds": [
+      [
+        43.685913,
+        39.809105
+      ],
+      [
+        47.165565,
+        46.813122
+      ]
+    ]
+  },
+  {
+    "id": "2630",
+    "name": "РФ — stavropol terskiy-okrug-1928",
+    "size": "26 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/stavropol_terskiy-okrug-1928.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2630.jpg",
+    "bounds": [
+      [
+        43.400192,
+        42.021091
+      ],
+      [
+        45.611137,
+        46.141109
+      ]
+    ]
+  },
+  {
+    "id": "2631",
+    "name": "РФ — tambov kirsanovskiy-uezd-1787",
+    "size": "6 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/tambov_kirsanovskiy-uezd-1787.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2631.jpg",
+    "bounds": [
+      [
+        51.991737,
+        41.742706
+      ],
+      [
+        53.28635,
+        43.390491
+      ]
+    ]
+  },
+  {
+    "id": "2632",
+    "name": "РФ — tambov kozlovskiy-uezd-1787",
+    "size": "8 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/tambov_kozlovskiy-uezd-1787.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2632.jpg",
+    "bounds": [
+      [
+        52.102238,
+        39.767422
+      ],
+      [
+        53.639156,
+        41.621181
+      ]
+    ]
+  },
+  {
+    "id": "2633",
+    "name": "РФ — tambov morshanskiy-uezd-1787",
+    "size": "6 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/tambov_morshanskiy-uezd-1787.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2633.jpg",
+    "bounds": [
+      [
+        52.846245,
+        40.865761
+      ],
+      [
+        53.913677,
+        42.99435
+      ]
+    ]
+  },
+  {
+    "id": "2634",
+    "name": "РФ — tambov tambovskiy-uezd-1787",
+    "size": "10 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/tambov_tambovskiy-uezd-1787.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2634.jpg",
+    "bounds": [
+      [
+        51.709171,
+        40.522449
+      ],
+      [
+        53.259808,
+        42.376686
+      ]
+    ]
+  },
+  {
+    "id": "2635",
+    "name": "РФ — tambov tambovskoe-nam-1787",
+    "size": "11 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/tambov_tambovskoe-nam-1787.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2635.jpg",
+    "bounds": [
+      [
+        49.417488,
+        36.905495
+      ],
+      [
+        55.913689,
+        45.419849
+      ]
+    ]
   }
 ]
