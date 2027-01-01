@@ -44422,5 +44422,2795 @@
         45.419849
       ]
     ]
+  },
+  {
+    "id": "2636",
+    "name": "РФ — america usa 1875",
+    "size": "121 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/america_usa_1875.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2636.jpg",
+    "bounds": [
+      [
+        23.709503,
+        -130.579529
+      ],
+      [
+        51.834595,
+        -64.112862
+      ]
+    ]
+  },
+  {
+    "id": "2637",
+    "name": "РФ — asia uzbekistan pochva-1960",
+    "size": "9 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/asia_uzbekistan_pochva-1960.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2637.jpg",
+    "bounds": [
+      [
+        35.897392,
+        54.563313
+      ],
+      [
+        46.252045,
+        74.337814
+      ]
+    ]
+  },
+  {
+    "id": "2638",
+    "name": "РФ — asia uzbekistan tashkent golodnaya-step-1910",
+    "size": "6 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/asia_uzbekistan_tashkent_golodnaya-step-1910.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2638.jpg",
+    "bounds": [
+      [
+        39.186554,
+        67.443527
+      ],
+      [
+        41.806641,
+        69.915207
+      ]
+    ]
+  },
+  {
+    "id": "2639",
+    "name": "РФ — asia uzbekistan tashkentskaya-oblast-1939",
+    "size": "7 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/asia_uzbekistan_tashkentskaya-oblast-1939.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2639.jpg",
+    "bounds": [
+      [
+        39.583126,
+        68.29351
+      ],
+      [
+        41.778294,
+        71.039818
+      ]
+    ]
+  },
+  {
+    "id": "2640",
+    "name": "РФ — asia uzbekistan tashkentskiy-uezd-1902",
+    "size": "8 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/asia_uzbekistan_tashkentskiy-uezd-1902.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2640.jpg",
+    "bounds": [
+      [
+        40.5984,
+        68.348953
+      ],
+      [
+        41.842575,
+        70.27137
+      ]
+    ]
+  },
+  {
+    "id": "2641",
+    "name": "РФ — asia uzbekistan uzbekskaya-ssr-1938",
+    "size": "18 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/asia_uzbekistan_uzbekskaya-ssr-1938.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2641.jpg",
+    "bounds": [
+      [
+        35.356903,
+        53.236454
+      ],
+      [
+        47.30724,
+        76.856926
+      ]
+    ]
+  },
+  {
+    "id": "2642",
+    "name": "РФ — belarus borisovskiy-uezd-1847",
+    "size": "16 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/belarus_borisovskiy-uezd-1847.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2642.jpg",
+    "bounds": [
+      [
+        53.774811,
+        27.326954
+      ],
+      [
+        55.291843,
+        29.799055
+      ]
+    ]
+  },
+  {
+    "id": "2643",
+    "name": "РФ — belarus brest 1823",
+    "size": "101 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/belarus_brest_1823.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2643.jpg",
+    "bounds": [
+      [
+        51.964359,
+        23.45907
+      ],
+      [
+        52.204971,
+        23.896765
+      ]
+    ]
+  },
+  {
+    "id": "2644",
+    "name": "РФ — belarus brest litovsk-1915",
+    "size": "23 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/belarus_brest_litovsk-1915.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2644.jpg",
+    "bounds": [
+      [
+        51.848598,
+        23.333618
+      ],
+      [
+        52.271828,
+        23.985979
+      ]
+    ]
+  },
+  {
+    "id": "2645",
+    "name": "РФ — belarus brest nad-bugom-1925-pl-south",
+    "size": "26 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/belarus_brest_nad-bugom-1925-pl-south.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2645.jpg",
+    "bounds": [
+      [
+        51.898781,
+        23.692877
+      ],
+      [
+        52.094807,
+        24.044792
+      ]
+    ]
+  },
+  {
+    "id": "2646",
+    "name": "РФ — belarus brest nad-bugom-1925-pl",
+    "size": "42 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/belarus_brest_nad-bugom-1925-pl.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2646.jpg",
+    "bounds": [
+      [
+        51.979412,
+        23.395021
+      ],
+      [
+        52.259457,
+        23.892817
+      ]
+    ]
+  },
+  {
+    "id": "2647",
+    "name": "РФ — belarus brest rkka",
+    "size": "8 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/belarus_brest_rkka.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2647.jpg",
+    "bounds": [
+      [
+        51.976791,
+        23.475285
+      ],
+      [
+        52.188297,
+        23.767059
+      ]
+    ]
+  },
+  {
+    "id": "2648",
+    "name": "РФ — belarus dvuhverstka-sever part1of2",
+    "size": "85 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/belarus_dvuhverstka-sever_part1of2.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2648.jpg",
+    "bounds": [
+      [
+        54.230995,
+        25.356958
+      ],
+      [
+        56.250973,
+        30.335192
+      ]
+    ]
+  },
+  {
+    "id": "2649",
+    "name": "РФ — belarus dvuhverstka-sever part2of2",
+    "size": "254 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/belarus_dvuhverstka-sever_part2of2.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2649.jpg",
+    "bounds": [
+      [
+        54.230995,
+        25.356958
+      ],
+      [
+        56.250973,
+        30.335192
+      ]
+    ]
+  },
+  {
+    "id": "2650",
+    "name": "РФ — belarus fitingof-minskaya-guberniya part1of2",
+    "size": "139 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/belarus_fitingof-minskaya-guberniya_part1of2.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2650.jpg",
+    "bounds": [
+      [
+        50.979816,
+        24.46353
+      ],
+      [
+        55.912376,
+        31.2957
+      ]
+    ]
+  },
+  {
+    "id": "2651",
+    "name": "РФ — belarus fitingof-minskaya-guberniya part2of2",
+    "size": "457 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/belarus_fitingof-minskaya-guberniya_part2of2.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2651.jpg",
+    "bounds": [
+      [
+        50.979816,
+        24.46353
+      ],
+      [
+        55.912376,
+        31.2957
+      ]
+    ]
+  },
+  {
+    "id": "2652",
+    "name": "РФ — belarus grodno 1953",
+    "size": "112 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/belarus_grodno_1953.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2652.jpg",
+    "bounds": [
+      [
+        53.579121,
+        23.64646
+      ],
+      [
+        53.805817,
+        24.01123
+      ]
+    ]
+  },
+  {
+    "id": "2653",
+    "name": "РФ — belarus grodno guberniya-pochva-1883",
+    "size": "4 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/belarus_grodno_guberniya-pochva-1883.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2653.jpg",
+    "bounds": [
+      [
+        51.086823,
+        21.832476
+      ],
+      [
+        54.416878,
+        26.501202
+      ]
+    ]
+  },
+  {
+    "id": "2654",
+    "name": "РФ — belarus grodno rkka-250m",
+    "size": "127 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/belarus_grodno_rkka-250m.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2654.jpg",
+    "bounds": [
+      [
+        53.318741,
+        23.544979
+      ],
+      [
+        53.931004,
+        24.042774
+      ]
+    ]
+  },
+  {
+    "id": "2655",
+    "name": "РФ — belarus minsk 1800-2004",
+    "size": "1 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/belarus_minsk_1800-2004.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2655.jpg",
+    "bounds": [
+      [
+        53.815975,
+        27.385265
+      ],
+      [
+        53.998318,
+        27.728437
+      ]
+    ]
+  },
+  {
+    "id": "2656",
+    "name": "РФ — belarus minsk 1941-aerophoto",
+    "size": "2 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/belarus_minsk_1941-aerophoto.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2656.jpg",
+    "bounds": [
+      [
+        53.892391,
+        27.539444
+      ],
+      [
+        53.91267,
+        27.573778
+      ]
+    ]
+  },
+  {
+    "id": "2657",
+    "name": "РФ — belarus minsk 1941-juli-aero",
+    "size": "4 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/belarus_minsk_1941-juli-aero.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2657.jpg",
+    "bounds": [
+      [
+        53.889183,
+        27.533491
+      ],
+      [
+        53.913265,
+        27.578552
+      ]
+    ]
+  },
+  {
+    "id": "2658",
+    "name": "РФ — belarus minsk minskaya-guberniya-1848",
+    "size": "35 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/belarus_minsk_minskaya-guberniya-1848.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2658.jpg",
+    "bounds": [
+      [
+        50.95541,
+        24.218628
+      ],
+      [
+        55.483353,
+        31.084818
+      ]
+    ]
+  },
+  {
+    "id": "2659",
+    "name": "РФ — belarus minsk rkka-250m part1of2",
+    "size": "169 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/belarus_minsk_rkka-250m_part1of2.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2659.jpg",
+    "bounds": [
+      [
+        53.304451,
+        26.861603
+      ],
+      [
+        54.675022,
+        28.260628
+      ]
+    ]
+  },
+  {
+    "id": "2660",
+    "name": "РФ — belarus minsk rkka-250m part2of2",
+    "size": "511 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/belarus_minsk_rkka-250m_part2of2.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2660.jpg",
+    "bounds": [
+      [
+        53.304451,
+        26.861603
+      ],
+      [
+        54.675022,
+        28.260628
+      ]
+    ]
+  },
+  {
+    "id": "2661",
+    "name": "РФ — belarus mogilev 1944",
+    "size": "11 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/belarus_mogilev_1944.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2661.jpg",
+    "bounds": [
+      [
+        53.807743,
+        30.108789
+      ],
+      [
+        54.010414,
+        30.555044
+      ]
+    ]
+  },
+  {
+    "id": "2662",
+    "name": "РФ — belarus molodechno 1954",
+    "size": "6 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/belarus_molodechno_1954.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2662.jpg",
+    "bounds": [
+      [
+        54.294647,
+        26.797916
+      ],
+      [
+        54.315041,
+        26.892328
+      ]
+    ]
+  },
+  {
+    "id": "2663",
+    "name": "РФ — belarus neman-1902",
+    "size": "7 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/belarus_neman-1902.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2663.jpg",
+    "bounds": [
+      [
+        52.35899,
+        20.840691
+      ],
+      [
+        56.364525,
+        28.531488
+      ]
+    ]
+  },
+  {
+    "id": "2664",
+    "name": "РФ — belarus pochva-1948",
+    "size": "27 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/belarus_pochva-1948.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2664.jpg",
+    "bounds": [
+      [
+        50.447422,
+        21.995945
+      ],
+      [
+        56.496922,
+        35.730412
+      ]
+    ]
+  },
+  {
+    "id": "2665",
+    "name": "РФ — belarus rkka part1of2",
+    "size": "160 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/belarus_rkka_part1of2.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2665.jpg",
+    "bounds": [
+      [
+        50.65881,
+        17.972534
+      ],
+      [
+        56.680275,
+        32.117416
+      ]
+    ]
+  },
+  {
+    "id": "2666",
+    "name": "РФ — belarus rkka part2of2",
+    "size": "463 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/belarus_rkka_part2of2.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2666.jpg",
+    "bounds": [
+      [
+        50.65881,
+        17.972534
+      ],
+      [
+        56.680275,
+        32.117416
+      ]
+    ]
+  },
+  {
+    "id": "2667",
+    "name": "РФ — belarus verstovka centr part1of2",
+    "size": "400 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/belarus_verstovka_centr_part1of2.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2667.jpg",
+    "bounds": [
+      [
+        52.478622,
+        23.244507
+      ],
+      [
+        54.375046,
+        30.385517
+      ]
+    ]
+  },
+  {
+    "id": "2668",
+    "name": "РФ — belarus verstovka centr part2of2",
+    "size": "1146 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/belarus_verstovka_centr_part2of2.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2668.jpg",
+    "bounds": [
+      [
+        52.478622,
+        23.244507
+      ],
+      [
+        54.375046,
+        30.385517
+      ]
+    ]
+  },
+  {
+    "id": "2669",
+    "name": "РФ — belarus verstovka sever part1of2",
+    "size": "212 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/belarus_verstovka_sever_part1of2.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2669.jpg",
+    "bounds": [
+      [
+        54.330276,
+        25.662031
+      ],
+      [
+        56.173275,
+        30.331186
+      ]
+    ]
+  },
+  {
+    "id": "2670",
+    "name": "РФ — belarus verstovka sever part2of2",
+    "size": "599 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/belarus_verstovka_sever_part2of2.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2670.jpg",
+    "bounds": [
+      [
+        54.330276,
+        25.662031
+      ],
+      [
+        56.173275,
+        30.331186
+      ]
+    ]
+  },
+  {
+    "id": "2671",
+    "name": "РФ — belarus verstovka ug part1of2",
+    "size": "119 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/belarus_verstovka_ug_part1of2.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2671.jpg",
+    "bounds": [
+      [
+        51.323135,
+        23.232147
+      ],
+      [
+        52.512001,
+        27.592354
+      ]
+    ]
+  },
+  {
+    "id": "2672",
+    "name": "РФ — belarus verstovka ug part2of2",
+    "size": "358 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/belarus_verstovka_ug_part2of2.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2672.jpg",
+    "bounds": [
+      [
+        51.323135,
+        23.232147
+      ],
+      [
+        52.512001,
+        27.592354
+      ]
+    ]
+  },
+  {
+    "id": "2673",
+    "name": "РФ — belarus zapad part1of2",
+    "size": "186 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/belarus_zapad_part1of2.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2673.jpg",
+    "bounds": [
+      [
+        51.492928,
+        22.80327
+      ],
+      [
+        56.005001,
+        28.365263
+      ]
+    ]
+  },
+  {
+    "id": "2674",
+    "name": "РФ — belarus zapad part2of2",
+    "size": "531 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/belarus_zapad_part2of2.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2674.jpg",
+    "bounds": [
+      [
+        51.492928,
+        22.80327
+      ],
+      [
+        56.005001,
+        28.365263
+      ]
+    ]
+  },
+  {
+    "id": "2675",
+    "name": "РФ — chelyabinsk 1928-okrug",
+    "size": "35 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/chelyabinsk_1928-okrug.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2675.jpg",
+    "bounds": [
+      [
+        54.009544,
+        60.028625
+      ],
+      [
+        56.021156,
+        64.629089
+      ]
+    ]
+  },
+  {
+    "id": "2676",
+    "name": "РФ — chelyabinsk 1954",
+    "size": "43 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/chelyabinsk_1954.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2676.jpg",
+    "bounds": [
+      [
+        55.075195,
+        60.989902
+      ],
+      [
+        55.256992,
+        61.633877
+      ]
+    ]
+  },
+  {
+    "id": "2677",
+    "name": "РФ — chelyabinsk geologiya-urala-1884",
+    "size": "46 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/chelyabinsk_geologiya-urala-1884.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2677.jpg",
+    "bounds": [
+      [
+        52.142353,
+        57.217899
+      ],
+      [
+        59.183029,
+        65.457771
+      ]
+    ]
+  },
+  {
+    "id": "2678",
+    "name": "РФ — chelyabinsk orenburg-chelyaba-gold",
+    "size": "66 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/chelyabinsk_orenburg-chelyaba-gold.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2678.jpg",
+    "bounds": [
+      [
+        51.121964,
+        57.948841
+      ],
+      [
+        55.633072,
+        63.167549
+      ]
+    ]
+  },
+  {
+    "id": "2679",
+    "name": "РФ — chelyabinsk troitskiy-uezd-1855",
+    "size": "9 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/chelyabinsk_troitskiy-uezd-1855.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2679.jpg",
+    "bounds": [
+      [
+        53.825672,
+        56.922047
+      ],
+      [
+        56.345539,
+        62.827015
+      ]
+    ]
+  },
+  {
+    "id": "2680",
+    "name": "РФ — chelyabinsk uezd-1803",
+    "size": "14 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/chelyabinsk_uezd-1803.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2680.jpg",
+    "bounds": [
+      [
+        53.781776,
+        60.052525
+      ],
+      [
+        56.074577,
+        65.957085
+      ]
+    ]
+  },
+  {
+    "id": "2681",
+    "name": "РФ — chelyabinsk usa",
+    "size": "9 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/chelyabinsk_usa.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2681.jpg",
+    "bounds": [
+      [
+        53.979771,
+        59.960178
+      ],
+      [
+        56.413616,
+        62.019913
+      ]
+    ]
+  },
+  {
+    "id": "2682",
+    "name": "РФ — chelyabinsk zlatoustovskiy-okrug-1876",
+    "size": "12 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/chelyabinsk_zlatoustovskiy-okrug-1876.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2682.jpg",
+    "bounds": [
+      [
+        54.507133,
+        58.321659
+      ],
+      [
+        55.649593,
+        60.793701
+      ]
+    ]
+  },
+  {
+    "id": "2683",
+    "name": "РФ — chelyabinsk zlatoustovskiy-uezd-1910",
+    "size": "7 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/chelyabinsk_zlatoustovskiy-uezd-1910.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2683.jpg",
+    "bounds": [
+      [
+        54.168476,
+        56.658428
+      ],
+      [
+        56.439606,
+        60.777893
+      ]
+    ]
+  },
+  {
+    "id": "2684",
+    "name": "РФ — chita chitinskaya-oblast-1948",
+    "size": "31 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/chita_chitinskaya-oblast-1948.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2684.jpg",
+    "bounds": [
+      [
+        47.67802,
+        102.934692
+      ],
+      [
+        59.645706,
+        136.444351
+      ]
+    ]
+  },
+  {
+    "id": "2685",
+    "name": "РФ — chita rkka-zabaykalie-n",
+    "size": "183 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/chita_rkka-zabaykalie-n.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2685.jpg",
+    "bounds": [
+      [
+        51.933727,
+        112.990562
+      ],
+      [
+        54.348278,
+        117.007378
+      ]
+    ]
+  },
+  {
+    "id": "2686",
+    "name": "РФ — chita srednyaya-sibir-1920",
+    "size": "19 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/chita_srednyaya-sibir-1920.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2686.jpg",
+    "bounds": [
+      [
+        49.716366,
+        108.201775
+      ],
+      [
+        53.476574,
+        115.206009
+      ]
+    ]
+  },
+  {
+    "id": "2687",
+    "name": "РФ — chuvashiya 1912",
+    "size": "7 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/chuvashiya_1912.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2687.jpg",
+    "bounds": [
+      [
+        55.665104,
+        46.944351
+      ],
+      [
+        56.509865,
+        48.661331
+      ]
+    ]
+  },
+  {
+    "id": "2688",
+    "name": "РФ — chuvashiya 1926",
+    "size": "33 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/chuvashiya_1926.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2688.jpg",
+    "bounds": [
+      [
+        54.477154,
+        45.648815
+      ],
+      [
+        56.693443,
+        48.669937
+      ]
+    ]
+  },
+  {
+    "id": "2689",
+    "name": "РФ — chuvashiya 1936-topo-1km",
+    "size": "122 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/chuvashiya_1936-topo-1km.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2689.jpg",
+    "bounds": [
+      [
+        54.629135,
+        45.889713
+      ],
+      [
+        56.363457,
+        48.567635
+      ]
+    ]
+  },
+  {
+    "id": "2690",
+    "name": "РФ — chuvashiya 1936-topo",
+    "size": "30 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/chuvashiya_1936-topo.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2690.jpg",
+    "bounds": [
+      [
+        54.489693,
+        45.684135
+      ],
+      [
+        56.439781,
+        48.636627
+      ]
+    ]
+  },
+  {
+    "id": "2691",
+    "name": "РФ — chuvashiya alatyr-pochva-1930",
+    "size": "18 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/chuvashiya_alatyr-pochva-1930.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2691.jpg",
+    "bounds": [
+      [
+        54.315758,
+        45.742352
+      ],
+      [
+        55.463455,
+        48.557678
+      ]
+    ]
+  },
+  {
+    "id": "2692",
+    "name": "РФ — chuvashiya civilskiy-uezd",
+    "size": "9 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/chuvashiya_civilskiy-uezd.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2692.jpg",
+    "bounds": [
+      [
+        55.041481,
+        46.865772
+      ],
+      [
+        56.053642,
+        48.376244
+      ]
+    ]
+  },
+  {
+    "id": "2693",
+    "name": "РФ — chuvashiya karachkino-1919",
+    "size": "7 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/chuvashiya_karachkino-1919.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2693.jpg",
+    "bounds": [
+      [
+        55.978394,
+        46.295536
+      ],
+      [
+        56.180027,
+        46.604549
+      ]
+    ]
+  },
+  {
+    "id": "2694",
+    "name": "РФ — chuvashiya pochva-1929",
+    "size": "7 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/chuvashiya_pochva-1929.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2694.jpg",
+    "bounds": [
+      [
+        54.357452,
+        45.701477
+      ],
+      [
+        56.466625,
+        48.585842
+      ]
+    ]
+  },
+  {
+    "id": "2695",
+    "name": "РФ — chuvashiya yadrinskiy-uezd",
+    "size": "21 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/chuvashiya_yadrinskiy-uezd.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2695.jpg",
+    "bounds": [
+      [
+        55.170689,
+        46.036427
+      ],
+      [
+        56.064396,
+        47.409676
+      ]
+    ]
+  },
+  {
+    "id": "2696",
+    "name": "РФ — europe austria wien-1945",
+    "size": "14 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/europe_austria_wien-1945.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2696.jpg",
+    "bounds": [
+      [
+        48.10017,
+        16.25066
+      ],
+      [
+        48.295246,
+        16.499554
+      ]
+    ]
+  },
+  {
+    "id": "2697",
+    "name": "РФ — europe berlin 1945-rkka",
+    "size": "131 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/europe_berlin_1945-rkka.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2697.jpg",
+    "bounds": [
+      [
+        52.401169,
+        13.15404
+      ],
+      [
+        52.60545,
+        13.578881
+      ]
+    ]
+  },
+  {
+    "id": "2698",
+    "name": "РФ — europe estonia topo-2km-1938",
+    "size": "196 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/europe_estonia_topo-2km-1938.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2698.jpg",
+    "bounds": [
+      [
+        56.899948,
+        20.922066
+      ],
+      [
+        60.062016,
+        31.771036
+      ]
+    ]
+  },
+  {
+    "id": "2699",
+    "name": "РФ — europe germany 1807",
+    "size": "16 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/europe_germany_1807.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2699.jpg",
+    "bounds": [
+      [
+        46.030468,
+        1.708983
+      ],
+      [
+        56.023075,
+        22.035635
+      ]
+    ]
+  },
+  {
+    "id": "2700",
+    "name": "РФ — europe latvia 1940",
+    "size": "97 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/europe_latvia_1940.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2700.jpg",
+    "bounds": [
+      [
+        55.599079,
+        20.738232
+      ],
+      [
+        58.226845,
+        28.291487
+      ]
+    ]
+  },
+  {
+    "id": "2701",
+    "name": "РФ — europe latvia 1947 center part1of2",
+    "size": "182 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/europe_latvia_1947_center_part1of2.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2701.jpg",
+    "bounds": [
+      [
+        56.664585,
+        22.996309
+      ],
+      [
+        57.836765,
+        25.004547
+      ]
+    ]
+  },
+  {
+    "id": "2702",
+    "name": "РФ — europe latvia 1947 center part2of2",
+    "size": "491 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/europe_latvia_1947_center_part2of2.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2702.jpg",
+    "bounds": [
+      [
+        56.664585,
+        22.996309
+      ],
+      [
+        57.836765,
+        25.004547
+      ]
+    ]
+  },
+  {
+    "id": "2703",
+    "name": "РФ — europe latvia deutsche-heereskarte",
+    "size": "282 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/europe_latvia_deutsche-heereskarte.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2703.jpg",
+    "bounds": [
+      [
+        55.989033,
+        20.945068
+      ],
+      [
+        58.011845,
+        28.017509
+      ]
+    ]
+  },
+  {
+    "id": "2704",
+    "name": "РФ — europe latvia dvuhverstka part1of2",
+    "size": "103 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/europe_latvia_dvuhverstka_part1of2.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2704.jpg",
+    "bounds": [
+      [
+        55.485474,
+        20.842131
+      ],
+      [
+        58.011787,
+        28.566624
+      ]
+    ]
+  },
+  {
+    "id": "2705",
+    "name": "РФ — europe latvia dvuhverstka part2of2",
+    "size": "371 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/europe_latvia_dvuhverstka_part2of2.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2705.jpg",
+    "bounds": [
+      [
+        55.485474,
+        20.842131
+      ],
+      [
+        58.011787,
+        28.566624
+      ]
+    ]
+  },
+  {
+    "id": "2706",
+    "name": "РФ — europe latvia latvijas-kartes-75k part1of2",
+    "size": "120 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/europe_latvia_latvijas-kartes-75k_part1of2.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2706.jpg",
+    "bounds": [
+      [
+        55.482651,
+        20.934771
+      ],
+      [
+        58.281578,
+        28.522146
+      ]
+    ]
+  },
+  {
+    "id": "2707",
+    "name": "РФ — europe latvia latvijas-kartes-75k part2of2",
+    "size": "363 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/europe_latvia_latvijas-kartes-75k_part2of2.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2707.jpg",
+    "bounds": [
+      [
+        55.482651,
+        20.934771
+      ],
+      [
+        58.281578,
+        28.522146
+      ]
+    ]
+  },
+  {
+    "id": "2708",
+    "name": "РФ — europe latvia osteuropa-250 part1of2",
+    "size": "230 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/europe_latvia_osteuropa-250_part1of2.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2708.jpg",
+    "bounds": [
+      [
+        55.743324,
+        20.859081
+      ],
+      [
+        58.107986,
+        26.729668
+      ]
+    ]
+  },
+  {
+    "id": "2709",
+    "name": "РФ — europe latvia osteuropa-250 part2of2",
+    "size": "646 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/europe_latvia_osteuropa-250_part2of2.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2709.jpg",
+    "bounds": [
+      [
+        55.743324,
+        20.859081
+      ],
+      [
+        58.107986,
+        26.729668
+      ]
+    ]
+  },
+  {
+    "id": "2710",
+    "name": "РФ — europe moldova topo-wwii-1km part1of2",
+    "size": "81 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/europe_moldova_topo-wwii-1km_part1of2.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2710.jpg",
+    "bounds": [
+      [
+        44.769657,
+        26.524624
+      ],
+      [
+        48.617832,
+        30.644617
+      ]
+    ]
+  },
+  {
+    "id": "2711",
+    "name": "РФ — europe moldova topo-wwii-1km part2of2",
+    "size": "233 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/europe_moldova_topo-wwii-1km_part2of2.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2711.jpg",
+    "bounds": [
+      [
+        44.769657,
+        26.524624
+      ],
+      [
+        48.617832,
+        30.644617
+      ]
+    ]
+  },
+  {
+    "id": "2712",
+    "name": "РФ — europe moldova trehverstovka",
+    "size": "238 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/europe_moldova_trehverstovka.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2712.jpg",
+    "bounds": [
+      [
+        45.004593,
+        26.258661
+      ],
+      [
+        48.904449,
+        30.378479
+      ]
+    ]
+  },
+  {
+    "id": "2713",
+    "name": "РФ — habarovsk amur-1864",
+    "size": "21 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/habarovsk_amur-1864.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2713.jpg",
+    "bounds": [
+      [
+        52.718586,
+        140.194931
+      ],
+      [
+        53.308689,
+        141.430893
+      ]
+    ]
+  },
+  {
+    "id": "2714",
+    "name": "РФ — kalmykiya 1864",
+    "size": "9 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/kalmykiya_1864.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2714.jpg",
+    "bounds": [
+      [
+        44.439903,
+        42.828358
+      ],
+      [
+        49.151581,
+        49.69413
+      ]
+    ]
+  },
+  {
+    "id": "2715",
+    "name": "РФ — kalmykiya 1868",
+    "size": "8 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/kalmykiya_1868.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2715.jpg",
+    "bounds": [
+      [
+        44.502796,
+        42.778946
+      ],
+      [
+        49.029266,
+        49.643936
+      ]
+    ]
+  },
+  {
+    "id": "2716",
+    "name": "РФ — kazakhstan petropavlovsk petropavlovskiy-okrug-1929",
+    "size": "16 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/kazakhstan_petropavlovsk_petropavlovskiy-okrug-1929.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2716.jpg",
+    "bounds": [
+      [
+        51.402004,
+        64.120476
+      ],
+      [
+        55.962063,
+        74.831825
+      ]
+    ]
+  },
+  {
+    "id": "2717",
+    "name": "РФ — kazakhstan pochva-1946",
+    "size": "55 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/kazakhstan_pochva-1946.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2717.jpg",
+    "bounds": [
+      [
+        36.936153,
+        41.807747
+      ],
+      [
+        56.912376,
+        92.343315
+      ]
+    ]
+  },
+  {
+    "id": "2718",
+    "name": "РФ — kazakhstan taldykorgan 1945",
+    "size": "42 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/kazakhstan_taldykorgan_1945.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2718.jpg",
+    "bounds": [
+      [
+        43.255596,
+        75.595253
+      ],
+      [
+        47.788967,
+        83.285645
+      ]
+    ]
+  },
+  {
+    "id": "2719",
+    "name": "РФ — rkka n-35-b",
+    "size": "253 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/rkka_n-35-b.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2719.jpg",
+    "bounds": [
+      [
+        53.966305,
+        26.966354
+      ],
+      [
+        56.037888,
+        30.021973
+      ]
+    ]
+  },
+  {
+    "id": "2720",
+    "name": "РФ — rkka n-35-g",
+    "size": "242 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/rkka_n-35-g.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2720.jpg",
+    "bounds": [
+      [
+        51.953461,
+        26.971504
+      ],
+      [
+        54.02467,
+        30.027122
+      ]
+    ]
+  },
+  {
+    "id": "2721",
+    "name": "РФ — rkka n-35-v",
+    "size": "229 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/rkka_n-35-v.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2721.jpg",
+    "bounds": [
+      [
+        51.964172,
+        23.973564
+      ],
+      [
+        54.034878,
+        27.029182
+      ]
+    ]
+  },
+  {
+    "id": "2722",
+    "name": "РФ — rkka pribaltika part1of2",
+    "size": "80 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/rkka_pribaltika_part1of2.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2722.jpg",
+    "bounds": [
+      [
+        53.877041,
+        20.865774
+      ],
+      [
+        60.048969,
+        28.350157
+      ]
+    ]
+  },
+  {
+    "id": "2723",
+    "name": "РФ — rkka pribaltika part2of2",
+    "size": "246 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/rkka_pribaltika_part2of2.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2723.jpg",
+    "bounds": [
+      [
+        53.877041,
+        20.865774
+      ],
+      [
+        60.048969,
+        28.350157
+      ]
+    ]
+  },
+  {
+    "id": "2724",
+    "name": "РФ — sakhalin 1945-ug-jp-2km",
+    "size": "30 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/sakhalin_1945-ug-jp-2km.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2724.jpg",
+    "bounds": [
+      [
+        44.648872,
+        140.876419
+      ],
+      [
+        48.710278,
+        143.828613
+      ]
+    ]
+  },
+  {
+    "id": "2725",
+    "name": "РФ — sakhalin rkka-kurily",
+    "size": "27 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/sakhalin_rkka-kurily.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2725.jpg",
+    "bounds": [
+      [
+        42.750526,
+        143.7789
+      ],
+      [
+        52.37812,
+        162.181274
+      ]
+    ]
+  },
+  {
+    "id": "2726",
+    "name": "РФ — sakhalin toyohara-1908",
+    "size": "53 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/sakhalin_toyohara-1908.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2726.jpg",
+    "bounds": [
+      [
+        46.909489,
+        142.681824
+      ],
+      [
+        47.016747,
+        142.81488
+      ]
+    ]
+  },
+  {
+    "id": "2727",
+    "name": "РФ — tambov 1881-kozlovskiy-uezd",
+    "size": "10 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/tambov_1881-kozlovskiy-uezd.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2727.jpg",
+    "bounds": [
+      [
+        52.127178,
+        39.85268
+      ],
+      [
+        53.663563,
+        41.50103
+      ]
+    ]
+  },
+  {
+    "id": "2728",
+    "name": "РФ — tambov 1886-kirsanovskiy-uezd",
+    "size": "9 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/tambov_1886-kirsanovskiy-uezd.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2728.jpg",
+    "bounds": [
+      [
+        51.901867,
+        41.661053
+      ],
+      [
+        53.363899,
+        43.516712
+      ]
+    ]
+  },
+  {
+    "id": "2729",
+    "name": "РФ — tambov 1899-tambov-uezd",
+    "size": "4 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/tambov_1899-tambov-uezd.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2729.jpg",
+    "bounds": [
+      [
+        51.722828,
+        40.461872
+      ],
+      [
+        53.230953,
+        42.383793
+      ]
+    ]
+  },
+  {
+    "id": "2730",
+    "name": "РФ — tambov 1911-guberniya",
+    "size": "10 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/tambov_1911-guberniya.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2730.jpg",
+    "bounds": [
+      [
+        50.938438,
+        37.719856
+      ],
+      [
+        55.389606,
+        44.036804
+      ]
+    ]
+  },
+  {
+    "id": "2731",
+    "name": "РФ — tambov mende part1of2",
+    "size": "222 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/tambov_mende_part1of2.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2731.jpg",
+    "bounds": [
+      [
+        51.248077,
+        38.412796
+      ],
+      [
+        55.171745,
+        43.665558
+      ]
+    ]
+  },
+  {
+    "id": "2732",
+    "name": "РФ — tambov mende part2of2",
+    "size": "632 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/tambov_mende_part2of2.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2732.jpg",
+    "bounds": [
+      [
+        51.248077,
+        38.412796
+      ],
+      [
+        55.171745,
+        43.665558
+      ]
+    ]
+  },
+  {
+    "id": "2733",
+    "name": "РФ — tambov morshanskiy-uezd-1882",
+    "size": "9 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/tambov_morshanskiy-uezd-1882.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2733.jpg",
+    "bounds": [
+      [
+        52.936375,
+        40.882915
+      ],
+      [
+        53.879868,
+        43.286396
+      ]
+    ]
+  },
+  {
+    "id": "2734",
+    "name": "РФ — tambov tambovsky-uezd",
+    "size": "11 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/tambov_tambovsky-uezd.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2734.jpg",
+    "bounds": [
+      [
+        51.710453,
+        40.220425
+      ],
+      [
+        53.425457,
+        42.691936
+      ]
+    ]
+  },
+  {
+    "id": "2735",
+    "name": "РФ — tomsk 10verst",
+    "size": "85 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/tomsk_10verst.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2735.jpg",
+    "bounds": [
+      [
+        52.031769,
+        74.752121
+      ],
+      [
+        60.87923,
+        90.407555
+      ]
+    ]
+  },
+  {
+    "id": "2736",
+    "name": "РФ — tomsk 1914-guberniya",
+    "size": "20 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/tomsk_1914-guberniya.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2736.jpg",
+    "bounds": [
+      [
+        46.708496,
+        70.940048
+      ],
+      [
+        61.904057,
+        92.908012
+      ]
+    ]
+  },
+  {
+    "id": "2737",
+    "name": "РФ — tomsk chulumskaya-r-1948",
+    "size": "14 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/tomsk_chulumskaya-r-1948.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2737.jpg",
+    "bounds": [
+      [
+        57.26569,
+        85.924469
+      ],
+      [
+        58.075012,
+        89.083084
+      ]
+    ]
+  },
+  {
+    "id": "2738",
+    "name": "РФ — tomsk kozhevnikovo-1949",
+    "size": "6 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/tomsk_kozhevnikovo-1949.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2738.jpg",
+    "bounds": [
+      [
+        55.941475,
+        82.953987
+      ],
+      [
+        56.742199,
+        84.052887
+      ]
+    ]
+  },
+  {
+    "id": "2739",
+    "name": "РФ — tomsk oblast-1945",
+    "size": "46 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/tomsk_oblast-1945.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2739.jpg",
+    "bounds": [
+      [
+        54.522705,
+        72.824234
+      ],
+      [
+        61.755714,
+        91.774323
+      ]
+    ]
+  },
+  {
+    "id": "2740",
+    "name": "РФ — tomsk rkka-250m",
+    "size": "12 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/tomsk_rkka-250m.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2740.jpg",
+    "bounds": [
+      [
+        56.375477,
+        84.896866
+      ],
+      [
+        56.518089,
+        85.137192
+      ]
+    ]
+  },
+  {
+    "id": "2741",
+    "name": "РФ — tomsk rkka-500m",
+    "size": "12 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/tomsk_rkka-500m.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2741.jpg",
+    "bounds": [
+      [
+        56.317356,
+        84.869965
+      ],
+      [
+        56.555096,
+        85.264748
+      ]
+    ]
+  },
+  {
+    "id": "2742",
+    "name": "РФ — tomsk tomskiy-rayon-1934",
+    "size": "18 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/tomsk_tomskiy-rayon-1934.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2742.jpg",
+    "bounds": [
+      [
+        55.953224,
+        83.819771
+      ],
+      [
+        57.129047,
+        86.772057
+      ]
+    ]
+  },
+  {
+    "id": "2743",
+    "name": "РФ — tomsk usa",
+    "size": "5 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/tomsk_usa.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2743.jpg",
+    "bounds": [
+      [
+        55.954563,
+        83.972527
+      ],
+      [
+        57.01836,
+        86.032967
+      ]
+    ]
+  },
+  {
+    "id": "2744",
+    "name": "РФ — tula 1858-belevskiy-uezd",
+    "size": "42 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/tula_1858-belevskiy-uezd.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2744.jpg",
+    "bounds": [
+      [
+        53.394737,
+        35.768467
+      ],
+      [
+        54.046455,
+        37.090481
+      ]
+    ]
+  },
+  {
+    "id": "2745",
+    "name": "РФ — tula alexinskiy-uezd-1846",
+    "size": "44 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/tula_alexinskiy-uezd-1846.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2745.jpg",
+    "bounds": [
+      [
+        54.159565,
+        36.760315
+      ],
+      [
+        54.937878,
+        37.893242
+      ]
+    ]
+  },
+  {
+    "id": "2746",
+    "name": "РФ — tula krapivenskiy-uezd",
+    "size": "3 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/tula_krapivenskiy-uezd.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2746.jpg",
+    "bounds": [
+      [
+        53.517319,
+        36.936615
+      ],
+      [
+        54.167145,
+        37.967442
+      ]
+    ]
+  },
+  {
+    "id": "2747",
+    "name": "РФ — tula mecha-vyazovnya",
+    "size": "7 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/tula_mecha-vyazovnya.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2747.jpg",
+    "bounds": [
+      [
+        52.701752,
+        37.331806
+      ],
+      [
+        53.650364,
+        39.254005
+      ]
+    ]
+  },
+  {
+    "id": "2748",
+    "name": "РФ — tula pgm",
+    "size": "100 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/tula_pgm.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2748.jpg",
+    "bounds": [
+      [
+        52.68174,
+        35.963779
+      ],
+      [
+        54.896996,
+        39.156731
+      ]
+    ]
+  },
+  {
+    "id": "2749",
+    "name": "РФ — tula tulskaya-guberniya-1833",
+    "size": "54 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/tula_tulskaya-guberniya-1833.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2749.jpg",
+    "bounds": [
+      [
+        52.126774,
+        34.941566
+      ],
+      [
+        55.497147,
+        40.228756
+      ]
+    ]
+  },
+  {
+    "id": "2750",
+    "name": "РФ — tula tulskaya-obl-1944",
+    "size": "17 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/tula_tulskaya-obl-1944.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2750.jpg",
+    "bounds": [
+      [
+        52.688606,
+        34.93745
+      ],
+      [
+        55.19923,
+        39.469288
+      ]
+    ]
+  },
+  {
+    "id": "2751",
+    "name": "РФ — tula venyov venyovskiy-uezd-xix",
+    "size": "9 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/tula_venyov_venyovskiy-uezd-xix.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2751.jpg",
+    "bounds": [
+      [
+        53.864662,
+        37.748535
+      ],
+      [
+        54.827377,
+        38.98447
+      ]
+    ]
+  },
+  {
+    "id": "2752",
+    "name": "РФ — tumen yalutorovsk uezd-1784",
+    "size": "13 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/tumen_yalutorovsk_uezd-1784.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2752.jpg",
+    "bounds": [
+      [
+        55.15773,
+        64.023643
+      ],
+      [
+        57.59491,
+        70.34108
+      ]
+    ]
+  },
+  {
+    "id": "2753",
+    "name": "РФ — tver 1879",
+    "size": "139 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/tver_1879.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2753.jpg",
+    "bounds": [
+      [
+        55.68111,
+        31.38533
+      ],
+      [
+        58.87714,
+        38.526436
+      ]
+    ]
+  },
+  {
+    "id": "2754",
+    "name": "РФ — tver 1892-uezd",
+    "size": "8 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/tver_1892-uezd.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2754.jpg",
+    "bounds": [
+      [
+        56.290112,
+        35.081402
+      ],
+      [
+        57.307434,
+        36.7295
+      ]
+    ]
+  },
+  {
+    "id": "2755",
+    "name": "РФ — tver 1932",
+    "size": "7 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/tver_1932.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2755.jpg",
+    "bounds": [
+      [
+        56.535797,
+        35.07637
+      ],
+      [
+        57.361362,
+        36.861675
+      ]
+    ]
+  },
+  {
+    "id": "2756",
+    "name": "РФ — tver kalininskaya-oblast-1937",
+    "size": "57 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/tver_kalininskaya-oblast-1937.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2756.jpg",
+    "bounds": [
+      [
+        55.239674,
+        26.481575
+      ],
+      [
+        59.325096,
+        39.253376
+      ]
+    ]
+  },
+  {
+    "id": "2757",
+    "name": "РФ — tver kashin kashinskiy-uezd-1892",
+    "size": "10 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/tver_kashin_kashinskiy-uezd-1892.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2757.jpg",
+    "bounds": [
+      [
+        56.861095,
+        36.477688
+      ],
+      [
+        58.118099,
+        38.331444
+      ]
+    ]
+  },
+  {
+    "id": "2758",
+    "name": "РФ — tver kashinskiy-rayon-1932",
+    "size": "13 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/tver_kashinskiy-rayon-1932.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2758.jpg",
+    "bounds": [
+      [
+        57.080902,
+        36.670868
+      ],
+      [
+        57.692688,
+        38.250103
+      ]
+    ]
+  },
+  {
+    "id": "2759",
+    "name": "РФ — tver kimrskiy-rayon-1932",
+    "size": "21 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/tver_kimrskiy-rayon-1932.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2759.jpg",
+    "bounds": [
+      [
+        56.626747,
+        36.474258
+      ],
+      [
+        57.41338,
+        37.881557
+      ]
+    ]
+  },
+  {
+    "id": "2760",
+    "name": "РФ — tver korcheva-pochva",
+    "size": "31 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/tver_korcheva-pochva.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2760.jpg",
+    "bounds": [
+      [
+        56.427204,
+        35.865162
+      ],
+      [
+        57.366554,
+        37.719021
+      ]
+    ]
+  },
+  {
+    "id": "2761",
+    "name": "РФ — tver korcheva-uezd",
+    "size": "6 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/tver_korcheva-uezd.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2761.jpg",
+    "bounds": [
+      [
+        56.46603,
+        35.984085
+      ],
+      [
+        57.404411,
+        37.631691
+      ]
+    ]
+  },
+  {
+    "id": "2762",
+    "name": "РФ — tver mende",
+    "size": "226 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/tver_mende.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2762.jpg",
+    "bounds": [
+      [
+        55.848103,
+        31.717213
+      ],
+      [
+        58.976807,
+        38.377415
+      ]
+    ]
+  },
+  {
+    "id": "2763",
+    "name": "РФ — tver o-36-xii-ost-1940",
+    "size": "25 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/tver_o-36-xii-ost-1940.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2763.jpg",
+    "bounds": [
+      [
+        57.259644,
+        34.922417
+      ],
+      [
+        58.050907,
+        36.192585
+      ]
+    ]
+  },
+  {
+    "id": "2764",
+    "name": "РФ — tver ostashkov ostashkovskiy-uezd-1895",
+    "size": "20 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/tver_ostashkov_ostashkovskiy-uezd-1895.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2764.jpg",
+    "bounds": [
+      [
+        56.283527,
+        31.627186
+      ],
+      [
+        57.633739,
+        34.305019
+      ]
+    ]
+  },
+  {
+    "id": "2765",
+    "name": "РФ — tver spirovskiy-rayon-1931",
+    "size": "5 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/tver_spirovskiy-rayon-1931.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2765.jpg",
+    "bounds": [
+      [
+        57.12941,
+        34.423962
+      ],
+      [
+        57.794258,
+        35.934429
+      ]
+    ]
+  },
+  {
+    "id": "2766",
+    "name": "РФ — tver toropetskiy-uezd-1898",
+    "size": "25 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/tver_toropetskiy-uezd-1898.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2766.jpg",
+    "bounds": [
+      [
+        55.90818,
+        30.614309
+      ],
+      [
+        56.841614,
+        32.433926
+      ]
+    ]
+  },
+  {
+    "id": "2767",
+    "name": "РФ — tver verhovia-volgi-3",
+    "size": "9 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/tver_verhovia-volgi-3.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2767.jpg",
+    "bounds": [
+      [
+        56.363152,
+        32.351772
+      ],
+      [
+        57.005623,
+        33.278843
+      ]
+    ]
+  },
+  {
+    "id": "2768",
+    "name": "РФ — tver vsnh-o-36-120-b",
+    "size": "8 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/tver_vsnh-o-36-120-b.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2768.jpg",
+    "bounds": [
+      [
+        56.786339,
+        35.695793
+      ],
+      [
+        57.039886,
+        36.056309
+      ]
+    ]
+  },
+  {
+    "id": "2769",
+    "name": "РФ — tver zavidovo-1931",
+    "size": "9 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/tver_zavidovo-1931.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2769.jpg",
+    "bounds": [
+      [
+        56.361065,
+        35.855633
+      ],
+      [
+        56.872078,
+        36.919949
+      ]
+    ]
+  },
+  {
+    "id": "2770",
+    "name": "РФ — ufa 1919",
+    "size": "6 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/ufa_1919.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2770.jpg",
+    "bounds": [
+      [
+        54.654137,
+        55.812595
+      ],
+      [
+        54.842857,
+        56.087254
+      ]
+    ]
+  },
+  {
+    "id": "2771",
+    "name": "РФ — ufa bashkiria-1928",
+    "size": "21 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/ufa_bashkiria-1928.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2771.jpg",
+    "bounds": [
+      [
+        50.159729,
+        52.025379
+      ],
+      [
+        58.039349,
+        63.560265
+      ]
+    ]
+  },
+  {
+    "id": "2772",
+    "name": "РФ — ufa bashkiriya-1944",
+    "size": "69 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/ufa_bashkiriya-1944.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2772.jpg",
+    "bounds": [
+      [
+        51.300117,
+        52.583916
+      ],
+      [
+        56.78595,
+        60.685925
+      ]
+    ]
+  },
+  {
+    "id": "2773",
+    "name": "РФ — ufa belebeevskiy-uezd-ufimskoy",
+    "size": "8 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/ufa_belebeevskiy-uezd-ufimskoy.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2773.jpg",
+    "bounds": [
+      [
+        53.019787,
+        52.374454
+      ],
+      [
+        55.588894,
+        56.21973
+      ]
+    ]
+  },
+  {
+    "id": "2774",
+    "name": "РФ — ufa birskiy-kanton-1926",
+    "size": "35 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/ufa_birskiy-kanton-1926.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2774.jpg",
+    "bounds": [
+      [
+        54.872288,
+        53.279747
+      ],
+      [
+        56.84166,
+        57.880211
+      ]
+    ]
+  },
+  {
+    "id": "2775",
+    "name": "РФ — ufa n-40-02-birsk-1946",
+    "size": "7 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/ufa_n-40-02-birsk-1946.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2775.jpg",
+    "bounds": [
+      [
+        55.274567,
+        54.92548
+      ],
+      [
+        56.050957,
+        56.093063
+      ]
+    ]
+  },
+  {
+    "id": "2776",
+    "name": "РФ — ufa okruga-2km1945",
+    "size": "21 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/ufa_okruga-2km1945.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2776.jpg",
+    "bounds": [
+      [
+        53.924484,
+        54.934078
+      ],
+      [
+        55.397079,
+        57.062832
+      ]
+    ]
+  },
+  {
+    "id": "2777",
+    "name": "РФ — ufa rkka-chekmagush-1946",
+    "size": "6 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/ufa_rkka-chekmagush-1946.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2777.jpg",
+    "bounds": [
+      [
+        54.626644,
+        53.948505
+      ],
+      [
+        55.37656,
+        55.047031
+      ]
+    ]
+  },
+  {
+    "id": "2778",
+    "name": "РФ — ufa tamyan-katayskiy-kanton-1926",
+    "size": "19 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/ufa_tamyan-katayskiy-kanton-1926.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2778.jpg",
+    "bounds": [
+      [
+        52.917492,
+        56.817005
+      ],
+      [
+        55.218693,
+        60.112953
+      ]
+    ]
+  },
+  {
+    "id": "2779",
+    "name": "РФ — ufa ufimskaya-guberniya-1901",
+    "size": "42 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/ufa_ufimskaya-guberniya-1901.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2779.jpg",
+    "bounds": [
+      [
+        52.44445,
+        50.780273
+      ],
+      [
+        56.820599,
+        60.80537
+      ]
+    ]
+  },
+  {
+    "id": "2780",
+    "name": "РФ — ufa zilairskiy-kanton-1926",
+    "size": "30 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/ufa_zilairskiy-kanton-1926.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2780.jpg",
+    "bounds": [
+      [
+        51.183186,
+        55.608994
+      ],
+      [
+        53.740612,
+        59.38517
+      ]
+    ]
+  },
+  {
+    "id": "2781",
+    "name": "РФ — ulyanovsk lesa-1925",
+    "size": "53 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/ulyanovsk_lesa-1925.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2781.jpg",
+    "bounds": [
+      [
+        52.271236,
+        44.835197
+      ],
+      [
+        55.90152,
+        49.779282
+      ]
+    ]
+  },
+  {
+    "id": "2782",
+    "name": "РФ — ulyanovsk melekesskiy-rayon-1932",
+    "size": "11 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/ulyanovsk_melekesskiy-rayon-1932.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2782.jpg",
+    "bounds": [
+      [
+        53.498955,
+        48.497253
+      ],
+      [
+        55.026039,
+        50.557339
+      ]
+    ]
+  },
+  {
+    "id": "2783",
+    "name": "РФ — ulyanovsk sengileevskiy-uezd-1893",
+    "size": "12 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/ulyanovsk_sengileevskiy-uezd-1893.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2783.jpg",
+    "bounds": [
+      [
+        53.150154,
+        46.884991
+      ],
+      [
+        54.290596,
+        49.562824
+      ]
+    ]
+  },
+  {
+    "id": "2784",
+    "name": "РФ — ulyanovsk simbirskaya-mende",
+    "size": "159 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/ulyanovsk_simbirskaya-mende.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2784.jpg",
+    "bounds": [
+      [
+        52.765594,
+        45.373619
+      ],
+      [
+        55.951996,
+        50.213493
+      ]
+    ]
+  },
+  {
+    "id": "2785",
+    "name": "РФ — ulyanovsk simbirskiy-uezd-1897",
+    "size": "5 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/ulyanovsk_simbirskiy-uezd-1897.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2785.jpg",
+    "bounds": [
+      [
+        53.623825,
+        46.569702
+      ],
+      [
+        55.381855,
+        49.179234
+      ]
+    ]
+  },
+  {
+    "id": "2786",
+    "name": "РФ — ulyanovsk ulyanovsk-okrest-1950",
+    "size": "5 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/ulyanovsk_ulyanovsk-okrest-1950.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2786.jpg",
+    "bounds": [
+      [
+        53.992718,
+        47.984203
+      ],
+      [
+        54.67498,
+        49.014423
+      ]
+    ]
+  },
+  {
+    "id": "2787",
+    "name": "РФ — yaroslavl 1885-rostov",
+    "size": "3 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/yaroslavl_1885-rostov.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2787.jpg",
+    "bounds": [
+      [
+        56.745121,
+        38.619579
+      ],
+      [
+        57.455624,
+        40.19936
+      ]
+    ]
+  },
+  {
+    "id": "2788",
+    "name": "РФ — yaroslavl mende",
+    "size": "139 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/yaroslavl_mende.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2788.jpg",
+    "bounds": [
+      [
+        56.717258,
+        37.33564
+      ],
+      [
+        59.039127,
+        41.215267
+      ]
+    ]
+  },
+  {
+    "id": "2789",
+    "name": "РФ — yaroslavl mologa pochva",
+    "size": "11 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/yaroslavl_mologa_pochva.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2789.jpg",
+    "bounds": [
+      [
+        57.745804,
+        37.200062
+      ],
+      [
+        58.835293,
+        38.91737
+      ]
+    ]
+  },
+  {
+    "id": "2790",
+    "name": "РФ — yaroslavl volgostroy-rybinsk",
+    "size": "11 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/yaroslavl_volgostroy-rybinsk.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2790.jpg",
+    "bounds": [
+      [
+        57.990086,
+        38.606495
+      ],
+      [
+        58.176483,
+        38.932629
+      ]
+    ]
   }
 ]
