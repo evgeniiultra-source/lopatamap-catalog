@@ -47212,5 +47212,401 @@
         38.932629
       ]
     ]
+  },
+  {
+    "id": "2791",
+    "name": "РФ — Reihe XIV Blatt 5 Oschmiana 1915 loc",
+    "size": "18 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/Reihe_XIV_Blatt_5_Oschmiana_1915_loc.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2791.jpg",
+    "bounds": [
+      [
+        53.852527,
+        25.664062
+      ],
+      [
+        54.673831,
+        27.246094
+      ]
+    ]
+  },
+  {
+    "id": "2792",
+    "name": "РФ — Reihe XIV Blatt 6 Radoschkowitschi 1915 loc",
+    "size": "16 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/Reihe_XIV_Blatt_6_Radoschkowitschi_1915_loc.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2792.jpg",
+    "bounds": [
+      [
+        53.956086,
+        26.71875
+      ],
+      [
+        54.673831,
+        28.300781
+      ]
+    ]
+  },
+  {
+    "id": "2793",
+    "name": "РФ — Reihe XIV Blatt 7 Borissow 1915 loc",
+    "size": "16 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/Reihe_XIV_Blatt_7_Borissow_1915_loc.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2793.jpg",
+    "bounds": [
+      [
+        53.956086,
+        27.949219
+      ],
+      [
+        54.673831,
+        29.355469
+      ]
+    ]
+  },
+  {
+    "id": "2794",
+    "name": "РФ — Reihe XIV Blatt 8 Kopyss 1915 uw",
+    "size": "17 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/Reihe_XIV_Blatt_8_Kopyss_1915_uw.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2794.jpg",
+    "bounds": [
+      [
+        53.956086,
+        29.003906
+      ],
+      [
+        54.673831,
+        30.585938
+      ]
+    ]
+  },
+  {
+    "id": "2795",
+    "name": "РФ — Reihe XIV Blatt 9 Orscha 1915 loc",
+    "size": "16 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/Reihe_XIV_Blatt_9_Orscha_1915_loc.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2795.jpg",
+    "bounds": [
+      [
+        53.956086,
+        30.058594
+      ],
+      [
+        54.673831,
+        31.640625
+      ]
+    ]
+  },
+  {
+    "id": "2796",
+    "name": "РФ — Reihe XVII Blatt 5 Klezk 1915 loc",
+    "size": "15 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/Reihe_XVII_Blatt_5_Klezk_1915_loc.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2796.jpg",
+    "bounds": [
+      [
+        52.48278,
+        25.839844
+      ],
+      [
+        53.225768,
+        27.246094
+      ]
+    ]
+  },
+  {
+    "id": "2797",
+    "name": "РФ — Reihe XVII Blatt 6 Sluzk 1915 loc",
+    "size": "14 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/Reihe_XVII_Blatt_6_Sluzk_1915_loc.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2797.jpg",
+    "bounds": [
+      [
+        52.48278,
+        26.894531
+      ],
+      [
+        53.225768,
+        28.300781
+      ]
+    ]
+  },
+  {
+    "id": "2798",
+    "name": "РФ — Reihe XVII Blatt 7 Glussk 1915 loc",
+    "size": "14 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/Reihe_XVII_Blatt_7_Glussk_1915_loc.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2798.jpg",
+    "bounds": [
+      [
+        52.48278,
+        27.949219
+      ],
+      [
+        53.225768,
+        29.53125
+      ]
+    ]
+  },
+  {
+    "id": "2799",
+    "name": "РФ — Reihe XVII Blatt 8 Bobrujssk 1915 loc",
+    "size": "15 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/Reihe_XVII_Blatt_8_Bobrujssk_1915_loc.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2799.jpg",
+    "bounds": [
+      [
+        52.48278,
+        29.003906
+      ],
+      [
+        53.225768,
+        30.585938
+      ]
+    ]
+  },
+  {
+    "id": "2800",
+    "name": "РФ — Reihe XVI Blatt 5 Mir 1915 loc",
+    "size": "15 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/Reihe_XVI_Blatt_5_Mir_1915_loc.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2800.jpg",
+    "bounds": [
+      [
+        52.908902,
+        25.664062
+      ],
+      [
+        53.644638,
+        27.246094
+      ]
+    ]
+  },
+  {
+    "id": "2801",
+    "name": "РФ — Reihe XVI Blatt 6 Kopyl 1915 loc",
+    "size": "14 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/Reihe_XVI_Blatt_6_Kopyl_1915_loc.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2801.jpg",
+    "bounds": [
+      [
+        53.014783,
+        26.894531
+      ],
+      [
+        53.748711,
+        28.300781
+      ]
+    ]
+  },
+  {
+    "id": "2802",
+    "name": "РФ — Reihe XVI Blatt 7 Puchowitschi 1915 loc",
+    "size": "15 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/Reihe_XVI_Blatt_7_Puchowitschi_1915_loc.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2802.jpg",
+    "bounds": [
+      [
+        53.014783,
+        27.949219
+      ],
+      [
+        53.748711,
+        29.53125
+      ]
+    ]
+  },
+  {
+    "id": "2803",
+    "name": "РФ — Reihe XVI Blatt 8 Sztary Bychow 1915 loc",
+    "size": "14 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/Reihe_XVI_Blatt_8_Sztary_Bychow_1915_loc.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2803.jpg",
+    "bounds": [
+      [
+        53.014783,
+        29.003906
+      ],
+      [
+        53.748711,
+        30.585938
+      ]
+    ]
+  },
+  {
+    "id": "2804",
+    "name": "РФ — Reihe XVI Blatt 9 Tscherikow 1915 loc",
+    "size": "14 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/Reihe_XVI_Blatt_9_Tscherikow_1915_loc.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2804.jpg",
+    "bounds": [
+      [
+        53.014783,
+        30.234375
+      ],
+      [
+        53.748711,
+        31.640625
+      ]
+    ]
+  },
+  {
+    "id": "2805",
+    "name": "РФ — Reihe XV Blatt 12 Shisdra 1915 loc",
+    "size": "15 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/Reihe_XV_Blatt_12_Shisdra_1915_loc.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2805.jpg",
+    "bounds": [
+      [
+        53.435719,
+        33.574219
+      ],
+      [
+        54.162434,
+        35.15625
+      ]
+    ]
+  },
+  {
+    "id": "2806",
+    "name": "РФ — Reihe XV Blatt 5 Iwenez 1915 loc",
+    "size": "15 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/Reihe_XV_Blatt_5_Iwenez_1915_loc.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2806.jpg",
+    "bounds": [
+      [
+        53.435719,
+        25.664062
+      ],
+      [
+        54.162434,
+        27.246094
+      ]
+    ]
+  },
+  {
+    "id": "2807",
+    "name": "РФ — Reihe XV Blatt 6 Minsk 1915 loc",
+    "size": "14 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/Reihe_XV_Blatt_6_Minsk_1915_loc.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2807.jpg",
+    "bounds": [
+      [
+        53.435719,
+        26.71875
+      ],
+      [
+        54.162434,
+        28.300781
+      ]
+    ]
+  },
+  {
+    "id": "2808",
+    "name": "РФ — Reihe XV Blatt 7 Igumjen Archiwm WIG 1915 loc",
+    "size": "14 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/Reihe_XV_Blatt_7_Igumjen_Archiwm_WIG_1915_loc.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2808.jpg",
+    "bounds": [
+      [
+        53.435719,
+        27.949219
+      ],
+      [
+        54.162434,
+        29.355469
+      ]
+    ]
+  },
+  {
+    "id": "2809",
+    "name": "РФ — Reihe XV Blatt 8 Bjelynytschi 1915 loc",
+    "size": "16 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/Reihe_XV_Blatt_8_Bjelynytschi_1915_loc.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2809.jpg",
+    "bounds": [
+      [
+        53.435719,
+        29.003906
+      ],
+      [
+        54.162434,
+        30.585938
+      ]
+    ]
+  },
+  {
+    "id": "2810",
+    "name": "РФ — Reihe XV Blatt 9 Mohilew 1915 loc",
+    "size": "16 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/Reihe_XV_Blatt_9_Mohilew_1915_loc.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2810.jpg",
+    "bounds": [
+      [
+        53.435719,
+        30.058594
+      ],
+      [
+        54.162434,
+        31.640625
+      ]
+    ]
+  },
+  {
+    "id": "2811",
+    "name": "РФ — ger3v-xii-7-polotsk-1915",
+    "size": "16 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/ger3v-xii-7-polotsk-1915.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2811.jpg",
+    "bounds": [
+      [
+        54.876607,
+        27.773438
+      ],
+      [
+        55.578345,
+        29.355469
+      ]
+    ]
+  },
+  {
+    "id": "2812",
+    "name": "РФ — ger3v-xiii-5-swir-1915",
+    "size": "17 MB",
+    "url": "https://huggingface.co/datasets/evgeniiGAns/MAPS/resolve/main/RU/ger3v-xiii-5-swir-1915.zip",
+    "category": "РФ — разные",
+    "thumbnail": "https://raw.githubusercontent.com/evgeniiultra-source/lopatamap-catalog/main/images/2812.jpg",
+    "bounds": [
+      [
+        54.367759,
+        25.488281
+      ],
+      [
+        55.078367,
+        27.070312
+      ]
+    ]
   }
 ]
